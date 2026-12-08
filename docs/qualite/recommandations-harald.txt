@@ -1,0 +1,161 @@
+RECOMMANDATIONS QUALITE ET COHERENCE - PROJET FEUX DE FORET SDIS 77
+Auteur : Harald MAFORIKAN (Data Sources, Qualite & Conformite)
+Date : 8 decembre 2026 - etat du depot verifie le jour meme
+Destinataires : Theo (chef de projet), Linda, Mike
+
+Classement : P1 = a corriger avant la soutenance du 11 decembre
+             P2 = incoherence a harmoniser
+             P3 = amelioration ou perspective
+
+======================================================================
+P1 - A CORRIGER AVANT LA SOUTENANCE
+======================================================================
+
+1. Chiffres non sources dans l'Atelier 1 et le diagramme UML
+   Ou : docs/analyse/Atelier1_KPI_Seine_et_Marne.md (PR #3),
+        docs/modelisation/diagramme-uml.md (PR #29)
+   Probleme : 161 feux sur 2019-2023, 0,45 ha / 1 000 ha, 82,1 % au
+   seuil jaune, 35,7 % au seuil orange, 87,6 % de feux < 1 ha, 218 ha
+   en 2022. Aucun calcul ne les justifie, et ils contredisent le
+   pipeline (147 feux sur 2021-2025). Le catalogue de Linda indique
+   qu'aucune valeur reelle n'avait ete calculee.
+   A faire : retirer ces valeurs ou les remplacer par les sorties du
+   pipeline. Qui : Theo (Atelier 1), Mike (UML).
+
+2. Le test du seuil repose sur tres peu de jours
+   Ou : K06, K07, K08, K15 (pipeline, Power BI)
+   Probleme : meteo disponible sur 2024-2025 seulement (240 jours) et
+   92 jours avec feu sans niveau meteo (hors saison de publication).
+   A faire : afficher le nombre de jours utilises a cote de chaque
+   pourcentage, ajouter les archives 2023 si elles couvrent le 77,
+   presenter le resultat comme une tendance. Qui : Linda.
+
+3. Surface boisee : deux valeurs differentes
+   Probleme : 151 045,65 ha calcules par le pipeline (couche IGN
+   FORMATION_VEGETALE, qui inclut des formations non arborees) contre
+   140 000 ha cites partout ailleurs (ecart 7,9 %).
+   A faire : choisir les classes IGN comptees comme "boisees", ecrire
+   la regle dans le glossaire, recalculer. Qui : Linda / Mike.
+
+4. "Surface brulee" employe a la place de "surface parcourue"
+   Probleme : la BDIFF donne la surface parcourue (toutes vegetations),
+   pas la surface de foret brulee. K03 est donc "surface parcourue pour
+   1 000 ha boises".
+   A faire : corriger l'intitule dans les fiches KPI, le Power BI et le
+   support de soutenance. Qui : Linda.
+
+5. Convention de date de la meteo
+   Probleme : prepare_meteo.py suppose date de validite = date UTC de
+   publication + 1 jour. Si c'est faux, tous les VP/FN sont decales.
+   A faire : verifier dans la documentation Meteo-France des archives.
+   Qui : Linda / Mike.
+
+6. Option C (dispositif gradue) non calculee
+   Probleme : le pipeline ne calcule que les options A (orange) et B
+   (jaune) au niveau departemental. L'option C, souvent presentee comme
+   la recommandation, n'a aucun chiffre.
+   A faire : soit la calculer (seuil jaune sur les communes des massifs,
+   orange ailleurs, a partir des feux par commune), soit la presenter
+   explicitement comme une piste non chiffree. Qui : Linda.
+
+7. Rien n'est fusionne dans main
+   Probleme : main ne contient que README.md et .gitignore. Les PR #3,
+   #4, #29, la branche pipeline et la branche dataviz de Linda sont
+   separees, avec des contenus qui se recouvrent.
+   A faire : fixer l'ordre de fusion avant le 11 decembre (proposition :
+   #3 cadrage, puis sources/qualite/glossaire, puis modelisation #29,
+   puis pipeline, puis dataviz). Qui : Theo.
+
+======================================================================
+P2 - INCOHERENCES A HARMONISER
+======================================================================
+
+8. Periodes d'etude differentes selon les documents
+   2006-2024 (annexes), 2019-2023 (cahier des charges Power BI et
+   Atelier 1), "5 dernieres annees" (donnees-cibles.md), 2021-2025
+   (pipeline et fiches KPI de Linda).
+   Proposition : 2021-2025 pour les feux, 2024-2025 pour les seuils
+   (convention ecrite dans le glossaire, section 7).
+
+9. Deux referentiels de questions et deux catalogues de KPI
+   Q1-Q6 (fiches sources, Atelier 1) et QA1-QA10 (Linda) ; 10
+   indicateurs (Atelier 1) et K01-K15 (Linda).
+   Proposition : garder K01-K15 et QA1-QA10 comme reference, conserver
+   Q1-Q6 comme questions de cadrage et publier une table de
+   correspondance (deja faite pour les KPI dans
+   docs/qualite/evaluation-racer-kpis.md, section 4).
+
+10. Annexes des sources (docs/modelisation/annexes-sources.md, PR #29)
+   - Le lien "data.gouv.fr - Meteo des forets" pointe vers
+     meteofrance.com.
+   - L'URL EFFIS (effis.jrc.ec.europa.eu) est ancienne ; adresse
+     actuelle : https://forest-fire.emergency.copernicus.eu/
+   - BDIFF annoncee 2006-2024 alors que le pipeline exploite 2025.
+   - Producteur BDIFF : "IGN, Agriculture, Interieur" dans les annexes,
+     "Ministere de l'Agriculture" chez Linda. Harmoniser.
+   - La source CGDD et le SDACR 77 ont une fiche mais ne figurent pas
+     dans les annexes. Table de correspondance fiches/annexes dans
+     docs/sources/fiches-sources-seine-et-marne.md.
+
+11. donnees-cibles.md contredit le pipeline
+   - "Remplacement des valeurs manquantes de surface" et "Imputation
+     des stations meteo limitrophes" : le pipeline refuse, a juste
+     titre, d'inventer des valeurs. Supprimer ces deux mentions.
+   - Noms de tables differents : dim_incendie / fact_meteo_danger dans
+     le document, fact_incendies / dim_commune_foret / kpi_seuils dans
+     le pipeline. Aligner sur le pipeline.
+
+12. Diagramme UML trop large par rapport aux donnees reelles
+   Champs absents des donnees disponibles : surface_foret_ha,
+   surface_agricole_chaume_ha, coord_lat/lon, nature_cause, et toute
+   l'entite DispositifOperationnel (donnees SDIS non disponibles).
+   Marquer ces elements "cible" ou les retirer.
+
+13. Etiquettes GitHub
+   - Issue #8 : deux statuts a la fois (en-cours et en-revue).
+   - Issue #9 : etiquette role:harald mais texte "Responsable : Mikael
+     NDEDI". Traitee par Harald ; corriger le texte.
+   - Issues #7, #18, #19, #20, #9 : passer en "en-revue" apres fusion.
+
+14. Relecture du pipeline
+   Le pipeline est sur une branche de Linda, son README demande une
+   relecture du responsable modelisation, et l'issue #15 (pipeline) est
+   attribuee a Mike. Mike doit relire avant fusion.
+
+======================================================================
+P3 - AMELIORATIONS ET PERSPECTIVES
+======================================================================
+
+15. Donnees internes du SDIS 77
+   Sans elles, Q5, Q6 et tout chiffrage en euros sont impossibles.
+   Envoyer une demande formelle avec la liste minimale des champs
+   (glossaire, section 8.3). A defaut, presenter Q5 et Q6 comme
+   perspectives lors de la soutenance.
+
+16. Controles qualite a ajouter au pipeline
+   Detection des doublons de signalement (garder l'heure d'alerte),
+   conversion des codes via la table de passage INSEE, liste des feux
+   de plus de 50 ha, et dans rapport_qualite.json : doublons meteo
+   ecartes, jours avec feu avec meteo, lignes BDIFF avant filtre.
+   Detail : docs/qualite/regles-qualite-et-audit.md.
+
+17. Tests de non-regression de K03 a ajouter (6 tests listes dans
+   docs/qualite/evaluation-racer-kpis.md, section 3.3).
+
+18. Architecture "multi-modeles" (MongoDB, Neo4j, TripleStore,
+   vectoriel) dans donnees-cibles.md : non realisee, a presenter comme
+   perspective pour ne pas surpromettre.
+
+19. Restitution : pas de classement public nominatif des communes
+   (stigmatisation, effet Goodhart). Restituer par massif ou secteur.
+
+======================================================================
+CE QUI A ETE CORRIGE DANS CETTE LIVRAISON (branche Harald)
+======================================================================
+- Fiches sources : 12 sources documentees (7 ajoutees), "T3" corrige
+  en "Q3", faute "Verifiez" corrigee, etat d'utilisation reel des
+  sources, correspondance avec les annexes.
+- Glossaire partage et cadre RGPD : docs/glossaire/.
+- Regles qualite et rapport d'audit : docs/qualite/.
+- Evaluation RACER K01-K15 : docs/qualite/.
+- .gitignore racine : ajout du dossier data/ et des formats de donnees.
