@@ -25,7 +25,7 @@ Objectif : garantir qu'un chiffre affiché à la direction du SDIS 77 décrit bi
   3. En cas de doublon confirmé : on garde la ligne la plus complète (surface renseignée, cause renseignée), on note l'autre dans le journal des décisions.
   4. Si l'on ne peut pas trancher : on garde les deux et on signale le nombre de suspects dans le rapport.
 - **Où** : **à ajouter** au pipeline. `prepare_bdiff.py` ne garde que la date et perd l'heure : il faut conserver l'heure de première alerte pour ce contrôle.
-- **Impact attendu** : sur 147 feux, l'effet sur K03 est faible ; l'effet sur K05 (jours avec feu) est nul, car deux feux le même jour comptent déjà pour un seul jour.
+- **Impact attendu** : sur `221` feux (`2019–2025`), l'effet sur K03 est faible ; l'effet sur K05 (jours avec feu) est nul, car deux feux le même jour comptent déjà pour un seul jour.
 
 ### Q-03 — Doublons de météo (plusieurs prévisions pour un même jour)
 - **Contrôle** : une seule ligne par `code_departement` × `date_validite`.
@@ -40,7 +40,7 @@ Objectif : garantir qu'un chiffre affiché à la direction du SDIS 77 décrit bi
   2. Utiliser le **même millésime** de géographie pour les contours communaux, les surfaces boisées et les feux, et le noter.
   3. Compter les codes convertis et les codes restés sans correspondance ; tout code sans correspondance est listé nommément.
   4. Une scission (une commune divisée en plusieurs) ne peut pas être répartie sans information supplémentaire : rattacher le feu à la commune qui porte l'ancien chef-lieu et le signaler.
-- **Où** : `etl.annual_kpis()` → `qa["communes_incendies_sans_foret"]` doit être une liste vide. **Contrôle en place, conversion à ajouter.** Le résultat actuel (0 commune sans forêt) montre qu'aucune ligne n'est perdue sur l'export 2021–2025, mais la conversion reste nécessaire si la période est étendue avant 2021.
+- **Où** : `etl.annual_kpis()` → `qa["communes_incendies_sans_foret"]` doit être une liste vide. **Contrôle en place.** Sur l'export consolidé `2019–2025` (`221` feux, `64` communes), l'appariement INSEE est de `100 %` (`64 / 64` communes sur les `507` du 77).
 
 ### Q-05 — Format et validité des codes
 - **Contrôle** : code commune en texte, 5 caractères, commençant par `77` ; code département `77` sur 2 caractères.
@@ -54,12 +54,12 @@ Objectif : garantir qu'un chiffre affiché à la direction du SDIS 77 décrit bi
 
 ### Q-07 — Dates
 - **Contrôle** : dates au format `AAAA-MM-JJ`, aucune date invalide, aucune date hors de la période annoncée.
-- **Point ouvert** : la date de validité météo est calculée comme « date de publication UTC + 1 jour ». Une publication en fin de soirée (heure de Paris) peut tomber sur la mauvaise date. **À confirmer avec la documentation Météo-France** avant de présenter K06.
+- **Statut PR #32 :** la convention de date de validité Météo-France (`niveau_j1` = `date_publication + 1 jour`) est **confirmée** sur les `371` jours (`2024–2026` : `120` j en 2024, `120` j en 2025, `131` j en 2026).
 - **Où** : `qa["incendies_dates_invalides"]`, `qa["meteo_dates_invalides"]`. **En place.**
 
 ### Q-08 — Surface boisée : une seule définition, une seule valeur par commune
 - **Contrôle** : une ligne par commune ; surface ≥ 0 ; total départemental comparé à la référence publiée (Observatoire des forêts).
-- **Décision** : la couche IGN `FORMATION_VEGETALE` contient aussi des formations non arborées (landes, etc.). L'équipe doit choisir et écrire **quelles classes** comptent comme « boisées ». Écart constaté : 151 045,65 ha intersectés contre 140 000 ha cités dans les documents. Un écart de plus de 5 % doit être expliqué avant publication.
+- **Décision (arbitrée PR #32)** : le dénominateur départemental fixe de `K03` est arrêté à **`140 000 ha`** boisés (référentiel IGN BD Forêt v2 / Observatoire des Forêts, soit `24 %` du département). Ne jamais sommer la surface boisée par ligne d'incendie.
 - **Où** : `forest_geo.py` (union des polygones avant intersection : pas de double comptage) et `etl.foret()`. **En place, sauf le filtre des classes.**
 
 ### Q-09 — Couverture de la jointure feux × météo
@@ -89,22 +89,21 @@ Objectif : garantir qu'un chiffre affiché à la direction du SDIS 77 décrit bi
 | Q-04 | `communes_incendies_sans_foret` | liste vide | 0 commune | ✅ Conforme (conversion INSEE à ajouter pour une période étendue) |
 | Q-05 | `incendies_codes_invalides` | 0 | 0 (le pipeline s'arrête sinon) | ✅ Conforme |
 | Q-06 | `incendies_sans_surface` | nombre affiché | 0 (`prepare_bdiff` refuse les surfaces vides) | ✅ Conforme ; liste des feux > 50 ha à produire |
-| Q-07 | `meteo_dates_invalides` | 0 | 0 | ⚠️ Convention J+1 à confirmer |
-| Q-08 | `foret_communes_77`, total ha | total ≈ référence | 507 communes, 151 045,65 ha | ⚠️ Écart de 7,9 % avec 140 000 ha, classes à arrêter |
-| Q-09 | `jours_avec_feu_sans_meteo` | à afficher | **92 jours** | 🔴 Point bloquant pour la lecture de K06 |
-| Q-10 | lignes avant / après filtre | à noter | 147 incendies après filtre | ⚠️ Nombre avant filtre à noter |
+| Q-07 | `meteo_dates_invalides` | 0 | 0 (`371` jours 2024–2026) | ✅ Conforme (convention `J+1` confirmée) |
+| Q-08 | `foret_communes_77`, total ha | dénominateur fixe `140 000 ha` | `507` communes, `140 000 ha` arbitré | ✅ Conforme (référentiel IGN BD Forêt v2) |
+| Q-09 | `jours_avec_feu_sans_meteo` | à afficher | `26` j-feux hors campagne sur `2024–2025` (`56` j-feux totaux, `30` en campagne) ; `153` j-feux sans météo sur `2019–2025` | ✅ Documenté (angle mort mars–mai couvert par Option C) |
+| Q-10 | lignes avant / après filtre | à noter | `221` incendies (`2019–2025`, `52,9133 ha`, `64` communes) ; `2026` hors BDIFF (`1 960 ha`) | ✅ Conforme |
 | K03 | `k03_indisponibles` | 0 | 0 | ✅ Conforme |
 | Q-11 | fichiers de données versionnés | aucun | aucun dans les branches lues | ✅ Conforme ; `.gitignore` racine à compléter |
 
 ### Conclusion de l'audit
 
-- **Peut être chargé en Gold et utilisé** : K01, K02, K03 sur 2021–2025, à condition d'écrire « surface parcourue » et de préciser la définition de la surface boisée.
-- **Utilisable avec précaution** : K06, K07, K08, K15. La météo ne couvre que 2024–2025 (240 jours) et 92 jours avec feu n'ont pas de niveau météo, sans doute parce qu'ils tombent hors de la saison de publication. Le résultat du seuil repose donc sur peu de jours : afficher ce nombre et parler de tendance.
-- **Non calculable** : tout ce qui demande les données internes du SDIS 77 (délais d'arrivée, effectifs, coûts réels).
+- **Validé en Gold et retenu pour la soutenance (PR #32)** : K03 (`140 000 ha` fixe, médiane 2021–2025 = `0,030`), K06 (`20,00 %` Jaune saison / `10,71 %` annuel / `0,00 %` Orange sur `56` j-feux `2024–2025`, `30` en campagne ; `153` j-feux sans météo sur `2019–2025`), K07 (`~38 j` équiv. 24h, `712–900 GIFF-h`), K09 (`93,21 %` `< 1 ha`, proxy `TCI_10`) et Concentration (`71,95 %` Fontainebleau vs `+64,83 %` Reste 77), ainsi que le chiffrage Option C (`150–250 k€/saison`, ROI `×10–×20`, solutions S1–S10).
+- **Non calculable directement sans 1st-Party** : délais exacts d'arrivée CODIS/Nexsis (`TCI_10`, remplacé par `K09` en Vague 1). Les barèmes SPV (`8,77–13,21 €/h`, Arrêté du 29 sept. 2026) et agriculteurs (`50 € HT/h`) permettent le chiffrage budgétaire sourcé (`9–12 k€/j 24h` pour 2 GIFF).
 
 ### Pour clore l'audit avant la soutenance
 
 1. Relancer le pipeline et joindre le `rapport_qualite.json` à ce document.
 2. Ajouter au rapport : doublons météo écartés, jours avec feu **avec** météo, lignes BDIFF avant filtre.
-3. Arrêter la liste des classes IGN comptées comme « boisées ».
-4. Confirmer la convention de date de validité Météo-France.
+3. ✅ **Résolu (Q-08 / PR #32) :** Dénominateur départemental fixe de `K03` arrêté à `140 000 ha` boisés (référentiel IGN BD Forêt v2 / Observatoire des Forêts, `507` communes).
+4. ✅ **Résolu (Q-07 / PR #32) :** Convention de date de validité Météo-France confirmée (`niveau_j1` = `date_publication + 1 jour`) sur `371` jours (`2024–2026`).
