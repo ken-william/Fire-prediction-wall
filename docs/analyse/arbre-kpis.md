@@ -1,94 +1,67 @@
-# Arbre de KPIs décisionnels — SDIS 77
+# Arbre de KPI décisionnels — SDIS 77 (recadrage SMART)
 
-**Auteure :** Linda MAKAMTA  
-**Projet :** Prévention des feux de forêt — Seine-et-Marne (77)  
-**Objectif :** Allouer les ressources et proposer un seuil de vigilance pour l'été 2027.  
-**Référence :** `docs/analyse/kpis.md` (catalogue K01 à K15)
+**Version :** 2.0 — 8 décembre 2026  
+**Décision principale :** quels territoires examiner en priorité pour les actions de prévention et de surveillance avant la saison 2027 ?  
+**Référence :** `kpis.md` et `questions-analytiques.md`.
 
-## 1. Hiérarchie de décision
-
-L'arbre comporte **un KPI de décision territorial** (K03), **quatre KPIs de pilotage** (K01, K02, K06, K07) et des indicateurs opérationnels et complémentaires (K05, K08, K11, K12, K13, K14, K15). Deux branches couvrent les **deux arbitrages** du SDIS. Les indicateurs de seuil ne sont pas des composantes mathématiques de la surface brûlée normalisée.
-
-## 2. Diagramme Mermaid (visible dans GitHub)
+## 1. Arbre actualisé
 
 ```mermaid
 flowchart TD
-  A["Objectif : préparer la prévention 2027"]
-  A --> T["Décision 1 : où concentrer les moyens ?"]
-  A --> S["Décision 2 : quand renforcer ?"]
-  T --> D["K03 — Surface brûlée / 1 000 ha boisés (décision)"]
-  D --> P1["K01 — Nombre de feux (pilotage)"]
-  D --> P2["K02 — Surface brûlée totale (pilotage)"]
-  D --> DEN["Surface boisée du territoire (dénominateur)"]
-  P2 --> MOY["K14 — Surface moyenne par feu"]
-  T --> CONC["K11 — Concentration Top 5 communes"]
-  T --> ROB["K12 / K13 — Médiane et stabilité du classement"]
-  S --> P3["K06 — Sensibilité du seuil (pilotage)"]
-  S --> P4["K07 — Jours de mobilisation (pilotage)"]
-  P3 --> VP["Jours avec feu ET alerte (VP)"]
-  P3 --> FN["Jours avec feu sans alerte (FN)"]
-  P4 --> ALERT["Jours avec niveau météo supérieur ou égal au seuil"]
-  S --> FP["K08 — Part des alertes sans feu"]
-  S --> MISS["K15 — Part des jours avec feu sous le seuil"]
+  A["Objectif SMART : diagnostic territorial argumenté pour 2027"]
+  A --> T["Question centrale : où concentrer l'attention ?"]
+  T --> F["K01 : nombre de feux enregistrés"]
+  T --> I["K02 : surface parcourue, à distinguer de la seule forêt"]
+  T --> R["K03 : surface rapportée à 1 000 ha boisés — validation métier requise"]
+  T --> C["K11 : concentration dans les cinq communes principales"]
+  F --> S["K05 / K10 : saisonnalité et évolution"]
+  I --> G["K09 / K14 : tailles et gravité relative des événements"]
+  R --> B["Surface boisée IGN : dénominateur et qualité géospatiale"]
+  R --> ST["K12 / K13 : robustesse temporelle et stabilité du classement"]
+  A --> M["Analyse secondaire : quand renforcer la vigilance ?"]
+  M --> D["K06 : couverture historique des jours avec feu"]
+  M --> J["K07 : jours de vigilance théoriques"]
+  M --> X["K08 / K15 : jours d'alerte sans feu et jours avec feu sous le seuil"]
+  A --> Q["Transverse : qualité, couverture, limites des données et sources externes"]
+  Q --> E["Enjeux population/bâtiments, accessibilité, doctrine métier : à rechercher"]
 ```
 
-**Indicateurs de contexte (à représenter en pointillés dans la présentation finale) :** météo/saisons, surface forestière, couverture des déclarations et disponibilité des ressources. Ils sont distingués des indicateurs de performance directement actionnables.
+**Lecture :** les indicateurs territoriaux éclairent la **priorité d'investigation**. Les niveaux météo sont départementaux : ils ne permettent pas de départager directement deux communes un même jour. Les KPI ne mesurent ni la probabilité individuelle d'un départ de feu ni l'effet causal des patrouilles.
 
-## 3. Formules, unités et conditions
+## 2. Formules, périmètres et état
 
-| ID | Formule | Unité | Condition de validité |
+| ID | Formule | Périmètre | État au 08/12/2026 |
 |---|---|---|---|
-| K01 | `COUNT DISTINCT(id_incendie)` | événements | identifiant fiable, périmètre BDIFF fixé |
-| K02 | `SUM(surface_brulee_ha)` | ha | unités et absences vérifiées |
-| K03 | `1000 × K02 / surface_boisee_ha` | ha / 1 000 ha boisés | superficie non nulle, même commune/période |
-| K06 | `100 × VP / (VP + FN)` | % | uniquement jours avec feu et météo observable |
-| K07 | `COUNT DISTINCT(date_validite SI niveau_danger >= seuil)` | jours/saison | département et échéance météo fixés |
-| K08 | `100 × FP / (VP + FP)` | % | jours avec alerte observables |
-| K11 | `100 × surface_brulee_top5 / surface_brulee_totale` | % | rang sur même zone/période, total > 0 |
-| K12 | `MEDIANE(K03 annuel)` | ha / 1 000 ha boisés | 5 années calculables et même dénominateur |
-| K13 | `100 × |Top10_A ∩ Top10_B| / |Top10_A ∪ Top10_B|` | % | classements et règles d'égalité définis |
-| K14 | `surface_brulee_connue / nombre_feux_surface_connue` | ha/feu | même population au numérateur/dénominateur |
-| K15 | `100 × FN / (VP + FN)` | % | même périmètre que K06 |
+| K01 | `COUNT DISTINCT(id_incendie)` | Commune, année, 2021–2025 | 147 événements au total |
+| K02 | `SUM(surface_parcourue_ha)` ; mesure forestière spécifique à recalculer | Commune/année | 24,924 ha **parcourus**, pas forcément boisés |
+| K03 | `1000 × surface_ha / surface_boisee_ha` | Commune/année | Calcul technique effectué ; numérateur métier à clarifier |
+| K05 | `COUNT DISTINCT(date_alerte)` | Jours avec feu | Calculable |
+| K06 | `100 × VP/(VP+FN)` | 240 jours météo observables 2024–2025 | 20 % (jaune), 0 % (orange) |
+| K07 | `COUNT DISTINCT(date_validite si niveau>=seuil)` | Même fenêtre météo | 22 (jaune), 1 (orange) |
+| K08 | `100 × FP/(VP+FP)` | Même fenêtre météo | Calculable |
+| K11 | `100 × surface_top5/surface_totale` | Même période/variable de surface | À calculer |
+| K12 | Médiane des K03 annuels admissibles | Dénominateur et années harmonisés | À calculer après correction métier |
+| K13 | `100 × |Top10_A ∩ Top10_B| / |Top10_A ∪ Top10_B|` | Deux classements comparables | À calculer |
+| K14 | Surface totale renseignée / nombre de feux renseignés | Même sous-population | Calculable |
+| K15 | `100 × FN/(VP+FN)` | Même fenêtre que K06 | Calculable |
 
-**Relation exacte (si données complètes et cohérentes) :**
+Les autres indicateurs restent disponibles dans le catalogue : **K04** feux/100 km² nécessite les superficies administratives, **K09** part des feux de moins de 1 ha, **K10** évolution annuelle. Aucun KPI historique ne prouve à lui seul un bénéfice opérationnel futur.
 
-`K03 = (nombre_feux_avec_surface × surface_moyenne_par_feu / surface_boisee_ha) × 1000`
+## 3. Questions métier associées
 
-**Partition des journées :**
+- **Territoires** : QA1, QA2, QA5, QA7, QA9, QA10 — où les feux et dommages se concentrent-ils et le classement est-il stable ?
+- **Saison / météo** : QA3, QA4, QA6, QA8 — quels jours sont couverts par des données comparables et quels compromis descriptifs observe-t-on ?
+- **Décision** : distinguer priorisation analytique, confrontation à l'expertise métier, puis choix opérationnel du SDIS.
 
-`jours_observables = VP + FP + FN + VN` (une observation par département/jour/échéance).  
-`jours_avec_feu = VP + FN`.  
-`K06 + K15 = 100 %` lorsque les deux sont calculés sur les mêmes jours observables.
+## 4. Mesures de qualité transverses
 
-## 4. Options et branches influencées
+- Taux de dates, codes, identifiants et surfaces manquants par source ; tests de doublons et de jointure.
+- Fenêtre BDIFF **2021–2025**, météo **2024–2025** (240 dates disponibles), et **92 jours distincts avec feu sans météo correspondante** dans l'historique.
+- Surface forestière estimée de **151 045,65 ha pour 507 communes**, issue d'IGN et de contours communaux généralisés ; contrôler les classes de végétation retenues et les millésimes.
+- Vérifier les résultats sensibles à de très petites surfaces boisées et au choix de la surface au numérateur.
 
-- **Option A — seuil orange :** agit sur les KPIs de seuil K06, K07, K08 et K15. Généralement moins de jours mobilisés qu'un seuil jaune sur une même série météo.
-- **Option B — seuil jaune :** agit sur les mêmes KPIs. En principe plus de jours mobilisés et une sensibilité au moins aussi grande, sur la même série.
-- **Option C — dispositif gradué territorial :** combine lecture territoriale K03 avec seuils, mais **ne peut pas être validée à maille communale** par la seule météo départementale.
+## 5. Implémentation visuelle
 
-Le calcul historique permet de comparer les règles ; il ne mesure **pas** causalement le nombre de feux évités grâce au renforcement.
+**Streamlit + Plotly** remplace les anciennes références à une implémentation obligatoire dans Power BI. Pages attendues : diagnostic, territoire, météo, qualité et recommandations. Une carte ne doit pas laisser supposer que le lieu de départ correspond à l'emprise du feu ; le jeu source renseigne la commune, pas le contour exact de chaque incendie.
 
-## 5. Correspondance avec les questions analytiques
-
-- QA1 → K01, K02, K03 ; QA2 → K01, K02, K10 ; QA3 → K05, K06, K08.
-- QA4 → K06, K07, K08 ; QA5 → K03, K04 ; QA6 → K01, K05, K10.
-- QA7 → K01, K02, K09, K14 ; QA8 → K06, K15 ; QA9 → K11 ; QA10 → K03, K06, K12, K13.
-
-## 6. Sources de données et usage
-
-| Source exacte | Producteur | Accès | Rôle dans l'arbre |
-|---|---|---|---|
-| Base de Données sur les Incendies de Forêts en France (BDIFF) | Ministère chargé de l'Agriculture | https://bdiff.agriculture.gouv.fr/incendies | K01, K02, K03, K05, K09, K10, K11, K12, K14 |
-| Archives de la Météo des forêts | Météo-France | https://www.data.gouv.fr/datasets/archives-de-la-meteo-des-forets | K06, K07, K08, K15 |
-| BD Forêt V2 | IGN | https://www.data.gouv.fr/datasets/bd-foret-r | dénominateur forestier de K03/K12 |
-| Code officiel géographique | INSEE | https://www.insee.fr/fr/information/2560452 | codes communes, rattachements et comparaisons |
-
-**Contrôles préalables :** vérifier les colonnes exactes après ouverture, la période des jeux, les dates de validité des prévisions, l'unicité des observations, les surfaces calculées à maille homogène, les codes INSEE et le taux de jointure. Aucun chiffre n'est encore calculé.
-
-## 7. Préparation du dashboard Power BI
-
-**Page 1 — Territoires :** carte K03, K01/K02, Top 5 K11, filtres années et communes.  
-**Page 2 — Seuils :** K06/K07/K08/K15, VP/FP/FN/VN et scénario jaune/orange.  
-**Page 3 — Comparaisons et robustesse :** K04/K10, K12 et K13, comparaison Île-de-France/France et analyse de sensibilité.
-
-**Statut :** diagramme et formules documentés ; validation et calculs à réaliser avec les données réelles.
+**Statut :** arbre recadré ; le classement final des secteurs et les décisions de mobilisation nécessitent les approfondissements métier et la validation des définitions de surface.

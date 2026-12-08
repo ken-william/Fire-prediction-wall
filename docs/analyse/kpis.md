@@ -1,111 +1,83 @@
-# Analyse décisionnelle et catalogue de KPIs — SDIS 77
+# Catalogue de KPI recadré — SDIS 77
 
-**Auteure :** Linda MAKAMTA  
-**Rôle :** Responsable Data Analytics, KPIs & BI  
-**Projet :** Prévention et détection des feux de forêt en Seine-et-Marne  
-**Formation :** HETIC MD5 — 2026/2027
+**Version :** 2.0 — 8 décembre 2026  
+**Responsabilité analytique :** Linda MAKAMTA  
+**Périmètre :** Seine-et-Marne (77)  
+**Références :** `cadrage-smart-etude-ouverte.md`, `questions-analytiques.md`, `arbre-kpis.md`, `fiches-kpis.md`
 
-## 1. Décision à éclairer (méthode GQM)
+## 1. Décision métier et problématique SMART
 
-**Décideur :** Direction du SDIS 77.  
-**Horizon :** préparation de l'été 2027.  
-**Option A :** renforcer les moyens à partir du niveau orange.  
-**Option B :** renforcer les moyens à partir du niveau jaune.  
-**Option C :** dispositif gradué et territorialisé, **sous réserve** de données et de moyens suffisants.
+**Problématique :** Comment aider le SDIS 77 à identifier, avant la saison 2027, les communes et secteurs forestiers nécessitant un examen prioritaire pour les actions de prévention et de surveillance, à partir de l'historique des incendies 2021–2025, de l'exposition forestière et des données météorologiques disponibles ?
 
-**Question de décision :** Quelle stratégie de déploiement territorial et quel seuil de vigilance permettent de couvrir les journées avec feu tout en limitant la mobilisation, compte tenu de la répartition des dommages observés ?
+**Livrable mesurable :** diagnostic comparatif traçable des communes, avec couverture et limites de chaque KPI, classement exploratoire fondé sur plusieurs dimensions et dashboard de restitution. **Une priorité analytique ne vaut pas ordre opérationnel.** Aucun nombre de patrouilles, coût réel, temps de réponse ni impact causal ne peut être déduit des seuls jeux ouverts.
 
-**Objectif GQM :** aider le SDIS 77 à répartir les ressources et ajuster le seuil.  
-**Questions GQM :** (G1) Où se concentrent les dommages et départs de feu ? (G2) Quel seuil couvre les journées avec feu pour quelle mobilisation ? (G3) Les conclusions sont-elles robustes ?
+La météo est une **analyse complémentaire**, pas un indice de risque local par commune : l'indicateur Météo des forêts est à l'échelle départementale et exprime un danger météorologique, non une probabilité certaine de feu.
 
-## 2. Catalogue de 15 indicateurs candidats
+## 2. État de la donnée — résultats effectivement observés
 
-| ID | Indicateur | Définition / calcul | Question(s) | Catégorie et usage |
-|---|---|---|---|---|
-| K01 | Nombre de feux | Nombre **distinct** d'événements identifiés (selon clé fiable) | QA1, QA2, QA6, QA7 | Résultat observé ; pilotage |
-| K02 | Surface brûlée totale (ha) | Somme des surfaces parcourues vérifiées | QA1, QA2, QA7, QA9 | Résultat ; pilotage |
-| K03 | Surface brûlée / 1 000 ha boisés | K02 / superficie boisée (ha) × 1 000 | QA1, QA5, QA10 | **KPI de décision territorial** |
-| K04 | Feux / 100 km² | K01 / surface du territoire (km²) × 100 | QA5 | Comparatif territorial ; contexte de normalisation |
-| K05 | Jours avec feu | Nombre de dates distinctes avec au moins un feu dans la période et la zone comparables | QA3, QA6 | Opérationnel |
-| K06 | Sensibilité du seuil (%) | Jours avec feu **et** alerte / jours avec feu observables × 100 | QA3, QA4, QA8, QA10 | **KPI de pilotage** du seuil |
-| K07 | Jours de mobilisation potentielle | Nombre de jours météo valides avec danger ≥ seuil | QA4 | **KPI de pilotage** opérationnel |
-| K08 | Part des alertes sans feu (%) | Jours avec alerte sans feu enregistré / jours avec alerte × 100 | QA3, QA4 | Pilotage complémentaire ; ne pas appeler « erreur météo » |
-| K09 | Part des feux de moins de 1 ha (%) | Incendies avec surface < 1 ha / incendies à surface connue × 100 | QA7 | Contexte de gravité / proxy prudent |
-| K10 | Évolution annuelle (%) | (Valeur N − valeur N−1) / valeur N−1 × 100 si N−1 ≠ 0 | QA2, QA6 | Tendance ; non calculable en cas de base nulle |
-| K11 | Concentration Top 5 communes (%) | Surface brûlée dans les 5 communes les plus touchées / surface brûlée totale × 100 | QA9 | **Complément ajouté** |
-| K12 | Médiane quinquennale de K03 | Médiane des 5 taux annuels calculables de K03 | QA10 | **Complément ajouté** ; robustesse |
-| K13 | Stabilité du Top 10 | Taille de l'intersection des deux Top 10 / taille de l'union × 100 (indice de Jaccard) | QA10 | **Complément ajouté** ; robustesse |
-| K14 | Surface moyenne par feu (ha) | K02 / K01 sur les seuls feux avec surface connue (et compte correspondant) | QA7 | Complément analytique |
-| K15 | Part des jours avec feu sous le seuil (%) | Jours avec feu et **sans** alerte / jours avec feu observables × 100 | QA8 | Complément seuil ; égal à 100 − K06 sur même périmètre |
+| Source / contrôle | État constaté au 08/12/2026 | Réserve |
+|---|---:|---|
+| BDIFF, export filtré 77, 2021–2025 | 147 événements, 0 identifiant dupliqué, 0 date ou code INSEE invalide, 0 surface manquante | Export de **type de feu F**, pas inventaire exhaustif de tous les feux de végétation |
+| Surfaces BDIFF **parcourues** (somme) | 24,924 ha | Ce total n'est **pas** encore la seule surface forestière brûlée |
+| BD Forêt V2 IGN + contours communaux généralisés | 507 communes ; 151 045,65 ha de surface forestière estimée | Millésimes différents ; contours communaux 50 m ; nomenclature `FORMATION_VEGETALE` à auditer |
+| Jointure feux / communes forestières | 0 commune incendiée sans surface boisée, 0 K03 techniquement indisponible | La validation technique ne suffit pas à valider l'interprétation métier de K03 |
+| Météo des forêts J+1, 2024–2025 | 240 dates départementales, 0 date ou niveau invalide | Couverture saisonnière partielle ; 92 jours distincts avec feu sans météo correspondante sur l'historique complet |
+| Tests techniques du pipeline | 4 tests automatiques réussis, 6 tables Gold générées localement | Les tests ne valident pas à eux seuls les hypothèses métier |
 
-Les lignes K11 à K13 correspondent aux trois indicateurs supplémentaires convenus. K14 et K15 sont des **mesures dérivées** utiles pour les questions QA7 et QA8 ; elles n'ajoutent pas de nouveaux objectifs stratégiques.
+**Évolution annuelle — BDIFF** : 2021 : 29 événements / 5,714 ha parcourus ; 2022 : 35 / 10,984 ; 2023 : 18 / 4,230 ; 2024 : 10 / 0,252 ; 2025 : 55 / 3,744. Ces valeurs sont issues du fichier harmonisé `incendies.csv` basé sur `Surface parcourue (m2)`.
 
-## 3. Classification et tri des indicateurs
+## 3. Catalogue K01 à K15 — identifiants conservés
 
-**Maillon de la chaîne de résultats :** K07 relève des *réalisations/moyens potentiels* ; K01, K02, K03, K04, K05, K09, K10, K11, K12, K13, K14 relèvent des *résultats observés ou de leur lecture* ; K06, K08 et K15 sont des mesures d'**adéquation du seuil**, pas des impacts causaux de la prévention.
-
-**Amont/aval :** K07 est plutôt amont ; les autres sont principalement aval / évaluation historique.  
-**Levier/contexte :** choisir le seuil influence directement K07 et les alertes calculées ; il ne modifie pas mécaniquement les feux passés. La météo, la surface boisée et la saison sont des variables de contexte.
-
-**Tri pour la direction :**
-- **À retenir au premier plan :** K03, K06 et K07.
-- **À afficher en soutien :** K01, K02, K05, K08, K11, K12 et K15.
-- **À réserver à l'exploration/tests :** K04, K09, K10, K13, K14.
-
-**Test d'actionnabilité :** si K03 double dans une commune (à qualité égale), la direction réexamine la priorité territoriale ; si K06 chute à seuil fixe, elle réévalue le seuil ; si K07 double, elle vérifie la faisabilité de la charge de mobilisation. K09 et K10 ne doivent pas, isolément, déclencher un arbitrage ; ils sont conservés comme contexte analytique.
-
-**Critères RACER à surveiller :** fiabilité/comparabilité pour K03 (surface boisée et périmètre BDIFF) ; crédibilité/reproductibilité pour K06 et K08 (appariement météo-feux, jours observables) ; pertinence/coût pour K07 (une journée activée ne chiffre pas un coût réel) ; robustesse pour K11 à K13 (sensibilité aux années extrêmes et aux faibles effectifs).
-
-## 4. Trois KPIs à documenter en priorité
-
-### D1 — KPI territorial de décision : K03
-- **Définition :** surface brûlée rapportée à la surface forestière, en ha / 1 000 ha boisés.
-- **Formule :** `1000 × SUM(surface_brulee_ha) / surface_boisee_ha_territoire`.
-- **Sources :** BDIFF (événements et superficies brûlées) + IGN (surface boisée).
-- **Décision :** prioriser les communes/secteurs, avec lecture des effectifs et de la gravité.
-- **Prudence :** ne pas additionner une surface forestière communale une fois **par incendie** ; choisir et documenter une photographie stable du couvert forestier.
-
-### P1 — KPI de pilotage : K06
-- **Définition :** pourcentage de journées avec feu effectivement couvertes par le niveau de vigilance testé.
-- **Formule :** `100 × VP / (VP + FN)` ; VP = jour avec feu et danger ≥ seuil ; FN = jour avec feu sous le seuil.
-- **Sources :** BDIFF + archives de la Météo des forêts, jointes par **département + date de validité**.
-- **Décision :** comparer jaune/orange, sans prétendre prédire exactement une éclosion.
-
-### P2 — KPI de pilotage : K07
-- **Définition :** nombre de journées où le seuil est atteint, sur les jours de prévision réellement observables.
-- **Formule :** `COUNT DISTINCT(date_validite lorsque niveau_danger ≥ seuil)` pour le territoire fixé.
-- **Source :** archives de la Météo des forêts.
-- **Décision :** vérifier si l'effort requis est supportable.
-
-## 5. Équations et compromis
-
-- `K03 = (K01 × surface_moyenne_par_feu / surface_boisee) × 1000` : **exact** si K01 et la moyenne ne prennent en compte que les mêmes événements de surface connue que K02.
-- `Jours avec feu = VP + FN` : **exact** si toutes les journées avec feu appartiennent à une seule classe d'alerte et que la météo correspondante existe.
-- `Jours de prévision valides = VP + FP + FN + VN` : **exact** sur un même ensemble de journées observées, avec la convention feu présent/absent et alerte oui/non.
-- K06 et K07 forment un **compromis** : sensibilité élevée contre nombre potentiel de journées mobilisées. Aucun coût en euros n'est présenté sans hypothèse budgétaire sourcée.
-
-## 6. Traduction en Power BI
-
-- **Page 1 — Diagnostic territorial :** carte, K01, K02, K03, K11 ; sélecteurs année, commune, département.
-- **Page 2 — Seuils :** K06, K07, K08, K15 et matrice VP/FP/FN/VN ; comparaison jaune/orange, uniquement sur jours alignés.
-- **Page 3 — Comparaisons :** K04, K10, K12, K13 ; comparaisons temporelles et géographiques homogènes.
-
-## 7. Sources et faisabilité (à valider à l'ouverture des fichiers)
-
-| Producteur | Jeu / accès | Champs à rechercher | Contrôle obligatoire |
+| ID | Intitulé / calcul | Statut | Place dans la décision |
 |---|---|---|---|
-| Ministère chargé de l'Agriculture | BDIFF — https://bdiff.agriculture.gouv.fr/incendies | identifiant, date, code commune, surface brûlée | couverture, doublons, unités, champs incomplets |
-| Météo-France | Archives de la Météo des forêts — https://www.data.gouv.fr/datasets/archives-de-la-meteo-des-forets | date de validité, département, niveau de danger, éventuelle échéance | saisons couvertes, unicité département-jour-échéance |
-| IGN | BD Forêt V2 — https://www.data.gouv.fr/datasets/bd-foret-r | polygones de forêt, classes et superficies calculées | découpage communal, système de projection, année |
-| INSEE | Code officiel géographique — https://www.insee.fr/fr/information/2560452 | code commune et rattachement département | changements de code, jointures non appariées |
+| **K01** | `COUNT DISTINCT(id_incendie)` sur le périmètre et la période | **Calculé** | **Principal** : occurrence des feux enregistrés |
+| **K02** | `SUM(surface_parcourue_ha)` ; **renommer** si l'on utilise la surface totale parcourue ; définir séparément la composante `Surface forêt (m2)` | **Calculé pour la surface parcourue**, composante forêt à retraiter | **Principal** : ampleur observée |
+| **K03** | `1000 × surface_ha / surface_boisee_ha` à même commune et même période | **Calculé techniquement ; interprétation à corriger** | **Principal sous condition** : exposition relative ; ne pas appeler « forêt brûlée » tant que le numérateur vient de `Surface parcourue` |
+| K04 | `100 × nb_feux / surface_territoire_km2` | À enrichir (surface totale communale) | Exploratoire : comparaison normalisée |
+| **K05** | Nombre de dates distinctes avec au moins un feu | Calculable | Soutien : saisonnalité |
+| **K06** | `100 × VP / (VP+FN)` sur dates météo observables | **Calculé, exploratoire** | Complément météo : couverture historique des jours de feu |
+| **K07** | Nombre de jours météo où `niveau >= seuil` | **Calculé, exploratoire** | Complément : jours de vigilance théoriques, **pas** mobilisation effective |
+| K08 | `100 × FP / (VP+FP)` si au moins une alerte | Calculable | Contexte des scénarios ; pas un taux d'erreur de Météo-France |
+| K09 | `100 × nombre_feux_surface<1ha / nombre_feux_surface_connue` | Calculable | Distribution de taille des événements |
+| K10 | `100 × (N - N-1)/(N-1)` si base non nulle | Calculable | Tendance à contextualiser |
+| **K11** | `100 × surface_top5 / surface_totale` sur même période | À calculer | Soutien : concentration territoriale |
+| K12 | Médiane des K03 annuels calculables sur période identique | À calculer après correction de K03 | Robustesse des classements |
+| K13 | Indice de Jaccard entre deux Top 10 homogènes | À calculer | Stabilité des priorités |
+| K14 | `surface_totale_connue / nombre_feux_surface_connue` | Calculable | Distribution/impact moyen |
+| K15 | `100 × FN/(VP+FN)` sur jours observables | Calculable | Complément de K06 |
 
-**Les champs ci-dessus sont logiques et non des noms de colonnes garantis.** Avant le calcul, compléter pour chaque jeu : nom exact de la ressource, lien du fichier téléchargé, années observées, maille, part de valeurs renseignées, nombre de lignes perdues à la jointure et date d'extraction.
+### Hiérarchie proposée
 
-## 8. Travaux restant à faire
+- **Diagnostic territorial prioritaire :** K01, K02 (surface parcourue explicitement nommée), K03 (après correction métier), K11 et une mesure simple de couverture/qualité.
+- **Compréhension et robustesse :** K05, K09, K10, K12, K13, K14 ; K04 après ajout de surface communale totale.
+- **Analyse météorologique secondaire :** K06, K07, K08, K15, sur 240 jours observables exclusivement.
 
-- Calculer au moins le KPI territorial sur les **cinq dernières années complètes exploitables** à partir de deux sources jointes ; produire brute, dénominateur et valeur normalisée.
-- Fournir moyenne, médiane, poids de l'année ou de l'événement dominant, test de sensibilité et limites.
-- Compléter les trois fiches KPI complètes après vérification des données.
-- Produire le rapport Power BI et des recommandations étayées, puis faire relire par Mike, Harald et Théo.
+## 4. Résultats météo observés — ne pas surinterpréter
 
-**Statut :** catalogue et spécifications ; aucune valeur réelle calculée à ce stade.
+| Seuil | VP | FP | FN | VN | K06 | K07 |
+|---|---:|---:|---:|---:|---:|---:|
+| Jaune ou plus | 6 | 16 | 24 | 194 | 20 % | 22 jours |
+| Orange ou plus | 0 | 1 | 30 | 209 | 0 % | 1 jour |
+
+Les 240 jours météo couvrent des saisons partielles 2024–2025. Les **30 jours avec feu appariés à une journée météo** sont ceux utilisés dans ces matrices. Les **92 jours distincts avec feu sans météo correspondante** sur 2021–2025 n'entrent pas dans le dénominateur de K06. Une absence de feu constaté un jour d'alerte n'est pas une erreur météorologique ; la présence d'un feu un jour vert ne signifie pas que le danger départemental est « faux ».
+
+## 5. Recadrage exploratoire requis avant validation des KPI
+
+1. **Recalculer la variable incendie forestier :** partir du fichier original `data/raw/bdiff/Incendies.csv`, contrôler les champs `Surface forêt (m2)` et `Surface parcourue (m2)`, leurs définitions, valeurs nulles et éventuelles incohérences ; nommer distinctement les deux mesures.
+2. **Contrôler le dénominateur IGN :** audit des catégories `TFV`, `TFV_G11`, période de référence de la couche, contour 50 m, communes et surfaces forestières très faibles ou nulles.
+3. **EDA guidée par la décision :** distribution du nombre de feux et des surfaces par commune/année, concentration, saisonnalité, sensibilité du Top 10 et poids d'événements extrêmes ; ne pas considérer automatiquement un ratio élevé comme un risque futur élevé.
+4. **Recherche ouverte :** doctrine et retours d'expérience DFCI, DDRM, informations préfectorales, INSEE et éventuellement BD TOPO pour les enjeux exposés (bâtiments, accessibilité) ; vérifier licences et comparabilité.
+5. **Comparer des options sans inventer des ressources :** sélection des territoires à investiguer, hypothèses de surveillance et besoins de données internes du SDIS pour valider la faisabilité.
+
+## 6. RACER — grille d'examen des KPI
+
+Le terme RACER a été mentionné dans les notes du professeur ; **son développement exact doit être confirmé dans le support de cours**. En attendant, évaluer explicitement pour chaque KPI : pertinence pour la décision, qualité et traçabilité, comparabilité, reproductibilité, robustesse et coût/effort de collecte. Ne pas attribuer une définition officielle de l'acronyme sans source.
+
+## 7. Restitution Streamlit + Plotly
+
+1. **Diagnostic 2021–2025 :** K01, K02, saisonnalité et distributions par commune.
+2. **Priorisation territoriale :** carte communale, K03 corrigé, concentration, tailles d'échantillon et incertitudes.
+3. **Danger météo :** K06/K07 et matrice des jours, sur les seules saisons communes observées.
+4. **Qualité, sources et recommandations :** données manquantes, limites, scénarios à discuter avec le SDIS.
+
+**Statut :** catalogue recadré ; données techniques traitées ; validation des définitions et enrichissement analytique encore nécessaires. Ne pas revendiquer de ROI avant de disposer de coûts, moyens engagés et effet mesurable.
