@@ -113,6 +113,7 @@ def convert(source: Path, output: Path) -> pd.DataFrame:
         "id_incendie": ids,
         "code_insee": df["code insee"].str.strip(),
         "date_alerte": dates.dt.strftime("%Y-%m-%d"),
+        "date_heure_alerte": dates.dt.strftime("%Y-%m-%d %H:%M:%S"),
         "surface_brulee_ha": surface_totale,
         "surface_foret_ha": surface_foret,
     })

@@ -124,6 +124,20 @@ def incendies(raw: pd.DataFrame, qa: dict) -> pd.DataFrame:
         errors="coerce",
     ).dt.normalize()
 
+    # Conserver l'heure de premiere alerte si elle figure dans l'export BDIFF.
+    # La date quotidienne reste utilisee pour les KPI meteo.
+    if "date_heure_alerte" in df.columns:
+        df["date_heure_alerte"] = pd.to_datetime(
+            df["date_heure_alerte"],
+            format="%Y-%m-%d %H:%M:%S",
+            errors="coerce",
+        )
+        qa["incendies_heures_alerte_manquantes"] = int(
+            df["date_heure_alerte"].isna().sum()
+        )
+    else:
+        qa["incendies_heures_alerte_manquantes"] = len(df)
+
     df["surface_brulee_ha"] = number(
         df["surface_brulee_ha"]
     )
