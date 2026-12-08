@@ -1,4 +1,4 @@
-﻿from pathlib import Path
+from pathlib import Path
 import pandas as pd
 
 BASE = Path("docs/analyse")
@@ -73,10 +73,8 @@ if not non_trouvees.empty:
 
 df = df.drop(columns="_merge")
 
-if len(df) != 46:
-    raise ValueError(
-        f"Nombre inattendu de communes : {len(df)}"
-    )
+if df.empty:
+    raise ValueError("Aucune commune enrichie.")
 
 # 5. Classements descriptifs
 df["population_municipale_2023"] = (
@@ -134,7 +132,7 @@ rapport = [
     "- La population municipale ne mesure pas directement",
     "  la population exposee a un feu de foret.",
     "- Aucun taux de risque individuel n'est calcule.",
-    "- Les incendies couvrent 2021-2025, tandis que",
+    "- Les incendies couvrent 2019-2025, tandis que",
     "  la population correspond au millesime 2023.",
     "- La proximite habitat-foret doit encore etre etudiee.",
     ""
