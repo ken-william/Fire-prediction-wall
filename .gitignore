@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Agents internes (orchestration IA locale, non versionnée)
+.agents/

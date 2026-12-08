@@ -1,0 +1,2347 @@
+{
+  "department": "77",
+  "department_name": "Seine-et-Marne",
+  "scale": {
+    "1": "Vert (Faible)",
+    "2": "Jaune (Modéré)",
+    "3": "Orange (Élevé)",
+    "4": "Rouge (Très élevé)"
+  },
+  "years": {
+    "2024": {
+      "total": 120,
+      "vert": 120,
+      "jaune": 0,
+      "orange": 0,
+      "rouge": 0,
+      "valid_start": "2024-06-04",
+      "valid_end": "2024-10-01"
+    },
+    "2025": {
+      "total": 120,
+      "vert": 98,
+      "jaune": 21,
+      "orange": 1,
+      "rouge": 0,
+      "valid_start": "2025-06-04",
+      "valid_end": "2025-10-01"
+    },
+    "2026": {
+      "total": 131,
+      "vert": 42,
+      "jaune": 62,
+      "orange": 27,
+      "rouge": 0,
+      "valid_start": "2026-05-29",
+      "valid_end": "2026-10-06"
+    }
+  },
+  "orange_2026_july_streak": [
+    "2026-07-05",
+    "2026-07-06",
+    "2026-07-07",
+    "2026-07-08",
+    "2026-07-09",
+    "2026-07-10",
+    "2026-07-11",
+    "2026-07-12",
+    "2026-07-13",
+    "2026-07-14",
+    "2026-07-15"
+  ],
+  "orange_2026_all_dates": [
+    "2026-06-25",
+    "2026-06-26",
+    "2026-06-27",
+    "2026-07-05",
+    "2026-07-06",
+    "2026-07-07",
+    "2026-07-08",
+    "2026-07-09",
+    "2026-07-10",
+    "2026-07-11",
+    "2026-07-12",
+    "2026-07-13",
+    "2026-07-14",
+    "2026-07-15",
+    "2026-07-21",
+    "2026-07-29",
+    "2026-07-30",
+    "2026-08-03",
+    "2026-08-11",
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14",
+    "2026-08-15",
+    "2026-08-17",
+    "2026-08-18",
+    "2026-08-19",
+    "2026-08-24"
+  ],
+  "matrix_2024_2025": {
+    "fire_days": {
+      "total": 56,
+      "in_campaign": 30,
+      "out_campaign": 26,
+      "vert": 24,
+      "jaune": 6,
+      "orange": 0,
+      "rouge": 0,
+      "pct_jaune_in_campaign": 20.0,
+      "pct_jaune_full_year": 10.71,
+      "pct_orange_in_campaign": 0.0,
+      "pct_orange_full_year": 0.0
+    },
+    "fires": {
+      "total": 65,
+      "in_campaign": 36,
+      "out_campaign": 29,
+      "vert": 26,
+      "jaune": 10,
+      "orange": 0,
+      "rouge": 0,
+      "pct_jaune_in_campaign": 27.78,
+      "pct_jaune_full_year": 15.38,
+      "pct_orange_in_campaign": 0.0,
+      "pct_orange_full_year": 0.0,
+      "surface_ha_out_campaign": 3.1115,
+      "surface_ha_vert": 0.8318,
+      "surface_ha_jaune": 0.0524,
+      "surface_ha_orange": 0.0
+    }
+  },
+  "daily": {
+    "2024": [
+      {
+        "pub_date": "2024-06-03",
+        "valid_date": "2024-06-04",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-04",
+        "valid_date": "2024-06-05",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-05",
+        "valid_date": "2024-06-06",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-06",
+        "valid_date": "2024-06-07",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-07",
+        "valid_date": "2024-06-08",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-08",
+        "valid_date": "2024-06-09",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-09",
+        "valid_date": "2024-06-10",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-10",
+        "valid_date": "2024-06-11",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-11",
+        "valid_date": "2024-06-12",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-12",
+        "valid_date": "2024-06-13",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-13",
+        "valid_date": "2024-06-14",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-14",
+        "valid_date": "2024-06-15",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-15",
+        "valid_date": "2024-06-16",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-16",
+        "valid_date": "2024-06-17",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-17",
+        "valid_date": "2024-06-18",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-18",
+        "valid_date": "2024-06-19",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-19",
+        "valid_date": "2024-06-20",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-20",
+        "valid_date": "2024-06-21",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-21",
+        "valid_date": "2024-06-22",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-22",
+        "valid_date": "2024-06-23",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-23",
+        "valid_date": "2024-06-24",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-24",
+        "valid_date": "2024-06-25",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-25",
+        "valid_date": "2024-06-26",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-26",
+        "valid_date": "2024-06-27",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-27",
+        "valid_date": "2024-06-28",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-28",
+        "valid_date": "2024-06-29",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-29",
+        "valid_date": "2024-06-30",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-06-30",
+        "valid_date": "2024-07-01",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-01",
+        "valid_date": "2024-07-02",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-02",
+        "valid_date": "2024-07-03",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-03",
+        "valid_date": "2024-07-04",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-04",
+        "valid_date": "2024-07-05",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-05",
+        "valid_date": "2024-07-06",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-06",
+        "valid_date": "2024-07-07",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-07",
+        "valid_date": "2024-07-08",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-08",
+        "valid_date": "2024-07-09",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-09",
+        "valid_date": "2024-07-10",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-10",
+        "valid_date": "2024-07-11",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-11",
+        "valid_date": "2024-07-12",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-12",
+        "valid_date": "2024-07-13",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-13",
+        "valid_date": "2024-07-14",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-14",
+        "valid_date": "2024-07-15",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-15",
+        "valid_date": "2024-07-16",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-16",
+        "valid_date": "2024-07-17",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-17",
+        "valid_date": "2024-07-18",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-18",
+        "valid_date": "2024-07-19",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-19",
+        "valid_date": "2024-07-20",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-20",
+        "valid_date": "2024-07-21",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-21",
+        "valid_date": "2024-07-22",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-22",
+        "valid_date": "2024-07-23",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-23",
+        "valid_date": "2024-07-24",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-24",
+        "valid_date": "2024-07-25",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-25",
+        "valid_date": "2024-07-26",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-26",
+        "valid_date": "2024-07-27",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-27",
+        "valid_date": "2024-07-28",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-28",
+        "valid_date": "2024-07-29",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-29",
+        "valid_date": "2024-07-30",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-30",
+        "valid_date": "2024-07-31",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-07-31",
+        "valid_date": "2024-08-01",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-01",
+        "valid_date": "2024-08-02",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-02",
+        "valid_date": "2024-08-03",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-03",
+        "valid_date": "2024-08-04",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-04",
+        "valid_date": "2024-08-05",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-05",
+        "valid_date": "2024-08-06",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-06",
+        "valid_date": "2024-08-07",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-07",
+        "valid_date": "2024-08-08",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-08",
+        "valid_date": "2024-08-09",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-09",
+        "valid_date": "2024-08-10",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-10",
+        "valid_date": "2024-08-11",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-11",
+        "valid_date": "2024-08-12",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-12",
+        "valid_date": "2024-08-13",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-13",
+        "valid_date": "2024-08-14",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-14",
+        "valid_date": "2024-08-15",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-15",
+        "valid_date": "2024-08-16",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-16",
+        "valid_date": "2024-08-17",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-17",
+        "valid_date": "2024-08-18",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-18",
+        "valid_date": "2024-08-19",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-19",
+        "valid_date": "2024-08-20",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-20",
+        "valid_date": "2024-08-21",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-21",
+        "valid_date": "2024-08-22",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-22",
+        "valid_date": "2024-08-23",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-23",
+        "valid_date": "2024-08-24",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-24",
+        "valid_date": "2024-08-25",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-25",
+        "valid_date": "2024-08-26",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-26",
+        "valid_date": "2024-08-27",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-27",
+        "valid_date": "2024-08-28",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-28",
+        "valid_date": "2024-08-29",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-29",
+        "valid_date": "2024-08-30",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-30",
+        "valid_date": "2024-08-31",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-08-31",
+        "valid_date": "2024-09-01",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-01",
+        "valid_date": "2024-09-02",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-02",
+        "valid_date": "2024-09-03",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-03",
+        "valid_date": "2024-09-04",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-04",
+        "valid_date": "2024-09-05",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-05",
+        "valid_date": "2024-09-06",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-06",
+        "valid_date": "2024-09-07",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-07",
+        "valid_date": "2024-09-08",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-08",
+        "valid_date": "2024-09-09",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-09",
+        "valid_date": "2024-09-10",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-10",
+        "valid_date": "2024-09-11",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-11",
+        "valid_date": "2024-09-12",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-12",
+        "valid_date": "2024-09-13",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-13",
+        "valid_date": "2024-09-14",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-14",
+        "valid_date": "2024-09-15",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-15",
+        "valid_date": "2024-09-16",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-16",
+        "valid_date": "2024-09-17",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-17",
+        "valid_date": "2024-09-18",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-18",
+        "valid_date": "2024-09-19",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-19",
+        "valid_date": "2024-09-20",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-20",
+        "valid_date": "2024-09-21",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-21",
+        "valid_date": "2024-09-22",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-22",
+        "valid_date": "2024-09-23",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-23",
+        "valid_date": "2024-09-24",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-24",
+        "valid_date": "2024-09-25",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-25",
+        "valid_date": "2024-09-26",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-26",
+        "valid_date": "2024-09-27",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-27",
+        "valid_date": "2024-09-28",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-28",
+        "valid_date": "2024-09-29",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-29",
+        "valid_date": "2024-09-30",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2024-09-30",
+        "valid_date": "2024-10-01",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      }
+    ],
+    "2025": [
+      {
+        "pub_date": "2025-06-03",
+        "valid_date": "2025-06-04",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-04",
+        "valid_date": "2025-06-05",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-05",
+        "valid_date": "2025-06-06",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-06",
+        "valid_date": "2025-06-07",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-07",
+        "valid_date": "2025-06-08",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-08",
+        "valid_date": "2025-06-09",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-09",
+        "valid_date": "2025-06-10",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-10",
+        "valid_date": "2025-06-11",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-11",
+        "valid_date": "2025-06-12",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-12",
+        "valid_date": "2025-06-13",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-13",
+        "valid_date": "2025-06-14",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-14",
+        "valid_date": "2025-06-15",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-15",
+        "valid_date": "2025-06-16",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-16",
+        "valid_date": "2025-06-17",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-17",
+        "valid_date": "2025-06-18",
+        "niveau_j1": 1,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-06-18",
+        "valid_date": "2025-06-19",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-06-19",
+        "valid_date": "2025-06-20",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-06-20",
+        "valid_date": "2025-06-21",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-06-21",
+        "valid_date": "2025-06-22",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-06-22",
+        "valid_date": "2025-06-23",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-06-23",
+        "valid_date": "2025-06-24",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-06-24",
+        "valid_date": "2025-06-25",
+        "niveau_j1": 2,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-25",
+        "valid_date": "2025-06-26",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-26",
+        "valid_date": "2025-06-27",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-27",
+        "valid_date": "2025-06-28",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-06-28",
+        "valid_date": "2025-06-29",
+        "niveau_j1": 1,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-06-29",
+        "valid_date": "2025-06-30",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-06-30",
+        "valid_date": "2025-07-01",
+        "niveau_j1": 2,
+        "niveau_j2": 3
+      },
+      {
+        "pub_date": "2025-07-01",
+        "valid_date": "2025-07-02",
+        "niveau_j1": 3,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-07-02",
+        "valid_date": "2025-07-03",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-03",
+        "valid_date": "2025-07-04",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-07-04",
+        "valid_date": "2025-07-05",
+        "niveau_j1": 2,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-05",
+        "valid_date": "2025-07-06",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-06",
+        "valid_date": "2025-07-07",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-07",
+        "valid_date": "2025-07-08",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-08",
+        "valid_date": "2025-07-09",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-09",
+        "valid_date": "2025-07-10",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-10",
+        "valid_date": "2025-07-11",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-11",
+        "valid_date": "2025-07-12",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-12",
+        "valid_date": "2025-07-13",
+        "niveau_j1": 1,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-07-13",
+        "valid_date": "2025-07-14",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-07-14",
+        "valid_date": "2025-07-15",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-07-15",
+        "valid_date": "2025-07-16",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-16",
+        "valid_date": "2025-07-17",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-17",
+        "valid_date": "2025-07-18",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-18",
+        "valid_date": "2025-07-19",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-19",
+        "valid_date": "2025-07-20",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-20",
+        "valid_date": "2025-07-21",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-21",
+        "valid_date": "2025-07-22",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-22",
+        "valid_date": "2025-07-23",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-23",
+        "valid_date": "2025-07-24",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-24",
+        "valid_date": "2025-07-25",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-25",
+        "valid_date": "2025-07-26",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-26",
+        "valid_date": "2025-07-27",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-27",
+        "valid_date": "2025-07-28",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-28",
+        "valid_date": "2025-07-29",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-29",
+        "valid_date": "2025-07-30",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-30",
+        "valid_date": "2025-07-31",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-07-31",
+        "valid_date": "2025-08-01",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-01",
+        "valid_date": "2025-08-02",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-02",
+        "valid_date": "2025-08-03",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-03",
+        "valid_date": "2025-08-04",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-04",
+        "valid_date": "2025-08-05",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-05",
+        "valid_date": "2025-08-06",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-06",
+        "valid_date": "2025-08-07",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-07",
+        "valid_date": "2025-08-08",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-08",
+        "valid_date": "2025-08-09",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-09",
+        "valid_date": "2025-08-10",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-10",
+        "valid_date": "2025-08-11",
+        "niveau_j1": 1,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-08-11",
+        "valid_date": "2025-08-12",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-08-12",
+        "valid_date": "2025-08-13",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-08-13",
+        "valid_date": "2025-08-14",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-08-14",
+        "valid_date": "2025-08-15",
+        "niveau_j1": 2,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-15",
+        "valid_date": "2025-08-16",
+        "niveau_j1": 1,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-08-16",
+        "valid_date": "2025-08-17",
+        "niveau_j1": 2,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-17",
+        "valid_date": "2025-08-18",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-18",
+        "valid_date": "2025-08-19",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-19",
+        "valid_date": "2025-08-20",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-20",
+        "valid_date": "2025-08-21",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-21",
+        "valid_date": "2025-08-22",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-22",
+        "valid_date": "2025-08-23",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-23",
+        "valid_date": "2025-08-24",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-24",
+        "valid_date": "2025-08-25",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-25",
+        "valid_date": "2025-08-26",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-08-26",
+        "valid_date": "2025-08-27",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2025-08-27",
+        "valid_date": "2025-08-28",
+        "niveau_j1": 2,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-28",
+        "valid_date": "2025-08-29",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-29",
+        "valid_date": "2025-08-30",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-30",
+        "valid_date": "2025-08-31",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-08-31",
+        "valid_date": "2025-09-01",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-01",
+        "valid_date": "2025-09-02",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-02",
+        "valid_date": "2025-09-03",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-03",
+        "valid_date": "2025-09-04",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-04",
+        "valid_date": "2025-09-05",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-05",
+        "valid_date": "2025-09-06",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-06",
+        "valid_date": "2025-09-07",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-07",
+        "valid_date": "2025-09-08",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-08",
+        "valid_date": "2025-09-09",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-09",
+        "valid_date": "2025-09-10",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-10",
+        "valid_date": "2025-09-11",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-11",
+        "valid_date": "2025-09-12",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-12",
+        "valid_date": "2025-09-13",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-13",
+        "valid_date": "2025-09-14",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-14",
+        "valid_date": "2025-09-15",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-15",
+        "valid_date": "2025-09-16",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-16",
+        "valid_date": "2025-09-17",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-17",
+        "valid_date": "2025-09-18",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-18",
+        "valid_date": "2025-09-19",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-19",
+        "valid_date": "2025-09-20",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-20",
+        "valid_date": "2025-09-21",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-21",
+        "valid_date": "2025-09-22",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-22",
+        "valid_date": "2025-09-23",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-23",
+        "valid_date": "2025-09-24",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-24",
+        "valid_date": "2025-09-25",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-25",
+        "valid_date": "2025-09-26",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-26",
+        "valid_date": "2025-09-27",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-27",
+        "valid_date": "2025-09-28",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-28",
+        "valid_date": "2025-09-29",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-29",
+        "valid_date": "2025-09-30",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2025-09-30",
+        "valid_date": "2025-10-01",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      }
+    ],
+    "2026": [
+      {
+        "pub_date": "2026-05-28",
+        "valid_date": "2026-05-29",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-05-29",
+        "valid_date": "2026-05-30",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-05-30",
+        "valid_date": "2026-05-31",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-05-31",
+        "valid_date": "2026-06-01",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-01",
+        "valid_date": "2026-06-02",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-02",
+        "valid_date": "2026-06-03",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-03",
+        "valid_date": "2026-06-04",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-04",
+        "valid_date": "2026-06-05",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-05",
+        "valid_date": "2026-06-06",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-06",
+        "valid_date": "2026-06-07",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-07",
+        "valid_date": "2026-06-08",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-08",
+        "valid_date": "2026-06-09",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-09",
+        "valid_date": "2026-06-10",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-10",
+        "valid_date": "2026-06-11",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-11",
+        "valid_date": "2026-06-12",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-12",
+        "valid_date": "2026-06-13",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-13",
+        "valid_date": "2026-06-14",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-14",
+        "valid_date": "2026-06-15",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-15",
+        "valid_date": "2026-06-16",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-16",
+        "valid_date": "2026-06-17",
+        "niveau_j1": 1,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-06-17",
+        "valid_date": "2026-06-18",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-06-18",
+        "valid_date": "2026-06-19",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-06-19",
+        "valid_date": "2026-06-20",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-06-20",
+        "valid_date": "2026-06-21",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-06-21",
+        "valid_date": "2026-06-22",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-06-22",
+        "valid_date": "2026-06-23",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-06-23",
+        "valid_date": "2026-06-24",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-06-24",
+        "valid_date": "2026-06-25",
+        "niveau_j1": 3,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-06-25",
+        "valid_date": "2026-06-26",
+        "niveau_j1": 3,
+        "niveau_j2": 3
+      },
+      {
+        "pub_date": "2026-06-26",
+        "valid_date": "2026-06-27",
+        "niveau_j1": 3,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-06-27",
+        "valid_date": "2026-06-28",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-06-28",
+        "valid_date": "2026-06-29",
+        "niveau_j1": 1,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-06-29",
+        "valid_date": "2026-06-30",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-06-30",
+        "valid_date": "2026-07-01",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-01",
+        "valid_date": "2026-07-02",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-02",
+        "valid_date": "2026-07-03",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-03",
+        "valid_date": "2026-07-04",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-04",
+        "valid_date": "2026-07-05",
+        "niveau_j1": 3,
+        "niveau_j2": 3
+      },
+      {
+        "pub_date": "2026-07-05",
+        "valid_date": "2026-07-06",
+        "niveau_j1": 3,
+        "niveau_j2": 3
+      },
+      {
+        "pub_date": "2026-07-06",
+        "valid_date": "2026-07-07",
+        "niveau_j1": 3,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-07",
+        "valid_date": "2026-07-08",
+        "niveau_j1": 3,
+        "niveau_j2": 3
+      },
+      {
+        "pub_date": "2026-07-08",
+        "valid_date": "2026-07-09",
+        "niveau_j1": 3,
+        "niveau_j2": 3
+      },
+      {
+        "pub_date": "2026-07-09",
+        "valid_date": "2026-07-10",
+        "niveau_j1": 3,
+        "niveau_j2": 3
+      },
+      {
+        "pub_date": "2026-07-10",
+        "valid_date": "2026-07-11",
+        "niveau_j1": 3,
+        "niveau_j2": 3
+      },
+      {
+        "pub_date": "2026-07-11",
+        "valid_date": "2026-07-12",
+        "niveau_j1": 3,
+        "niveau_j2": 3
+      },
+      {
+        "pub_date": "2026-07-12",
+        "valid_date": "2026-07-13",
+        "niveau_j1": 3,
+        "niveau_j2": 3
+      },
+      {
+        "pub_date": "2026-07-13",
+        "valid_date": "2026-07-14",
+        "niveau_j1": 3,
+        "niveau_j2": 3
+      },
+      {
+        "pub_date": "2026-07-14",
+        "valid_date": "2026-07-15",
+        "niveau_j1": 3,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-15",
+        "valid_date": "2026-07-16",
+        "niveau_j1": 2,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-07-16",
+        "valid_date": "2026-07-17",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-17",
+        "valid_date": "2026-07-18",
+        "niveau_j1": 1,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-18",
+        "valid_date": "2026-07-19",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-19",
+        "valid_date": "2026-07-20",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-20",
+        "valid_date": "2026-07-21",
+        "niveau_j1": 3,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-21",
+        "valid_date": "2026-07-22",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-22",
+        "valid_date": "2026-07-23",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-23",
+        "valid_date": "2026-07-24",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-24",
+        "valid_date": "2026-07-25",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-25",
+        "valid_date": "2026-07-26",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-26",
+        "valid_date": "2026-07-27",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-27",
+        "valid_date": "2026-07-28",
+        "niveau_j1": 2,
+        "niveau_j2": 3
+      },
+      {
+        "pub_date": "2026-07-28",
+        "valid_date": "2026-07-29",
+        "niveau_j1": 3,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-29",
+        "valid_date": "2026-07-30",
+        "niveau_j1": 3,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-30",
+        "valid_date": "2026-07-31",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-07-31",
+        "valid_date": "2026-08-01",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-01",
+        "valid_date": "2026-08-02",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-02",
+        "valid_date": "2026-08-03",
+        "niveau_j1": 3,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-03",
+        "valid_date": "2026-08-04",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-04",
+        "valid_date": "2026-08-05",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-05",
+        "valid_date": "2026-08-06",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-06",
+        "valid_date": "2026-08-07",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-07",
+        "valid_date": "2026-08-08",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-08",
+        "valid_date": "2026-08-09",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-09",
+        "valid_date": "2026-08-10",
+        "niveau_j1": 2,
+        "niveau_j2": 3
+      },
+      {
+        "pub_date": "2026-08-10",
+        "valid_date": "2026-08-11",
+        "niveau_j1": 3,
+        "niveau_j2": 3
+      },
+      {
+        "pub_date": "2026-08-11",
+        "valid_date": "2026-08-12",
+        "niveau_j1": 3,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-12",
+        "valid_date": "2026-08-13",
+        "niveau_j1": 3,
+        "niveau_j2": 3
+      },
+      {
+        "pub_date": "2026-08-13",
+        "valid_date": "2026-08-14",
+        "niveau_j1": 3,
+        "niveau_j2": 3
+      },
+      {
+        "pub_date": "2026-08-14",
+        "valid_date": "2026-08-15",
+        "niveau_j1": 3,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-15",
+        "valid_date": "2026-08-16",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-16",
+        "valid_date": "2026-08-17",
+        "niveau_j1": 3,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-17",
+        "valid_date": "2026-08-18",
+        "niveau_j1": 3,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-18",
+        "valid_date": "2026-08-19",
+        "niveau_j1": 3,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-19",
+        "valid_date": "2026-08-20",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-20",
+        "valid_date": "2026-08-21",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-21",
+        "valid_date": "2026-08-22",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-22",
+        "valid_date": "2026-08-23",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-23",
+        "valid_date": "2026-08-24",
+        "niveau_j1": 3,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-08-24",
+        "valid_date": "2026-08-25",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-08-25",
+        "valid_date": "2026-08-26",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-08-26",
+        "valid_date": "2026-08-27",
+        "niveau_j1": 2,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-08-27",
+        "valid_date": "2026-08-28",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-08-28",
+        "valid_date": "2026-08-29",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-08-29",
+        "valid_date": "2026-08-30",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-08-30",
+        "valid_date": "2026-08-31",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-08-31",
+        "valid_date": "2026-09-01",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-09-01",
+        "valid_date": "2026-09-02",
+        "niveau_j1": 1,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-02",
+        "valid_date": "2026-09-03",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-03",
+        "valid_date": "2026-09-04",
+        "niveau_j1": 2,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-09-04",
+        "valid_date": "2026-09-05",
+        "niveau_j1": 1,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-05",
+        "valid_date": "2026-09-06",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-06",
+        "valid_date": "2026-09-07",
+        "niveau_j1": 2,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-09-07",
+        "valid_date": "2026-09-08",
+        "niveau_j1": 2,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-09-08",
+        "valid_date": "2026-09-09",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-09-09",
+        "valid_date": "2026-09-10",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-09-10",
+        "valid_date": "2026-09-11",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-09-11",
+        "valid_date": "2026-09-12",
+        "niveau_j1": 1,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-12",
+        "valid_date": "2026-09-13",
+        "niveau_j1": 2,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-09-13",
+        "valid_date": "2026-09-14",
+        "niveau_j1": 1,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-14",
+        "valid_date": "2026-09-15",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-15",
+        "valid_date": "2026-09-16",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-16",
+        "valid_date": "2026-09-17",
+        "niveau_j1": 2,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-09-17",
+        "valid_date": "2026-09-18",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-18",
+        "valid_date": "2026-09-19",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-19",
+        "valid_date": "2026-09-20",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-20",
+        "valid_date": "2026-09-21",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-21",
+        "valid_date": "2026-09-22",
+        "niveau_j1": 2,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-09-22",
+        "valid_date": "2026-09-23",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-23",
+        "valid_date": "2026-09-24",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-24",
+        "valid_date": "2026-09-25",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-25",
+        "valid_date": "2026-09-26",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-26",
+        "valid_date": "2026-09-27",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-27",
+        "valid_date": "2026-09-28",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-28",
+        "valid_date": "2026-09-29",
+        "niveau_j1": 2,
+        "niveau_j2": 2
+      },
+      {
+        "pub_date": "2026-09-29",
+        "valid_date": "2026-09-30",
+        "niveau_j1": 2,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-09-30",
+        "valid_date": "2026-10-01",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-10-01",
+        "valid_date": "2026-10-02",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-10-02",
+        "valid_date": "2026-10-03",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-10-03",
+        "valid_date": "2026-10-04",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-10-04",
+        "valid_date": "2026-10-05",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      },
+      {
+        "pub_date": "2026-10-05",
+        "valid_date": "2026-10-06",
+        "niveau_j1": 1,
+        "niveau_j2": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,687 @@
+{
+  "department": "77",
+  "department_name": "Seine-et-Marne",
+  "locations": [
+    {
+      "id": "fontainebleau",
+      "name": "Massif de Fontainebleau",
+      "aliases": [
+        "fontainebleau",
+        "massif de fontainebleau",
+        "foret de fontainebleau",
+        "forêt de fontainebleau",
+        "fontainebleau forest",
+        "77186"
+      ],
+      "coords": [
+        2.6817,
+        48.4236
+      ],
+      "zoom": 12.2,
+      "pitch3d": 60,
+      "bearing": -18,
+      "zone": "fontainebleau",
+      "summary": "Cœur du massif forestier (107 feux BDIFF sur la commune, 159 feux / 72,0 % sur le massif élargi 12 communes). Forte fréquentation, surveillance optique Pyronear active.",
+      "bdiff_insee_codes": [
+        "77186"
+      ],
+      "bdiff_fires": 107,
+      "bdiff_ha": 21.4095,
+      "recommended_units": [
+        "ccf",
+        "pompiers",
+        "police",
+        "dragon77",
+        "pyronear"
+      ]
+    },
+    {
+      "id": "trois_pignons",
+      "name": "Massif des Trois-Pignons",
+      "aliases": [
+        "trois-pignons",
+        "trois pignons",
+        "3 pignons",
+        "noisy-sur-ecole",
+        "noisy-sur-école",
+        "arbonne",
+        "vaudoue",
+        "megafeu",
+        "mégafeu",
+        "megafire"
+      ],
+      "coords": [
+        2.548,
+        48.382
+      ],
+      "zoom": 13.0,
+      "pitch3d": 62,
+      "bearing": -12,
+      "zone": "fontainebleau",
+      "summary": "Secteur sableux à pins sylvestres et tourbe, épicentre du mégafeu historique des 12–13 juillet 2026 (1 960 ha, 48 jours de lutte, 1 000 pompiers, 104 agriculteurs).",
+      "bdiff_insee_codes": [
+        "77339",
+        "77485",
+        "77006",
+        "77001"
+      ],
+      "bdiff_fires": 23,
+      "bdiff_ha": 4.7949,
+      "recommended_units": [
+        "ccf",
+        "pompiers",
+        "agriculteurs",
+        "dragon77",
+        "police",
+        "pyronear"
+      ]
+    },
+    {
+      "id": "la_faisanderie",
+      "name": "La Faisanderie (ONF)",
+      "aliases": [
+        "la faisanderie",
+        "faisanderie",
+        "onf",
+        "office national des forets",
+        "franchard"
+      ],
+      "coords": [
+        2.6793,
+        48.4066
+      ],
+      "zoom": 13.8,
+      "pitch3d": 60,
+      "bearing": -25,
+      "zone": "fontainebleau",
+      "summary": "Pôle forestier ONF à l'ouest de Fontainebleau, flanc est touché lors du mégafeu de juillet 2026 et corridor clé d'interface forêt-route (RN7 / A6).",
+      "bdiff_insee_codes": [
+        "77186"
+      ],
+      "bdiff_fires": 107,
+      "bdiff_ha": 21.4095,
+      "recommended_units": [
+        "ccf",
+        "pompiers",
+        "police",
+        "pyronear"
+      ]
+    },
+    {
+      "id": "nemours",
+      "name": "Nemours",
+      "aliases": [
+        "nemours",
+        "vallee du loing",
+        "vallée du loing",
+        "sud massif",
+        "77333"
+      ],
+      "coords": [
+        2.7187,
+        48.2633
+      ],
+      "zoom": 12.8,
+      "pitch3d": 58,
+      "bearing": 10,
+      "zone": "fontainebleau",
+      "summary": "2e commune la plus touchée de Seine-et-Marne (12 feux, 2,25 ha BDIFF 2019–2025). Verrou sud du massif de Fontainebleau et point d'appui CIS Sud.",
+      "bdiff_insee_codes": [
+        "77333"
+      ],
+      "bdiff_fires": 12,
+      "bdiff_ha": 2.2532,
+      "recommended_units": [
+        "ccf",
+        "pompiers",
+        "police",
+        "pyronear"
+      ]
+    },
+    {
+      "id": "barbizon",
+      "name": "Barbizon",
+      "aliases": [
+        "barbizon",
+        "gorges d'apremont",
+        "apremont",
+        "interface nord-ouest",
+        "77022"
+      ],
+      "coords": [
+        2.6034,
+        48.4472
+      ],
+      "zoom": 13.5,
+      "pitch3d": 60,
+      "bearing": 15,
+      "zone": "fontainebleau",
+      "summary": "Interface forêt-urbain (WUI) majeure en lisière nord-ouest du massif (Gorges d'Apremont). Forte vulnérabilité patrimoniale et touristique.",
+      "bdiff_insee_codes": [
+        "77022"
+      ],
+      "bdiff_fires": 0,
+      "bdiff_ha": 0.0,
+      "recommended_units": [
+        "ccf",
+        "police",
+        "pompiers"
+      ]
+    },
+    {
+      "id": "melun_sdis77",
+      "name": "Melun — État-Major SDIS 77",
+      "aliases": [
+        "melun",
+        "sdis",
+        "sdis 77",
+        "sdis77",
+        "etat-major",
+        "état-major",
+        "codis",
+        "hq",
+        "commandement",
+        "77288"
+      ],
+      "coords": [
+        2.6317,
+        48.5537
+      ],
+      "zoom": 12.5,
+      "pitch3d": 55,
+      "bearing": 0,
+      "zone": "reste_77",
+      "summary": "Siège de l'État-Major et du CODIS 77 (56 avenue de Corbeil, Melun). Centre névralgique de coordination départementale et d'engagement des renforts.",
+      "bdiff_insee_codes": [
+        "77288"
+      ],
+      "bdiff_fires": 0,
+      "bdiff_ha": 0.0,
+      "recommended_units": [
+        "ccf",
+        "pompiers",
+        "dragon77",
+        "police"
+      ]
+    },
+    {
+      "id": "meaux",
+      "name": "Meaux",
+      "aliases": [
+        "meaux",
+        "nord 77",
+        "pays de meaux",
+        "vallee de la marne",
+        "77284"
+      ],
+      "coords": [
+        2.9035,
+        48.9573
+      ],
+      "zoom": 12.2,
+      "pitch3d": 55,
+      "bearing": 0,
+      "zone": "reste_77",
+      "summary": "Pôle opérationnel Nord Seine-et-Marne (CSP Meaux). Couverture des boisements de la vallée de la Marne et des interfaces périurbaines nord.",
+      "bdiff_insee_codes": [
+        "77284"
+      ],
+      "bdiff_fires": 0,
+      "bdiff_ha": 0.0,
+      "recommended_units": [
+        "ccf",
+        "pompiers",
+        "police"
+      ]
+    },
+    {
+      "id": "provins",
+      "name": "Provins",
+      "aliases": [
+        "provins",
+        "est 77",
+        "brie provinoise",
+        "77379"
+      ],
+      "coords": [
+        3.2845,
+        48.5629
+      ],
+      "zoom": 12.5,
+      "pitch3d": 55,
+      "bearing": -10,
+      "zone": "reste_77",
+      "summary": "Pôle Est du département au cœur des grandes cultures briardes. Point d'appui clé pour les feux d'espaces naturels/travaux agricoles du Reste 77.",
+      "bdiff_insee_codes": [
+        "77379"
+      ],
+      "bdiff_fires": 1,
+      "bdiff_ha": 0.0004,
+      "recommended_units": [
+        "ccf",
+        "agriculteurs",
+        "pompiers"
+      ]
+    },
+    {
+      "id": "coulommiers",
+      "name": "Coulommiers",
+      "aliases": [
+        "coulommiers",
+        "centre-est",
+        "grand morin",
+        "77131"
+      ],
+      "coords": [
+        3.0918,
+        48.8096
+      ],
+      "zoom": 12.5,
+      "pitch3d": 55,
+      "bearing": 0,
+      "zone": "reste_77",
+      "summary": "Pôle Centre-Est (vallée du Grand Morin). Appui rapide vers la Forêt de Crécy et le plateau de la Brie agricole.",
+      "bdiff_insee_codes": [
+        "77131"
+      ],
+      "bdiff_fires": 0,
+      "bdiff_ha": 0.0,
+      "recommended_units": [
+        "ccf",
+        "agriculteurs",
+        "pompiers"
+      ]
+    },
+    {
+      "id": "crecy",
+      "name": "Forêt de Crécy",
+      "aliases": [
+        "crecy",
+        "crécy",
+        "foret de crecy",
+        "forêt de crecy",
+        "crecy-la-chapelle",
+        "crécy-la-chapelle",
+        "lumigny",
+        "pezarches"
+      ],
+      "coords": [
+        2.9084,
+        48.785
+      ],
+      "zoom": 12.6,
+      "pitch3d": 58,
+      "bearing": 5,
+      "zone": "reste_77",
+      "summary": "Massif domanial de ~2 200 ha en Brie boisée. 6 feux BDIFF sur les communes forestières riveraines (Hautefeuille, Pézarches, Lumigny-Nesles-Ormeaux).",
+      "bdiff_insee_codes": [
+        "77224",
+        "77360",
+        "77264"
+      ],
+      "bdiff_fires": 6,
+      "bdiff_ha": 0.391,
+      "recommended_units": [
+        "ccf",
+        "pompiers",
+        "agriculteurs"
+      ]
+    },
+    {
+      "id": "villefermoy",
+      "name": "Forêt de Villefermoy",
+      "aliases": [
+        "villefermoy",
+        "foret de villefermoy",
+        "forêt de villefermoy",
+        "chatelet-en-brie",
+        "fontaine-le-port",
+        "echouboulains"
+      ],
+      "coords": [
+        2.865,
+        48.5
+      ],
+      "zoom": 12.6,
+      "pitch3d": 58,
+      "bearing": -8,
+      "zone": "reste_77",
+      "summary": "Grand massif domanial (~2 600 ha) entre Melun et Provins. Corridor forestier stratégique du Reste 77 à faible densité de capteurs fixes.",
+      "bdiff_insee_codes": [
+        "77100"
+      ],
+      "bdiff_fires": 1,
+      "bdiff_ha": 0.002,
+      "recommended_units": [
+        "ccf",
+        "pompiers",
+        "agriculteurs"
+      ]
+    },
+    {
+      "id": "armainvilliers",
+      "name": "Forêt d'Armainvilliers",
+      "aliases": [
+        "armainvilliers",
+        "foret d'armainvilliers",
+        "forêt d'armainvilliers",
+        "gretz-armainvilliers",
+        "ozoir",
+        "tournan"
+      ],
+      "coords": [
+        2.7256,
+        48.755
+      ],
+      "zoom": 12.8,
+      "pitch3d": 58,
+      "bearing": 12,
+      "zone": "reste_77",
+      "summary": "Massif périurbain (~1 450 ha) à forte pression urbaine (Ozoir-la-Ferrière, Gretz-Armainvilliers, Tournan-en-Brie) et axes ferroviaires/RN4.",
+      "bdiff_insee_codes": [
+        "77350",
+        "77377"
+      ],
+      "bdiff_fires": 2,
+      "bdiff_ha": 0.065,
+      "recommended_units": [
+        "ccf",
+        "police",
+        "pompiers"
+      ]
+    },
+    {
+      "id": "brie_cerneux",
+      "name": "Brie / Cerneux",
+      "aliases": [
+        "brie",
+        "cerneux",
+        "brie cerneux",
+        "brie/cerneux",
+        "plateau de brie",
+        "77066"
+      ],
+      "coords": [
+        3.3433,
+        48.711
+      ],
+      "zoom": 12.8,
+      "pitch3d": 56,
+      "bearing": 0,
+      "zone": "reste_77",
+      "summary": "Site du 2e plus grand incendie BDIFF 2019–2025 (4,02 ha le 19 juillet 2022). Illustre la sévérité supérieure (+64,8 % de surface moyenne) du Reste 77.",
+      "bdiff_insee_codes": [
+        "77066"
+      ],
+      "bdiff_fires": 1,
+      "bdiff_ha": 4.02,
+      "recommended_units": [
+        "ccf",
+        "agriculteurs",
+        "pompiers"
+      ]
+    },
+    {
+      "id": "donnemarie_dontilly",
+      "name": "Donnemarie-Dontilly",
+      "aliases": [
+        "donnemarie",
+        "donnemarie-dontilly",
+        "dontilly",
+        "montois",
+        "travaux agricoles",
+        "77159"
+      ],
+      "coords": [
+        3.1206,
+        48.4816
+      ],
+      "zoom": 13.0,
+      "pitch3d": 58,
+      "bearing": -5,
+      "zone": "reste_77",
+      "summary": "Point chaud critique du Reste 77 : 3 feux pour 4,71 ha (dont 2,50 ha en août 2020 et 2,20 ha en juillet 2022, tous deux liés à des travaux agricoles).",
+      "bdiff_insee_codes": [
+        "77159"
+      ],
+      "bdiff_fires": 3,
+      "bdiff_ha": 4.71,
+      "recommended_units": [
+        "ccf",
+        "agriculteurs",
+        "pompiers"
+      ]
+    }
+  ],
+  "cis_bases": [
+    {
+      "id": "csp_fontainebleau",
+      "name": "CSP Fontainebleau",
+      "type": "CSP",
+      "coords": [
+        2.7123,
+        48.4135
+      ],
+      "address": "2 Place Orloff, Fontainebleau",
+      "sector": "Massif de Fontainebleau / Avon"
+    },
+    {
+      "id": "csp_melun",
+      "name": "CSP Melun — Dammarie-les-Lys",
+      "type": "CSP",
+      "coords": [
+        2.6348,
+        48.521
+      ],
+      "address": "94 Rue Galilée, Dammarie-les-Lys",
+      "sector": "Melun / État-Major / Villefermoy Ouest"
+    },
+    {
+      "id": "cis_nemours",
+      "name": "CIS Nemours",
+      "type": "CIS",
+      "coords": [
+        2.7162,
+        48.2613
+      ],
+      "address": "Rue d'Égreville, Nemours",
+      "sector": "Sud Massif / Vallée du Loing"
+    },
+    {
+      "id": "cis_chapelle_reine",
+      "name": "CIS La Chapelle-la-Reine",
+      "type": "CIS",
+      "coords": [
+        2.5697,
+        48.3209
+      ],
+      "address": "9 Rue de Villionneau, La Chapelle-la-Reine",
+      "sector": "Trois-Pignons Sud / Achères / Le Vaudoué"
+    },
+    {
+      "id": "cis_moret",
+      "name": "CIS Moret-Loing-et-Orvanne",
+      "type": "CIS",
+      "coords": [
+        2.8174,
+        48.374
+      ],
+      "address": "Place du Champ de Mars, Moret-sur-Loing",
+      "sector": "Est Massif / Confluence Seine-Loing"
+    },
+    {
+      "id": "csp_meaux",
+      "name": "CSP Meaux",
+      "type": "CSP",
+      "coords": [
+        2.8977,
+        48.9596
+      ],
+      "address": "12 Chemin du Canal, Meaux",
+      "sector": "Nord 77 / Vallée de la Marne"
+    },
+    {
+      "id": "cis_provins",
+      "name": "CIS Provins",
+      "type": "CIS",
+      "coords": [
+        3.2942,
+        48.5546
+      ],
+      "address": "9 Avenue André Malraux, Provins",
+      "sector": "Est 77 / Brie / Cerneux"
+    },
+    {
+      "id": "cis_coulommiers",
+      "name": "CIS Coulommiers",
+      "type": "CIS",
+      "coords": [
+        3.1082,
+        48.8143
+      ],
+      "address": "Avenue de Rebais, Coulommiers",
+      "sector": "Centre-Est / Forêt de Crécy"
+    },
+    {
+      "id": "cis_donnemarie",
+      "name": "CIS Donnemarie-Dontilly",
+      "type": "CIS",
+      "coords": [
+        3.1431,
+        48.4795
+      ],
+      "address": "Route de Provins, Donnemarie-Dontilly",
+      "sector": "Montois / Reste 77 Sud-Est"
+    }
+  ],
+  "pyronear_towers": [
+    {
+      "id": "pyronear_denecourt",
+      "name": "Tour Denecourt / Croix d'Augas",
+      "coords": [
+        2.7262,
+        48.4338
+      ],
+      "elevation_m": 136,
+      "range_km": 12,
+      "status": "active",
+      "sector": "Cœur & Est Massif de Fontainebleau, Avon, Samoreau"
+    },
+    {
+      "id": "pyronear_rocher_canon",
+      "name": "Rocher Canon / Barbizon",
+      "coords": [
+        2.6628,
+        48.4631
+      ],
+      "elevation_m": 128,
+      "range_km": 12,
+      "status": "active",
+      "sector": "Nord-Ouest Massif, Gorges d'Apremont, Barbizon, A6 Nord"
+    },
+    {
+      "id": "pyronear_trois_pignons",
+      "name": "Trois-Pignons / Noisy-sur-École",
+      "coords": [
+        2.536,
+        48.389
+      ],
+      "elevation_m": 132,
+      "range_km": 12,
+      "status": "planned_2027",
+      "sector": "Massif des Trois-Pignons, Noisy-sur-École, Le Vaudoué, zone mégafeu 2026"
+    },
+    {
+      "id": "pyronear_nemours",
+      "name": "Belvédère Sud / Nemours–Larchant",
+      "coords": [
+        2.648,
+        48.295
+      ],
+      "elevation_m": 125,
+      "range_km": 12,
+      "status": "planned_2027",
+      "sector": "Sud Massif, Larchant, Nemours, Recloses, Villiers-sous-Grez"
+    }
+  ],
+  "megafire_2026": {
+    "name": "Trois-Pignons / Faisanderie",
+    "date": "2026-07-12",
+    "end_date": "2026-08-29",
+    "peat_days": 48,
+    "surface_ha": 1960,
+    "geodesic_area_ha": 1959.65,
+    "mdf_orange_streak": [
+      "2026-07-05",
+      "2026-07-15"
+    ],
+    "mdf_orange_streak_days": 11,
+    "firefighters_mobilized": 1000,
+    "farmers_mobilized": 104,
+    "farmers_77": 45,
+    "farmers_indemnity_eur": 70000,
+    "farmers_hourly_eur_ht": 50.0,
+    "center": [
+      2.57354,
+      48.38658
+    ],
+    "polygon": [
+      [
+        2.53171,
+        48.39367
+      ],
+      [
+        2.52644,
+        48.38652
+      ],
+      [
+        2.52945,
+        48.37823
+      ],
+      [
+        2.54301,
+        48.37146
+      ],
+      [
+        2.56485,
+        48.36957
+      ],
+      [
+        2.5882,
+        48.37259
+      ],
+      [
+        2.60928,
+        48.37748
+      ],
+      [
+        2.62435,
+        48.38464
+      ],
+      [
+        2.62811,
+        48.3933
+      ],
+      [
+        2.61305,
+        48.39744
+      ],
+      [
+        2.58744,
+        48.39932
+      ],
+      [
+        2.56485,
+        48.40121
+      ],
+      [
+        2.54527,
+        48.40008
+      ],
+      [
+        2.53171,
+        48.39367
+      ]
+    ]
+  }
+}

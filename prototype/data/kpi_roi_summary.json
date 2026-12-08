@@ -1,0 +1,817 @@
+{
+  "total_fires": 221,
+  "total_m2": 529133,
+  "total_ha": 52.9133,
+  "mean_ha": 0.2394,
+  "median_ha": 0.005,
+  "median_annual_ha": 4.23,
+  "mean_annual_ha": 7.559,
+  "fires_under_1ha": 206,
+  "pct_under_1ha": 93.21,
+  "unique_communes_affected": 64,
+  "total_communes_77": 507,
+  "out_of_season_fires": 76,
+  "pct_out_of_season": 34.39,
+  "april_fires": 38,
+  "march_october_fires": 214,
+  "pct_march_october_fires": 96.83,
+  "pct_march_october_surface": 99.66,
+  "window_13_20_fires": 139,
+  "pct_window_13_20_fires": 62.9,
+  "pct_window_13_20_surface": 80.38,
+  "window_12_20_fires": 148,
+  "pct_window_12_20_fires": 66.97,
+  "window_12_20_ha": 47.7557,
+  "pct_window_12_20_surface": 90.25,
+  "tue_wed_fires": 78,
+  "pct_tue_wed": 35.29,
+  "missing_causes_fires": 116,
+  "pct_missing_causes": 52.49,
+  "populated_stand_type_pct": 0.0,
+  "yearly": [
+    {
+      "year": 2019,
+      "fires": 12,
+      "pct_fires": 5.43,
+      "surface_ha": 3.8777,
+      "pct_surface": 7.33,
+      "mean_ha": 0.3231
+    },
+    {
+      "year": 2020,
+      "fires": 62,
+      "pct_fires": 28.05,
+      "surface_ha": 24.1118,
+      "pct_surface": 45.57,
+      "mean_ha": 0.3889
+    },
+    {
+      "year": 2021,
+      "fires": 29,
+      "pct_fires": 13.12,
+      "surface_ha": 5.714,
+      "pct_surface": 10.8,
+      "mean_ha": 0.197
+    },
+    {
+      "year": 2022,
+      "fires": 35,
+      "pct_fires": 15.84,
+      "surface_ha": 10.9841,
+      "pct_surface": 20.76,
+      "mean_ha": 0.3138
+    },
+    {
+      "year": 2023,
+      "fires": 18,
+      "pct_fires": 8.14,
+      "surface_ha": 4.23,
+      "pct_surface": 7.99,
+      "mean_ha": 0.235
+    },
+    {
+      "year": 2024,
+      "fires": 10,
+      "pct_fires": 4.52,
+      "surface_ha": 0.2519,
+      "pct_surface": 0.48,
+      "mean_ha": 0.0252
+    },
+    {
+      "year": 2025,
+      "fires": 55,
+      "pct_fires": 24.89,
+      "surface_ha": 3.7438,
+      "pct_surface": 7.08,
+      "mean_ha": 0.0681
+    }
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "label": "Jan",
+      "fires": 2,
+      "pct_fires": 0.9,
+      "surface_ha": 0.0006,
+      "pct_surface": 0.0,
+      "in_season": false
+    },
+    {
+      "month": 2,
+      "label": "Fév",
+      "fires": 2,
+      "pct_fires": 0.9,
+      "surface_ha": 0.1801,
+      "pct_surface": 0.34,
+      "in_season": false
+    },
+    {
+      "month": 3,
+      "label": "Mar",
+      "fires": 9,
+      "pct_fires": 4.07,
+      "surface_ha": 5.9172,
+      "pct_surface": 11.18,
+      "in_season": false
+    },
+    {
+      "month": 4,
+      "label": "Avr",
+      "fires": 38,
+      "pct_fires": 17.19,
+      "surface_ha": 6.3706,
+      "pct_surface": 12.04,
+      "in_season": false
+    },
+    {
+      "month": 5,
+      "label": "Mai",
+      "fires": 17,
+      "pct_fires": 7.69,
+      "surface_ha": 3.2492,
+      "pct_surface": 6.14,
+      "in_season": false
+    },
+    {
+      "month": 6,
+      "label": "Juin",
+      "fires": 32,
+      "pct_fires": 14.48,
+      "surface_ha": 2.4438,
+      "pct_surface": 4.62,
+      "in_season": true
+    },
+    {
+      "month": 7,
+      "label": "Juil",
+      "fires": 44,
+      "pct_fires": 19.91,
+      "surface_ha": 11.9119,
+      "pct_surface": 22.51,
+      "in_season": true
+    },
+    {
+      "month": 8,
+      "label": "Août",
+      "fires": 45,
+      "pct_fires": 20.36,
+      "surface_ha": 14.4268,
+      "pct_surface": 27.26,
+      "in_season": true
+    },
+    {
+      "month": 9,
+      "label": "Sep",
+      "fires": 24,
+      "pct_fires": 10.86,
+      "surface_ha": 8.4119,
+      "pct_surface": 15.9,
+      "in_season": true
+    },
+    {
+      "month": 10,
+      "label": "Oct",
+      "fires": 5,
+      "pct_fires": 2.26,
+      "surface_ha": 0.0008,
+      "pct_surface": 0.0,
+      "in_season": false
+    },
+    {
+      "month": 11,
+      "label": "Nov",
+      "fires": 2,
+      "pct_fires": 0.9,
+      "surface_ha": 0.0003,
+      "pct_surface": 0.0,
+      "in_season": false
+    },
+    {
+      "month": 12,
+      "label": "Déc",
+      "fires": 1,
+      "pct_fires": 0.45,
+      "surface_ha": 0.0001,
+      "pct_surface": 0.0,
+      "in_season": false
+    }
+  ],
+  "hourly": [
+    {
+      "hour": 0,
+      "fires": 2,
+      "pct_fires": 0.9,
+      "surface_ha": 0.0011,
+      "pct_surface": 0.0,
+      "in_window_12_20": false
+    },
+    {
+      "hour": 1,
+      "fires": 1,
+      "pct_fires": 0.45,
+      "surface_ha": 0.001,
+      "pct_surface": 0.0,
+      "in_window_12_20": false
+    },
+    {
+      "hour": 2,
+      "fires": 0,
+      "pct_fires": 0.0,
+      "surface_ha": 0.0,
+      "pct_surface": 0.0,
+      "in_window_12_20": false
+    },
+    {
+      "hour": 3,
+      "fires": 0,
+      "pct_fires": 0.0,
+      "surface_ha": 0.0,
+      "pct_surface": 0.0,
+      "in_window_12_20": false
+    },
+    {
+      "hour": 4,
+      "fires": 3,
+      "pct_fires": 1.36,
+      "surface_ha": 0.275,
+      "pct_surface": 0.52,
+      "in_window_12_20": false
+    },
+    {
+      "hour": 5,
+      "fires": 0,
+      "pct_fires": 0.0,
+      "surface_ha": 0.0,
+      "pct_surface": 0.0,
+      "in_window_12_20": false
+    },
+    {
+      "hour": 6,
+      "fires": 2,
+      "pct_fires": 0.9,
+      "surface_ha": 1.3001,
+      "pct_surface": 2.46,
+      "in_window_12_20": false
+    },
+    {
+      "hour": 7,
+      "fires": 4,
+      "pct_fires": 1.81,
+      "surface_ha": 0.062,
+      "pct_surface": 0.12,
+      "in_window_12_20": false
+    },
+    {
+      "hour": 8,
+      "fires": 10,
+      "pct_fires": 4.52,
+      "surface_ha": 2.0598,
+      "pct_surface": 3.89,
+      "in_window_12_20": false
+    },
+    {
+      "hour": 9,
+      "fires": 14,
+      "pct_fires": 6.33,
+      "surface_ha": 0.3914,
+      "pct_surface": 0.74,
+      "in_window_12_20": false
+    },
+    {
+      "hour": 10,
+      "fires": 15,
+      "pct_fires": 6.79,
+      "surface_ha": 0.4639,
+      "pct_surface": 0.88,
+      "in_window_12_20": false
+    },
+    {
+      "hour": 11,
+      "fires": 7,
+      "pct_fires": 3.17,
+      "surface_ha": 0.0146,
+      "pct_surface": 0.03,
+      "in_window_12_20": false
+    },
+    {
+      "hour": 12,
+      "fires": 9,
+      "pct_fires": 4.07,
+      "surface_ha": 5.222,
+      "pct_surface": 9.87,
+      "in_window_12_20": true
+    },
+    {
+      "hour": 13,
+      "fires": 18,
+      "pct_fires": 8.14,
+      "surface_ha": 7.5941,
+      "pct_surface": 14.35,
+      "in_window_12_20": true
+    },
+    {
+      "hour": 14,
+      "fires": 24,
+      "pct_fires": 10.86,
+      "surface_ha": 8.9688,
+      "pct_surface": 16.95,
+      "in_window_12_20": true
+    },
+    {
+      "hour": 15,
+      "fires": 28,
+      "pct_fires": 12.67,
+      "surface_ha": 13.5525,
+      "pct_surface": 25.61,
+      "in_window_12_20": true
+    },
+    {
+      "hour": 16,
+      "fires": 19,
+      "pct_fires": 8.6,
+      "surface_ha": 4.4814,
+      "pct_surface": 8.47,
+      "in_window_12_20": true
+    },
+    {
+      "hour": 17,
+      "fires": 29,
+      "pct_fires": 13.12,
+      "surface_ha": 7.1616,
+      "pct_surface": 13.53,
+      "in_window_12_20": true
+    },
+    {
+      "hour": 18,
+      "fires": 9,
+      "pct_fires": 4.07,
+      "surface_ha": 0.0614,
+      "pct_surface": 0.12,
+      "in_window_12_20": true
+    },
+    {
+      "hour": 19,
+      "fires": 12,
+      "pct_fires": 5.43,
+      "surface_ha": 0.7139,
+      "pct_surface": 1.35,
+      "in_window_12_20": true
+    },
+    {
+      "hour": 20,
+      "fires": 6,
+      "pct_fires": 2.71,
+      "surface_ha": 0.0424,
+      "pct_surface": 0.08,
+      "in_window_12_20": false
+    },
+    {
+      "hour": 21,
+      "fires": 5,
+      "pct_fires": 2.26,
+      "surface_ha": 0.3853,
+      "pct_surface": 0.73,
+      "in_window_12_20": false
+    },
+    {
+      "hour": 22,
+      "fires": 3,
+      "pct_fires": 1.36,
+      "surface_ha": 0.116,
+      "pct_surface": 0.22,
+      "in_window_12_20": false
+    },
+    {
+      "hour": 23,
+      "fires": 1,
+      "pct_fires": 0.45,
+      "surface_ha": 0.045,
+      "pct_surface": 0.09,
+      "in_window_12_20": false
+    }
+  ],
+  "weekday": [
+    {
+      "weekday": 0,
+      "label": "Lun",
+      "fires": 27,
+      "pct_fires": 12.22,
+      "surface_ha": 10.5079,
+      "pct_surface": 19.86
+    },
+    {
+      "weekday": 1,
+      "label": "Mar",
+      "fires": 37,
+      "pct_fires": 16.74,
+      "surface_ha": 6.5062,
+      "pct_surface": 12.3
+    },
+    {
+      "weekday": 2,
+      "label": "Mer",
+      "fires": 41,
+      "pct_fires": 18.55,
+      "surface_ha": 3.425,
+      "pct_surface": 6.47
+    },
+    {
+      "weekday": 3,
+      "label": "Jeu",
+      "fires": 20,
+      "pct_fires": 9.05,
+      "surface_ha": 6.9371,
+      "pct_surface": 13.11
+    },
+    {
+      "weekday": 4,
+      "label": "Ven",
+      "fires": 31,
+      "pct_fires": 14.03,
+      "surface_ha": 12.3557,
+      "pct_surface": 23.35
+    },
+    {
+      "weekday": 5,
+      "label": "Sam",
+      "fires": 31,
+      "pct_fires": 14.03,
+      "surface_ha": 6.3558,
+      "pct_surface": 12.01
+    },
+    {
+      "weekday": 6,
+      "label": "Dim",
+      "fires": 34,
+      "pct_fires": 15.38,
+      "surface_ha": 6.8256,
+      "pct_surface": 12.9
+    }
+  ],
+  "causes": [
+    {
+      "key": "",
+      "label": "Non renseignée",
+      "fires": 116,
+      "pct_fires": 52.49,
+      "surface_ha": 26.2292,
+      "pct_surface": 49.57
+    },
+    {
+      "key": "Involontaire (particulier)",
+      "label": "Involontaire (particulier)",
+      "fires": 60,
+      "pct_fires": 27.15,
+      "surface_ha": 10.9098,
+      "pct_surface": 20.62
+    },
+    {
+      "key": "Involontaire (travaux)",
+      "label": "Involontaire (travaux)",
+      "fires": 20,
+      "pct_fires": 9.05,
+      "surface_ha": 12.6516,
+      "pct_surface": 23.91
+    },
+    {
+      "key": "Accidentelle",
+      "label": "Accidentelle",
+      "fires": 13,
+      "pct_fires": 5.88,
+      "surface_ha": 1.1768,
+      "pct_surface": 2.22
+    },
+    {
+      "key": "Malveillance",
+      "label": "Malveillance",
+      "fires": 12,
+      "pct_fires": 5.43,
+      "surface_ha": 1.9459,
+      "pct_surface": 3.68
+    }
+  ],
+  "precision_surface": [
+    {
+      "label": "Non renseignée",
+      "fires": 221,
+      "pct_fires": 100.0
+    }
+  ],
+  "top_fires": [
+    {
+      "id": "2020-2509",
+      "date": "2020-08-07T12:53:00",
+      "commune": "Fontainebleau",
+      "insee": "77186",
+      "zone": "fontainebleau",
+      "surface_ha": 5.0,
+      "nature": "Involontaire (particulier)"
+    },
+    {
+      "id": "2022-4413",
+      "date": "2022-07-19T13:52:00",
+      "commune": "Cerneux",
+      "insee": "77066",
+      "zone": "reste_77",
+      "surface_ha": 4.02,
+      "nature": "Non renseignée"
+    },
+    {
+      "id": "2020-207",
+      "date": "2020-03-26T15:52:00",
+      "commune": "Recloses",
+      "insee": "77386",
+      "zone": "fontainebleau",
+      "surface_ha": 3.4,
+      "nature": "Non renseignée"
+    },
+    {
+      "id": "2020-2534",
+      "date": "2020-08-09T15:47:00",
+      "commune": "Forges",
+      "insee": "77194",
+      "zone": "reste_77",
+      "surface_ha": 3.0,
+      "nature": "Involontaire (travaux)"
+    },
+    {
+      "id": "2025-21267",
+      "date": "2025-05-16T14:11:00",
+      "commune": "Fontainebleau",
+      "insee": "77186",
+      "zone": "fontainebleau",
+      "surface_ha": 3.0,
+      "nature": "Involontaire (particulier)"
+    },
+    {
+      "id": "2020-2540",
+      "date": "2020-08-15T15:52:00",
+      "commune": "Donnemarie-Dontilly",
+      "insee": "77159",
+      "zone": "reste_77",
+      "surface_ha": 2.5,
+      "nature": "Involontaire (travaux)"
+    },
+    {
+      "id": "2020-2531",
+      "date": "2020-09-06T14:55:00",
+      "commune": "Évry-Grégy-sur-Yerre",
+      "insee": "77175",
+      "zone": "reste_77",
+      "surface_ha": 2.5,
+      "nature": "Involontaire (travaux)"
+    },
+    {
+      "id": "2022-4408",
+      "date": "2022-07-18T17:36:00",
+      "commune": "Donnemarie-Dontilly",
+      "insee": "77159",
+      "zone": "reste_77",
+      "surface_ha": 2.2,
+      "nature": "Involontaire (travaux)"
+    },
+    {
+      "id": "2021-400",
+      "date": "2021-04-26T15:52:00",
+      "commune": "Vendrest",
+      "insee": "77490",
+      "zone": "reste_77",
+      "surface_ha": 2.0,
+      "nature": "Non renseignée"
+    },
+    {
+      "id": "2020-206",
+      "date": "2020-03-23T13:25:00",
+      "commune": "Fontainebleau",
+      "insee": "77186",
+      "zone": "fontainebleau",
+      "surface_ha": 1.5,
+      "nature": "Non renseignée"
+    }
+  ],
+  "zone_split": {
+    "massif_12_communes": {
+      "fontainebleau": {
+        "fires": 159,
+        "pct_fires": 71.95,
+        "surface_ha": 32.2105,
+        "pct_surface": 60.87,
+        "mean_ha": 0.2026,
+        "median_ha": 0.005
+      },
+      "reste_77": {
+        "fires": 62,
+        "pct_fires": 28.05,
+        "surface_ha": 20.7028,
+        "pct_surface": 39.13,
+        "mean_ha": 0.3339,
+        "median_ha": 0.01
+      },
+      "reste_vs_fb_mean_delta_pct": 64.83
+    },
+    "massif_11_communes_excl_samoreau": {
+      "fontainebleau": {
+        "fires": 158,
+        "pct_fires": 71.49,
+        "surface_ha": 32.2102,
+        "pct_surface": 60.87,
+        "mean_ha": 0.2039,
+        "median_ha": 0.005
+      },
+      "reste_77": {
+        "fires": 63,
+        "pct_fires": 28.51,
+        "surface_ha": 20.7031,
+        "pct_surface": 39.13,
+        "mean_ha": 0.3286,
+        "median_ha": 0.01
+      },
+      "reste_vs_fb_mean_delta_pct": 61.2
+    }
+  },
+  "mdf_summary": {
+    "years": {
+      "2024": {
+        "total": 120,
+        "vert": 120,
+        "jaune": 0,
+        "orange": 0,
+        "rouge": 0,
+        "valid_start": "2024-06-04",
+        "valid_end": "2024-10-01"
+      },
+      "2025": {
+        "total": 120,
+        "vert": 98,
+        "jaune": 21,
+        "orange": 1,
+        "rouge": 0,
+        "valid_start": "2025-06-04",
+        "valid_end": "2025-10-01"
+      },
+      "2026": {
+        "total": 131,
+        "vert": 42,
+        "jaune": 62,
+        "orange": 27,
+        "rouge": 0,
+        "valid_start": "2026-05-29",
+        "valid_end": "2026-10-06"
+      }
+    },
+    "orange_2026_july_streak_days": 11,
+    "matrix_2024_2025": {
+      "fire_days": {
+        "total": 56,
+        "in_campaign": 30,
+        "out_campaign": 26,
+        "vert": 24,
+        "jaune": 6,
+        "orange": 0,
+        "rouge": 0,
+        "pct_jaune_in_campaign": 20.0,
+        "pct_jaune_full_year": 10.71,
+        "pct_orange_in_campaign": 0.0,
+        "pct_orange_full_year": 0.0
+      },
+      "fires": {
+        "total": 65,
+        "in_campaign": 36,
+        "out_campaign": 29,
+        "vert": 26,
+        "jaune": 10,
+        "orange": 0,
+        "rouge": 0,
+        "pct_jaune_in_campaign": 27.78,
+        "pct_jaune_full_year": 15.38,
+        "pct_orange_in_campaign": 0.0,
+        "pct_orange_full_year": 0.0,
+        "surface_ha_out_campaign": 3.1115,
+        "surface_ha_vert": 0.8318,
+        "surface_ha_jaune": 0.0524,
+        "surface_ha_orange": 0.0
+      }
+    }
+  },
+  "kpis": [
+    {
+      "id": "K03",
+      "short_label": "Surface brûlée",
+      "title": "Surface brûlée annuelle (Médiane vs Rupture 2026)",
+      "value_primary": "4.23 ha/an",
+      "value_secondary": "1 960 ha (2026, 37× cumul 7 ans)",
+      "target": "Maintenir médiane < 5 ha/an et éviter tout franchissement > 100 ha",
+      "racer_note": "Médiane 2019–2025 robuste aux extrêmes + suivi rupture 2026 (1 960 ha)."
+    },
+    {
+      "id": "K06",
+      "short_label": "Couverture",
+      "title": "Couverture opérationnelle (incluant hors-saison)",
+      "value_primary": "10.71% → 96.8%",
+      "value_secondary": "MDF Orange 0.0 % | Hors juin–sept 34.4 %",
+      "target": "Extension Mars–Octobre couvrant 96,8 % des feux (dont 38 en avril)",
+      "racer_note": "Corrige l'angle mort hors juin–septembre et la couverture 0 % de l'Orange seul."
+    },
+    {
+      "id": "K07",
+      "short_label": "Fenêtre 12h–20h",
+      "title": "Efficience fenêtre horaire & maîtrise mobilisation",
+      "value_primary": "90.25% surf.",
+      "value_secondary": "67.0 % feux en 8h/j | MDF 22 j → 89 j",
+      "target": "Ciblage 12h–20h (Option C) : 150–250 k€/saison vs 800 k€–1,07 M€",
+      "racer_note": "Divise par 3 le temps de garde vs 24h/24 tout en captant 90,25 % des surfaces."
+    },
+    {
+      "id": "K09",
+      "short_label": "Attaque < 1 ha",
+      "title": "Attaque initiale < 1 ha (proxy TCI_10)",
+      "value_primary": "93.2%",
+      "value_secondary": "206/221 feux < 1 ha | Pyronear -20 min (avril 2026)",
+      "target": "Maintenir > 95 % des feux contenus < 1 ha (détection < 10 min)",
+      "racer_note": "Proxy robuste faute de timestamps TCI_10 complets dans BDIFF."
+    },
+    {
+      "id": "Concentration",
+      "short_label": "Dualité 77",
+      "title": "Concentration Massif Fontainebleau vs Reste 77",
+      "value_primary": "71.95% / +64.83%",
+      "value_secondary": "72,0 % feux Massif (12 comm.) | Reste 77 +64,8 % surf. moy.",
+      "target": "Double couverture : détection fine Massif + pré-positionnement agile Reste 77",
+      "racer_note": "Évite de sacrifier le Reste 77 (6 des 10 plus gros feux BDIFF)."
+    }
+  ],
+  "roi_references": {
+    "arrete_spv_date": "2026-09-29",
+    "arrete_spv_label": "Arrêté du 29 septembre 2026 (indemnités horaires SPV)",
+    "spv_hourly_eur_min": 8.77,
+    "spv_hourly_eur_max": 13.21,
+    "spv_hourly_eur_avg": 10.5,
+    "farmer_hourly_eur_ht": 50.0,
+    "farmer_megafire_2026_indemnity_eur": 70000,
+    "farmer_megafire_2026_count_77": 45,
+    "farmer_megafire_2026_count_total": 104,
+    "megafire_2026_surface_ha": 1960,
+    "megafire_2026_firefighters": 1000,
+    "megafire_2026_peat_days": 48
+  },
+  "roi_options": [
+    {
+      "id": "option_a",
+      "name": "Option A — MDF Orange seul (24h/24)",
+      "recommended": false,
+      "trigger": "Météo des forêts niveau Orange uniquement (juin–septembre)",
+      "window": "24h/24",
+      "days_2025": 1,
+      "days_2026": 27,
+      "cost_2025_eur_range": [
+        8400,
+        12700
+      ],
+      "cost_2026_eur_range": [
+        227000,
+        342000
+      ],
+      "coverage_2024_2025_fire_days_pct": 0.0,
+      "verdict": "Rejetée : 0 % de couverture sur 2024–2025, aveugle hors saison (34,4 % des feux) et sur les départs de feux courants."
+    },
+    {
+      "id": "option_b",
+      "name": "Option B — MDF Jaune + Orange (24h/24, 40 SPV)",
+      "recommended": false,
+      "trigger": "Météo des forêts Jaune ou Orange (juin–septembre)",
+      "window": "24h/24",
+      "days_2025": 22,
+      "days_2026": 89,
+      "cost_2025_eur_range": [
+        185000,
+        279000
+      ],
+      "cost_2026_eur_range": [
+        800000,
+        1070000
+      ],
+      "coverage_2024_2025_fire_days_pct": 10.71,
+      "verdict": "Rejetée : explosion budgétaire en été sec 2026 (89 jours = 800 k€–1,07 M€/saison, non soutenable CASDIS) tout en restant aveugle d'octobre à mai."
+    },
+    {
+      "id": "option_c",
+      "name": "Option C — Dispositif gradué N1/N2/N3 (12h–20h, Mars–Octobre)",
+      "recommended": true,
+      "trigger": "IDOT-77 White-Box territorialisé (Massif + Reste 77) + MDF + Pyronear",
+      "window": "12h–20h (8h/j)",
+      "days_2025": 45,
+      "days_2026": 75,
+      "cost_season_eur_range": [
+        150000,
+        250000
+      ],
+      "savings_vs_option_b_pct_range": [
+        65,
+        75
+      ],
+      "surface_coverage_window_pct": 90.25,
+      "fire_coverage_mar_oct_pct": 96.83,
+      "verdict": "Recommandée : 150–250 k€/saison (-65 % à -75 % vs Option B), capte 90,25 % des surfaces (12h–20h) et 96,8 % des feux (Mars–Octobre), amortie par l'évitement d'un seul mégafeu (> plusieurs M€)."
+    }
+  ]
+}

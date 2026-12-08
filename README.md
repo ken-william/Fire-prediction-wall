@@ -38,14 +38,37 @@ Le dépôt est structuré pour organiser l'ensemble des livrables de l'équipe (
 
 ```text
 .
-├── README.md                           # Présentation du projet, cadrage et gouvernance d'équipe
-├── .gitignore                          # Règles d'exclusion des données volumineuses et secrets
-├── docs/                               # Livrables et documentation d'équipe (fusionnés via PR)
-│   ├── analyse/                        # [PR #3] Analyse de la commande, questions de cadrage et livrable Atelier 1
-│   ├── sources/                        # [PR #4] Fiches descriptives des sources et matrice Questions × Sources (77)
-│   ├── modelisation/                   # Diagramme UML StarUML, spécification données cibles et annexes
-│   ├── dataviz/                        # [Nouveau] Maquettes UX, spécifications DAX et rapports Power BI
-│   ├── glossaire/                      # Glossaire partagé des termes métiers et techniques
-│   └── decisions/                      # Journal de bord des choix d'architecture et de gouvernance
-└── data/                               # Jeux de données bruts et nettoyés (non versionnés sur git)
+├── README.md                           # Présentation du projet, cadrage, chiffres clés et feuille de route
+├── PROJECT.md                          # Contrat technique & fonctionnel (M1 ETL, M2 2D/3D, M3 Dossier)
+├── TEST_INFRA.md                       # Infrastructure de tests unitaires et E2E (4 tiers)
+├── .gitignore                          # Règles d'exclusion (caches, .agents/, secrets)
+├── docs/                               # Livrables et documentation d'équipe
+│   ├── dossier_soutenance_etapes_1_a_8.md  # Dossier narratif complet Étapes 1–8 + discours oral 18 min + Q&A
+│   ├── analyse/                        # Rectificatif Atelier 1, EDA, cadrage SMART, KPIs RACER, ROI
+│   ├── solutions/                      # Analyse 10 solutions & architecture 6 agents + World Model
+│   ├── decisions/                      # Journal des décisions d'architecture et d'arbitrage CASDIS
+│   └── prototype/maquettes/            # Maquettes HTML exploratoires (v0)
+├── scripts/
+│   └── build_data.py                   # Pipeline ETL Python 3 (stdlib) → prototype/data/
+├── data/raw/                           # Archives officielles BDIFF, Météo des Forêts, INSEE COG 77
+├── prototype/data/                     # Artefacts JSON/GeoJSON générés et vérifiés
+└── tests/                              # Tests unitaires (8/8) et suite E2E (45 tests)
 ```
+
+---
+
+## Chiffres Clés Vérifiés (Audit Officiel BDIFF 2019–2025 & Météo des Forêts 2024–2026)
+
+1. **`221` feux / `52,91 ha`** (BDIFF 2019–2025, `93,21 %` < 1 ha) vs **`1 960 ha` en 48h** lors du mégafeu des 12–13 juillet 2026 (Trois-Pignons / Faisanderie).
+2. **`0,00 %` de couverture Orange** et **`20,00 %` Jaune** en saison (matrice réelle 2024–2025) ; **`34,39 %`** des feux surviennent hors-saison (`38` feux en avril).
+3. **Fenêtre `12h–20h`** : capture **`66,97 %`** des feux et **`90,25 %`** des surfaces brûlées, tout en préservant les SPV lors du pic mardi–mercredi (`35,29 %`).
+4. **Dualité territoriale** : Massif de Fontainebleau = `71,95 %` des feux, mais **Reste du 77 = `+64,83 %`** de surface moyenne par feu.
+5. **Arbitrage Option C (`12h–20h` + IDOT-77)** : **`150–250 k€/saison`** (vs `800 k€–1,07 M€` Option B), soit **`-79 % à -83 %`** d'heures-GIFF mobilisées.
+
+---
+
+## Feuille de Route
+
+- [x] **M1 — Pipeline ETL & Données vérifiées** (`scripts/build_data.py`, `prototype/data/`, 8/8 tests unitaires).
+- [x] **M3 — Dossier narratif complet Étapes 1 à 8** (`docs/dossier_soutenance_etapes_1_a_8.md`, discours oral 18 min, Q&A).
+- [ ] **M2 — Prototype Command Center 2D/3D Monochrome + Talk-to-Data** (à finaliser : carte interactive MapLibre/Three.js noir & blanc, déploiement d'unités sur vraies communes du 77).

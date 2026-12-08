@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SDIS 77 — Centre de Commandement Géospatial & Agentique</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    .tab-active {
+      border-bottom: 2px solid var(--primary);
+      color: var(--foreground);
+      font-weight: 600;
+    }
+    .unit-btn-active {
+      outline: 2px solid var(--primary);
+      outline-offset: 1px;
+    }
+    canvas {
+      touch-action: none;
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased p-0 m-0">
+  <div class="max-w-[1440px] mx-auto px-3 sm:px-5 py-4 space-y-4">
+
+    <!-- HEADER BAR -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-9 h-9 rounded-lg flex items-center justify-center font-bold text-sm shrink-0" style="background: var(--error); color: #fff;">
+          77
+        </div>
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-2">
+            <h1 class="text-base sm:text-lg font-bold tracking-tight truncate">FIREWATCHER 77 — Centre de Commandement Géospatial &amp; Agentique</h1>
+            <span class="text-xs px-2 py-0.5 rounded-full border border-[var(--border)] text-[var(--muted-foreground)]">SDIS 77 · Saison 2027</span>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)] mt-0.5">
+            Données officielles intégrées : BDIFF 77 (2019–2025 · 221 feux) · Météo des forêts (2024–2026) · Bilan ONF/CD77 Juillet 2026 (1 960 ha) · Barème SPV 2026
+          </p>
+        </div>
+      </div>
+
+      <!-- MODE TABS -->
+      <nav class="flex items-center gap-1 overflow-x-auto whitespace-nowrap text-xs border-b border-[var(--border)] sm:border-none">
+        <button id="tab-overview" onclick="switchTab('overview')" class="px-3 py-2 rounded-t-lg transition tab-active">
+          1. Vue d'Ensemble &amp; Prédiction (Avant)
+        </button>
+        <button id="tab-map" onclick="switchTab('map')" class="px-3 py-2 rounded-t-lg transition text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
+          2. Carte Tactique &amp; Simulateur (Pendant)
+        </button>
+        <button id="tab-agents" onclick="switchTab('agents')" class="px-3 py-2 rounded-t-lg transition text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
+          3. Console 6 Agents &amp; ROI
+        </button>
+      </nav>
+    </header>
+
+    <!-- TOP 5 KPI RACER RIBBON (ALWAYS VISIBLE) -->
+    <section class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+        <div class="text-xs text-[var(--muted-foreground)]">K03 · Surface / 1 000 ha boisés</div>
+        <div class="mt-1 flex items-baseline gap-2">
+          <span class="text-lg font-bold font-mono tabular-nums">0,030</span>
+          <span class="text-xs px-1.5 py-0.5 rounded font-mono" style="background: color-mix(in srgb, var(--error) 18%, transparent); color: var(--error);">2026: 14,0</span>
+        </div>
+        <div class="text-xs text-[var(--muted-foreground)] mt-1">Médiane 21–25 vs Pic 1 960 ha</div>
+      </div>
+
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+        <div class="text-xs text-[var(--muted-foreground)]">K06 · Couverture Seuil (24–25)</div>
+        <div class="mt-1 flex items-baseline gap-2">
+          <span class="text-lg font-bold font-mono tabular-nums" style="color: var(--warning);">20,0 %</span>
+          <span class="text-xs text-[var(--muted-foreground)]">Orange: 0 %</span>
+        </div>
+        <div class="text-xs text-[var(--muted-foreground)] mt-1">34,4 % des feux hors juin–sept.</div>
+      </div>
+
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+        <div class="text-xs text-[var(--muted-foreground)]">K07 · Charge 2026 (Été sec)</div>
+        <div class="mt-1 flex items-baseline gap-2">
+          <span id="kpi-k07-val" class="text-lg font-bold font-mono tabular-nums" style="color: var(--success);">38 j (12h–20h)</span>
+        </div>
+        <div class="text-xs text-[var(--muted-foreground)] mt-1">vs 89 j en Jaune 24h (-65 % coût)</div>
+      </div>
+
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+        <div class="text-xs text-[var(--muted-foreground)]">K09 · Contenus &lt; 1 ha (Proxy TCI₁₀)</div>
+        <div class="mt-1 flex items-baseline gap-2">
+          <span class="text-lg font-bold font-mono tabular-nums" style="color: var(--success);">93,2 %</span>
+          <span class="text-xs text-[var(--muted-foreground)]">206/221</span>
+        </div>
+        <div class="text-xs text-[var(--muted-foreground)] mt-1">26,7 % des feux ≥ 1 ha au printemps</div>
+      </div>
+
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 col-span-2 sm:col-span-1">
+        <div class="text-xs text-[var(--muted-foreground)]">Concentration Massif Fontainebleau</div>
+        <div class="mt-1 flex items-baseline gap-2">
+          <span class="text-lg font-bold font-mono tabular-nums">71,5 %</span>
+          <span class="text-xs text-[var(--muted-foreground)]">158/221 feux</span>
+        </div>
+        <div class="text-xs text-[var(--muted-foreground)] mt-1">Reste 77 : +65 % surface moy./feu</div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 1 : VUE D'ENSEMBLE & PRÉDICTION (AVANT LE FEU)       -->
+    <!-- ========================================================= -->
+    <main id="view-overview" class="space-y-4">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+
+        <!-- LEFT: PREDICTIVE SIMULATOR & WHITE-BOX SHAP -->
+        <div class="lg:col-span-5 bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-4">
+          <div class="flex items-center justify-between gap-2 border-b border-[var(--border)] pb-2">
+            <div>
+              <h2 class="text-sm font-bold">Prédicteur Hybride White-Box (IDOT-77 / Bio-FWI)</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">Ajuste les conditions réelles pour anticiper le risque &amp; le budget</p>
+            </div>
+            <span id="pred-badge" class="text-xs font-bold px-2.5 py-1 rounded-full">NIVEAU 2 · ORANGE</span>
+          </div>
+
+          <!-- Controls -->
+          <div class="space-y-3 text-xs">
+            <div>
+              <div class="flex justify-between mb-1">
+                <label class="text-[var(--muted-foreground)]">Mois de la saison (couverture mars–oct.)</label>
+                <span id="lbl-month" class="font-mono font-semibold">Juillet (Pic été + Moissons)</span>
+              </div>
+              <input id="sl-month" type="range" min="3" max="10" value="7" oninput="updatePrediction()" class="w-full accent-[var(--primary)]" />
+            </div>
+
+            <div>
+              <div class="flex justify-between mb-1">
+                <label class="text-[var(--muted-foreground)]">Sécheresse sols sableux SIM2 / NDMI (Fontainebleau)</label>
+                <span id="lbl-drought" class="font-mono font-semibold">78 %</span>
+              </div>
+              <input id="sl-drought" type="range" min="10" max="100" value="78" oninput="updatePrediction()" class="w-full accent-[var(--primary)]" />
+            </div>
+
+            <div>
+              <div class="flex justify-between mb-1">
+                <label class="text-[var(--muted-foreground)]">Vent &amp; rafales secteur NE (asséchant)</label>
+                <span id="lbl-wind" class="font-mono font-semibold">38 km/h</span>
+              </div>
+              <input id="sl-wind" type="range" min="5" max="75" value="38" oninput="updatePrediction()" class="w-full accent-[var(--primary)]" />
+            </div>
+
+            <div>
+              <div class="flex justify-between mb-1">
+                <label class="text-[var(--muted-foreground)]">Pression humaine (Visiteurs + Moissons Brie)</label>
+                <span id="lbl-human" class="font-mono font-semibold">70 %</span>
+              </div>
+              <input id="sl-human" type="range" min="10" max="100" value="70" oninput="updatePrediction()" class="w-full accent-[var(--primary)]" />
+            </div>
+
+            <div class="pt-1">
+              <div class="text-[var(--muted-foreground)] mb-1.5">Stratégie de déclenchement arbitrée :</div>
+              <div class="grid grid-cols-3 gap-2">
+                <button id="strat-A" onclick="setStrategy('A')" class="p-2 rounded-lg border border-[var(--border)] text-left transition">
+                  <div class="font-bold">Option A</div>
+                  <div class="text-[var(--muted-foreground)]">Orange 24h</div>
+                </button>
+                <button id="strat-B" onclick="setStrategy('B')" class="p-2 rounded-lg border border-[var(--border)] text-left transition">
+                  <div class="font-bold">Option B</div>
+                  <div class="text-[var(--muted-foreground)]">Jaune 24h</div>
+                </button>
+                <button id="strat-C" onclick="setStrategy('C')" class="p-2 rounded-lg border border-[var(--primary)] text-left transition" style="background: color-mix(in srgb, var(--primary) 12%, transparent);">
+                  <div class="font-bold">Option C ★</div>
+                  <div class="text-[var(--muted-foreground)]">Gradué 12h–20h</div>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Output Metrics -->
+          <div class="grid grid-cols-3 gap-2 pt-2 border-t border-[var(--border)]">
+            <div class="bg-[var(--background)] rounded-lg p-2.5 border border-[var(--border)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Score IDOT-77</div>
+              <div id="pred-score" class="text-xl font-bold font-mono tabular-nums mt-0.5">74/100</div>
+            </div>
+            <div class="bg-[var(--background)] rounded-lg p-2.5 border border-[var(--border)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Risque feu &gt; 1 ha</div>
+              <div id="pred-gt1" class="text-xl font-bold font-mono tabular-nums mt-0.5">42 %</div>
+            </div>
+            <div class="bg-[var(--background)] rounded-lg p-2.5 border border-[var(--border)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Coût saison (est.)</div>
+              <div id="pred-cost" class="text-xl font-bold font-mono tabular-nums mt-0.5">195 k€</div>
+            </div>
+          </div>
+
+          <!-- White-Box SHAP Explanation -->
+          <div class="bg-[var(--background)] rounded-lg p-3 border border-[var(--border)] space-y-2">
+            <div class="flex items-center justify-between text-xs">
+              <span class="font-semibold">Explicabilité White-Box (Facteurs dominants)</span>
+              <span class="text-[var(--muted-foreground)]">Lisible Chefs de Centre &amp; Préfet</span>
+            </div>
+            <div id="shap-bars" class="space-y-1.5 text-xs"></div>
+            <p id="agent-brief" class="text-xs text-[var(--muted-foreground)] pt-1 border-t border-[var(--border)]"></p>
+          </div>
+        </div>
+
+        <!-- RIGHT: REAL DATA CHARTS (BDIFF 2019-2025 + 2026) -->
+        <div class="lg:col-span-7 space-y-4">
+          <!-- Monthly Seasonality Chart -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div>
+                <h3 class="text-sm font-bold">Saisonnalité réelle BDIFF 77 (2019–2025) — Le piège du printemps</h3>
+                <p class="text-xs text-[var(--muted-foreground)]">76 feux sur 221 (34,4 %) surviennent HORS fenêtre Météo des forêts (avril = 3e mois record !)</p>
+              </div>
+              <span class="text-xs px-2 py-0.5 rounded border border-[var(--border)] text-[var(--muted-foreground)]">221 feux officiels</span>
+            </div>
+            <div id="chart-monthly" class="w-full overflow-x-auto"></div>
+          </div>
+
+          <!-- Hourly + Météo 2024-2026 Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4">
+              <h3 class="text-sm font-bold">Distribution horaire réelle (2019–2025)</h3>
+              <p class="text-xs text-[var(--muted-foreground)] mb-3">62,9 % des départs entre 13h et 19h59 → base du ROI Option C (-65 % coût)</p>
+              <div id="chart-hourly" class="w-full overflow-x-auto"></div>
+            </div>
+
+            <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4">
+              <h3 class="text-sm font-bold">Explosion Météo des forêts 77 (2024 → 2026)</h3>
+              <p class="text-xs text-[var(--muted-foreground)] mb-3">Jours Vert / Jaune / Orange officiels (données Météo-France)</p>
+              <div id="chart-mdf" class="space-y-3 text-xs"></div>
+              <div class="mt-3 pt-2 border-t border-[var(--border)] text-xs text-[var(--muted-foreground)]">
+                <strong>Rupture juillet 2026 :</strong> 7 jours Orange consécutifs (9–15 juil.) → <strong>1 960 ha</strong> brûlés (Trois-Pignons / Faisanderie) = 37× les 7 ans précédents.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 2 : CARTE TACTIQUE & SIMULATEUR « PENDANT LE FEU »   -->
+    <!-- ========================================================= -->
+    <main id="view-map" class="hidden space-y-4">
+
+      <!-- TOP SIMULATION TELEMETRY BAR -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="font-bold">Scénarios réels :</span>
+          <button onclick="loadScenario('juillet2026')" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] hover:border-[var(--primary)] transition">🔥 Juil. 2026 (Trois-Pignons)</button>
+          <button onclick="loadScenario('simultane')" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] hover:border-[var(--primary)] transition">⚡ Simultanéité Brie + Fontainebleau</button>
+          <button onclick="loadScenario('avril')" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] hover:border-[var(--primary)] transition">🌱 Printemps Avril (Pyronear -20 min)</button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <button id="btn-play" onclick="toggleSim()" class="px-3 py-1.5 rounded-lg font-semibold" style="background: var(--primary); color: var(--primary-foreground);">▶ Lancer Simulation</button>
+          <button onclick="agentAutoDeploy()" class="px-3 py-1.5 rounded-lg font-semibold border border-[var(--primary)]" style="color: var(--primary);">🤖 Déploiement Optimal Agent IA</button>
+          <button onclick="resetSim()" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] text-[var(--muted-foreground)]">↺ Réinitialiser</button>
+        </div>
+      </div>
+
+      <!-- LIVE SIMULATION METRICS -->
+      <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 text-xs">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-2.5">
+          <div class="text-[var(--muted-foreground)]">Chrono opérationnel</div>
+          <div id="sim-time" class="text-base font-bold font-mono tabular-nums mt-0.5">T + 0 min</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-2.5">
+          <div class="text-[var(--muted-foreground)]">Surface brûlée simulée</div>
+          <div id="sim-area" class="text-base font-bold font-mono tabular-nums mt-0.5" style="color: var(--error);">0,0 ha</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-2.5">
+          <div class="text-[var(--muted-foreground)]">Délai 1re attaque (TCI₁₀)</div>
+          <div id="sim-tci" class="text-base font-bold font-mono tabular-nums mt-0.5" style="color: var(--success);">En attente</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-2.5">
+          <div class="text-[var(--muted-foreground)]">Coût engagé en direct</div>
+          <div id="sim-cost" class="text-base font-bold font-mono tabular-nums mt-0.5">0 €</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-2.5 col-span-2 sm:col-span-1">
+          <div class="text-[var(--muted-foreground)]">Dommages évités (est.)</div>
+          <div id="sim-saved" class="text-base font-bold font-mono tabular-nums mt-0.5" style="color: var(--success);">0 k€</div>
+        </div>
+      </div>
+
+      <!-- MAP + SIDEBARS -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+
+        <!-- LEFT PANEL: LAYERS & UNIT PALETTE -->
+        <div class="lg:col-span-3 space-y-3">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 space-y-2 text-xs">
+            <h3 class="font-bold border-b border-[var(--border)] pb-1.5">Couches Géospatiales (77)</h3>
+            <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" id="ly-forest" checked onchange="drawMap()" class="accent-[var(--primary)]" /> Massifs forestiers (IGN)</label>
+            <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" id="ly-brie" checked onchange="drawMap()" class="accent-[var(--primary)]" /> Plaines céréalières (Brie)</label>
+            <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" id="ly-pyro" checked onchange="drawMap()" class="accent-[var(--primary)]" /> Caméras Pyronear (portée 20 km)</label>
+            <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" id="ly-deci" checked onchange="drawMap()" class="accent-[var(--primary)]" /> Points d'eau DECI &amp; CIS</label>
+            <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" id="ly-wui" checked onchange="drawMap()" class="accent-[var(--primary)]" /> Zones WUI / SEVESO &amp; A4/A5/A6</label>
+          </div>
+
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 space-y-2 text-xs">
+            <h3 class="font-bold border-b border-[var(--border)] pb-1.5">Déployer sur la carte (cliquer)</h3>
+            <button id="tool-fire" onclick="selectTool('fire')" class="w-full p-2 rounded-lg border border-[var(--border)] text-left flex justify-between items-center unit-btn-active">
+              <span>🔥 Allumer un foyer</span>
+              <span class="font-mono text-[var(--muted-foreground)]">Test</span>
+            </button>
+            <button id="tool-giff" onclick="selectTool('giff')" class="w-full p-2 rounded-lg border border-[var(--border)] text-left flex justify-between items-center">
+              <span>🚒 GIFF (4 CCF + VLHR)</span>
+              <span class="font-mono">1 850 €</span>
+            </button>
+            <button id="tool-ccf" onclick="selectTool('ccf')" class="w-full p-2 rounded-lg border border-[var(--border)] text-left flex justify-between items-center">
+              <span>🚛 CCF Pré-positionné</span>
+              <span class="font-mono">480 €</span>
+            </button>
+            <button id="tool-agri" onclick="selectTool('agri')" class="w-full p-2 rounded-lg border border-[var(--border)] text-left flex justify-between items-center">
+              <span>🚜 Agriculteurs (Cuves/Coupe-feu)</span>
+              <span class="font-mono">600 €</span>
+            </button>
+            <button id="tool-heli" onclick="selectTool('heli')" class="w-full p-2 rounded-lg border border-[var(--border)] text-left flex justify-between items-center">
+              <span>🚁 Hélicoptère Bombardier (HBE)</span>
+              <span class="font-mono">4 200 €</span>
+            </button>
+            <p class="text-[var(--muted-foreground)] pt-1">
+              Sélectionne une unité puis clique sur la carte pour la déployer et observer son trajet, son rayon d'extinction et son coût en direct.
+            </p>
+          </div>
+
+          <!-- Wind & Conditions -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 space-y-2 text-xs">
+            <div class="flex justify-between">
+              <span class="font-bold">Vent simulation</span>
+              <span id="sim-wind-lbl" class="font-mono">42 km/h (NE → SO)</span>
+            </div>
+            <input id="sim-wind" type="range" min="10" max="70" value="42" oninput="document.getElementById('sim-wind-lbl').textContent=this.value+' km/h (NE → SO)'" class="w-full accent-[var(--primary)]" />
+          </div>
+        </div>
+
+        <!-- CENTER: INTERACTIVE GEOSPATIAL CANVAS -->
+        <div class="lg:col-span-6 bg-[var(--card)] border border-[var(--border)] rounded-xl p-2 flex flex-col">
+          <div class="flex items-center justify-between px-2 py-1 text-xs text-[var(--muted-foreground)]">
+            <span>Carte Tactique Seine-et-Marne (77) — Focus Fontainebleau, Crécy, Villefermoy &amp; Brie</span>
+            <span id="map-cursor-info" class="font-mono">Cliquez sur la carte pour interagir</span>
+          </div>
+          <div class="relative w-full rounded-lg overflow-hidden border border-[var(--border)]" style="aspect-ratio: 4 / 3;">
+            <canvas id="tactical-map" class="w-full h-full block cursor-crosshair"></canvas>
+          </div>
+          <div class="flex flex-wrap items-center gap-3 px-2 pt-2 text-xs text-[var(--muted-foreground)]">
+            <span><strong style="color: #22c55e;">■</strong> Forêts / Massifs</span>
+            <span><strong style="color: #eab308;">■</strong> Plaines Brie (Moissons)</span>
+            <span><strong style="color: #38bdf8;">●</strong> Points d'eau DECI / CIS</span>
+            <span><strong style="color: #a855f7;">◎</strong> Caméra Pyronear</span>
+            <span><strong style="color: #ef4444;">●</strong> Front de feu actif</span>
+          </div>
+        </div>
+
+        <!-- RIGHT PANEL: LIVE AGENT TACTICAL FEED & HITL -->
+        <div class="lg:col-span-3 bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 flex flex-col justify-between space-y-3 text-xs">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between border-b border-[var(--border)] pb-1.5">
+              <h3 class="font-bold">Copilote Agentique CODIS</h3>
+              <span id="hitl-status" class="px-2 py-0.5 rounded-full font-semibold" style="background: color-mix(in srgb, var(--warning) 20%, transparent); color: var(--warning);">En attente</span>
+            </div>
+            <div id="agent-log" class="space-y-2 max-h-[340px] overflow-y-auto pr-1">
+              <div class="p-2 rounded-lg bg-[var(--background)] border border-[var(--border)]">
+                <div class="font-semibold">Agent Sentinelle</div>
+                <div class="text-[var(--muted-foreground)]">Flux Pyronear (77/91/78), Météo-France SIM2 et DECI actifs. Choisis un scénario ou clique sur la carte.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-2 border-t border-[var(--border)] space-y-2">
+            <div class="text-[var(--muted-foreground)]">Garde-fou Human-in-the-Loop :</div>
+            <button id="btn-validate-hitl" onclick="validateOrder()" class="w-full py-2 rounded-lg font-semibold transition" style="background: var(--success); color: #fff;">
+              ✓ Valider l'Ordre CODIS &amp; Alertes (PMV / SMS)
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 3 : CONSOLE 6 AGENTS & ROI DÉTAILLÉ                  -->
+    <!-- ========================================================= -->
+    <main id="view-agents" class="hidden space-y-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-1.5">
+          <div class="flex justify-between items-center"><span class="font-bold text-sm">1. Agent Sentinelle</span><span class="px-2 py-0.5 rounded-full" style="background: color-mix(in srgb, var(--success) 18%, transparent); color: var(--success);">Actif 24/7</span></div>
+          <p class="text-[var(--muted-foreground)]">Fusionne API Météo-France (FFMC/DC/SIM2), Sentinel-2 NDVI, caméras Pyronear 77–91–78 et calendrier moissons Brie en Parquet.</p>
+          <div class="pt-1 font-mono text-[var(--foreground)]">Couverture : Mars → Octobre (365 j caméras)</div>
+        </div>
+
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-1.5">
+          <div class="flex justify-between items-center"><span class="font-bold text-sm">2. Agent Cartographe (World Model)</span><span class="px-2 py-0.5 rounded-full" style="background: color-mix(in srgb, var(--success) 18%, transparent); color: var(--success);">Synchronisé</span></div>
+          <p class="text-[var(--muted-foreground)]">Relie en graphe spatial : Massifs (sables/pins vs feuillus), pistes DFCI, points d'eau DECI, zones OLD 50 m/200 m, sites SEVESO et isochrones CIS.</p>
+          <div class="pt-1 font-mono text-[var(--foreground)]">Base : IGN BD Forêt + 507 communes INSEE</div>
+        </div>
+
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-1.5">
+          <div class="flex justify-between items-center"><span class="font-bold text-sm">3. Agent Prédicteur Hybride</span><span class="px-2 py-0.5 rounded-full" style="background: color-mix(in srgb, var(--primary) 18%, transparent); color: var(--primary);">White-Box SHAP</span></div>
+          <p class="text-[var(--muted-foreground)]">Combine physique du combustible (AFDRS/CFFDRS) + LightGBM explicable pour prédire éclosion et risque &gt; 1 ha avec justification claire.</p>
+          <div class="pt-1 font-mono text-[var(--foreground)]">Cible : K06 &gt; 80 % (y compris printemps)</div>
+        </div>
+
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-1.5">
+          <div class="flex justify-between items-center"><span class="font-bold text-sm">4. Agent Simulateur de Réalité</span><span class="px-2 py-0.5 rounded-full" style="background: color-mix(in srgb, var(--warning) 18%, transparent); color: var(--warning);">What-If</span></div>
+          <p class="text-[var(--muted-foreground)]">Simule la propagation du feu (vent, sable, pente) et la simultanéité Brie + Fontainebleau avant d'engager les crédits CASDIS.</p>
+          <div class="pt-1 font-mono text-[var(--foreground)]">Objectif : TCI₁₀ ≥ 85 % (&lt; 10 min)</div>
+        </div>
+
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-1.5">
+          <div class="flex justify-between items-center"><span class="font-bold text-sm">5. Agent Arbitre Tactique &amp; Budget</span><span class="px-2 py-0.5 rounded-full" style="background: color-mix(in srgb, var(--primary) 18%, transparent); color: var(--primary);">Human-in-the-Loop</span></div>
+          <p class="text-[var(--muted-foreground)]">Optimise le placement CCF/GIFF/Agriculteurs sur la fenêtre 12h–20h sous contrainte SPV/SUAP et prépare PMV A4/A5/A6 + SMS.</p>
+          <div class="pt-1 font-mono text-[var(--foreground)]">Barème : Arrêté SPV sept. 2026 + 50 €/h agri</div>
+        </div>
+
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-1.5">
+          <div class="flex justify-between items-center"><span class="font-bold text-sm">6. Agent Auditeur (Closed-Loop)</span><span class="px-2 py-0.5 rounded-full" style="background: color-mix(in srgb, var(--success) 18%, transparent); color: var(--success);">Anti-Goodhart</span></div>
+          <p class="text-[var(--muted-foreground)]">Croise chaque soir prévu vs réel (CODIS + NASA FIRMS / EFFIS), suit TFAD &lt; 15 %, recalibre les poids et garantit RGPD / maille massif.</p>
+          <div class="pt-1 font-mono text-[var(--foreground)]">Parade : Contre-audit satellitaire indépendant</div>
+        </div>
+      </div>
+
+      <!-- ROI TABLE -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 overflow-x-auto">
+        <h3 class="text-sm font-bold mb-2">Comparatif ROI Sourcé pour le CASDIS (Été sec type 2026 — 89 jours Jaune/Orange)</h3>
+        <table class="w-full text-xs text-left border-collapse">
+          <thead>
+            <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+              <th class="py-2 pr-3">Scénario</th>
+              <th class="py-2 pr-3">Coût estimé / saison</th>
+              <th class="py-2 pr-3">Couverture (incl. printemps)</th>
+              <th class="py-2 pr-3">Impact SPV / SUAP</th>
+              <th class="py-2">Verdict État-Major</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--border)]">
+            <tr>
+              <td class="py-2.5 pr-3 font-semibold">Option A — Orange 24h</td>
+              <td class="py-2.5 pr-3 font-mono">240 – 320 k€</td>
+              <td class="py-2.5 pr-3">Très faible (0 % en 24–25, 0 % printemps)</td>
+              <td class="py-2.5 pr-3">Faible</td>
+              <td class="py-2.5 text-[var(--muted-foreground)]">Aveugle hors canicule extrême</td>
+            </tr>
+            <tr>
+              <td class="py-2.5 pr-3 font-semibold">Option B — Jaune 24h uniforme</td>
+              <td class="py-2.5 pr-3 font-mono" style="color: var(--error);">800 k€ – 1,07 M€</td>
+              <td class="py-2.5 pr-3">Élevée l'été, mais 0 % mars–mai</td>
+              <td class="py-2.5 pr-3" style="color: var(--error);">Critique (pic mardi–mercredi)</td>
+              <td class="py-2.5 text-[var(--muted-foreground)]">Insoutenable budgétairement</td>
+            </tr>
+            <tr style="background: color-mix(in srgb, var(--success) 10%, transparent);">
+              <td class="py-2.5 pr-3 font-bold">Option C Optimisée + Centre Agentique (12h–20h)</td>
+              <td class="py-2.5 pr-3 font-mono font-bold" style="color: var(--success);">150 – 250 k€</td>
+              <td class="py-2.5 pr-3 font-semibold">Mars–Octobre (Pyronear + IDOT-77)</td>
+              <td class="py-2.5 pr-3 font-semibold" style="color: var(--success);">Maîtrisé (-65 % heures)</td>
+              <td class="py-2.5 font-bold">ROI ×10 à ×20 vs 1 mégafeu (1 960 ha)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+  </div>
+
+  <script>
+    // =========================================================
+    // 1. NAVIGATION & OVERVIEW CHARTS (REAL BDIFF + MDF DATA)
+    // =========================================================
+    let currentTab = 'overview';
+    let currentStrategy = 'C';
+
+    function switchTab(tab) {
+      currentTab = tab;
+      ['overview', 'map', 'agents'].forEach(t => {
+        document.getElementById('view-' + t).classList.toggle('hidden', t !== tab);
+        const btn = document.getElementById('tab-' + t);
+        if (t === tab) {
+          btn.classList.add('tab-active');
+          btn.classList.remove('text-[var(--muted-foreground)]');
+        } else {
+          btn.classList.remove('tab-active');
+          btn.classList.add('text-[var(--muted-foreground)]');
+        }
+      });
+      if (tab === 'map') {
+        resizeCanvas();
+        drawMap();
+      }
+    }
+
+    const monthlyData = [
+      { m: 'Jan', v: 2, s: false }, { m: 'Fév', v: 2, s: false }, { m: 'Mar', v: 9, s: false },
+      { m: 'Avr', v: 38, s: false }, { m: 'Mai', v: 17, s: false }, { m: 'Juin', v: 32, s: true },
+      { m: 'Juil', v: 44, s: true }, { m: 'Août', v: 45, s: true }, { m: 'Sept', v: 24, s: true },
+      { m: 'Oct', v: 5, s: false }, { m: 'Nov', v: 2, s: false }, { m: 'Déc', v: 1, s: false }
+    ];
+
+    const hourlyBuckets = [
+      { label: '00–06h', v: 14, peak: false },
+      { label: '06–12h', v: 31, peak: false },
+      { label: '12–16h', v: 78, peak: true },
+      { label: '16–20h', v: 76, peak: true },
+      { label: '20–24h', v: 22, peak: false }
+    ];
+
+    const mdfYears = [
+      { yr: '2024', vert: 120, jaune: 0, orange: 0, tot: 120 },
+      { yr: '2025', vert: 98, jaune: 21, orange: 1, tot: 120 },
+      { yr: '2026', vert: 42, jaune: 62, orange: 27, tot: 131 }
+    ];
+
+    function renderOverviewCharts() {
+      // Monthly SVG
+      const maxM = 45;
+      let svgM = `<svg viewBox="0 0 600 175" class="w-full min-w-[440px] h-auto">`;
+      monthlyData.forEach((d, i) => {
+        const x = 18 + i * 48;
+        const h = Math.max(4, (d.v / maxM) * 115);
+        const y = 138 - h;
+        const fill = d.s ? 'var(--chart-1)' : (d.m === 'Avr' ? 'var(--error)' : 'var(--warning)');
+        svgM += `<rect x="${x}" y="${y}" width="30" height="${h}" rx="4" fill="${fill}" opacity="0.9"></rect>`;
+        svgM += `<text x="${x + 15}" y="${y - 5}" text-anchor="middle" font-size="12" fill="var(--foreground)" font-weight="600">${d.v}</text>`;
+        svgM += `<text x="${x + 15}" y="156" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${d.m}</text>`;
+      });
+      svgM += `<text x="18" y="172" font-size="12" fill="var(--error)">■ Avril (38 feux) &amp; hors-saison = 34,4 % hors Météo des forêts</text>`;
+      svgM += `</svg>`;
+      document.getElementById('chart-monthly').innerHTML = svgM;
+
+      // Hourly SVG
+      const maxH = 80;
+      let svgH = `<svg viewBox="0 0 320 155" class="w-full h-auto">`;
+      hourlyBuckets.forEach((d, i) => {
+        const x = 14 + i * 60;
+        const h = Math.max(6, (d.v / maxH) * 100);
+        const y = 122 - h;
+        const fill = d.peak ? 'var(--error)' : 'var(--muted-foreground)';
+        svgH += `<rect x="${x}" y="${y}" width="40" height="${h}" rx="4" fill="${fill}" opacity="${d.peak ? 0.9 : 0.45}"></rect>`;
+        svgH += `<text x="${x + 20}" y="${y - 5}" text-anchor="middle" font-size="12" fill="var(--foreground)" font-weight="600">${d.v}</text>`;
+        svgH += `<text x="${x + 20}" y="142" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${d.label}</text>`;
+      });
+      svgH += `</svg>`;
+      document.getElementById('chart-hourly').innerHTML = svgH;
+
+      // MdF Stacked bars
+      let mdfHtml = '';
+      mdfYears.forEach(y => {
+        const pv = (100 * y.vert / y.tot).toFixed(1);
+        const pj = (100 * y.jaune / y.tot).toFixed(1);
+        const po = (100 * y.orange / y.tot).toFixed(1);
+        mdfHtml += `
+          <div>
+            <div class="flex justify-between mb-1">
+              <span class="font-bold font-mono">${y.yr} (${y.tot} j)</span>
+              <span class="font-mono text-[var(--muted-foreground)]">V:${y.vert} · J:${y.jaune} · O:${y.orange}</span>
+            </div>
+            <div class="w-full h-3.5 rounded-full overflow-hidden flex border border-[var(--border)]">
+              <div style="width:${pv}%; background:#22c55e;"></div>
+              <div style="width:${pj}%; background:#eab308;"></div>
+              <div style="width:${po}%; background:#f97316;"></div>
+            </div>
+          </div>`;
+      });
+      document.getElementById('chart-mdf').innerHTML = mdfHtml;
+    }
+
+    function setStrategy(s) {
+      currentStrategy = s;
+      ['A', 'B', 'C'].forEach(k => {
+        const el = document.getElementById('strat-' + k);
+        if (k === s) {
+          el.style.borderColor = 'var(--primary)';
+          el.style.background = 'color-mix(in srgb, var(--primary) 12%, transparent)';
+        } else {
+          el.style.borderColor = 'var(--border)';
+          el.style.background = 'transparent';
+        }
+      });
+      updatePrediction();
+    }
+
+    const monthNames = {
+      3: 'Mars (Printemps sec · Hors MdF)',
+      4: 'Avril (3e mois record · Hors MdF)',
+      5: 'Mai (Fin printemps · Hors MdF)',
+      6: 'Juin (Ouverture saison)',
+      7: 'Juillet (Pic été + Moissons Brie)',
+      8: 'Août (Pic été + Tourbe)',
+      9: 'Septembre (Arrière-saison)',
+      10: 'Octobre (Hors MdF)'
+    };
+
+    function updatePrediction() {
+      const m = parseInt(document.getElementById('sl-month').value, 10);
+      const drought = parseInt(document.getElementById('sl-drought').value, 10);
+      const wind = parseInt(document.getElementById('sl-wind').value, 10);
+      const human = parseInt(document.getElementById('sl-human').value, 10);
+
+      document.getElementById('lbl-month').textContent = monthNames[m];
+      document.getElementById('lbl-drought').textContent = drought + ' %';
+      document.getElementById('lbl-wind').textContent = wind + ' km/h';
+      document.getElementById('lbl-human').textContent = human + ' %';
+
+      const seasonFactor = (m === 7 || m === 8) ? 1.0 : (m === 4 || m === 6 ? 0.85 : 0.7);
+      const cDrought = Math.round(drought * 0.42);
+      const cWind = Math.round((wind / 75) * 33);
+      const cHuman = Math.round(human * 0.25 * seasonFactor);
+      const score = Math.min(100, cDrought + cWind + cHuman);
+      const riskGt1 = Math.min(95, Math.max(4, Math.round((score - 22) * 1.05)));
+
+      document.getElementById('pred-score').textContent = score + '/100';
+      document.getElementById('pred-gt1').textContent = riskGt1 + ' %';
+
+      let costStr = '195 k€';
+      let k07Text = '38 j (12h–20h)';
+      if (currentStrategy === 'A') { costStr = '280 k€'; k07Text = '27 j (Orange 24h)'; }
+      if (currentStrategy === 'B') { costStr = '935 k€'; k07Text = '89 j (Jaune 24h)'; }
+      document.getElementById('pred-cost').textContent = costStr;
+      document.getElementById('kpi-k07-val').textContent = k07Text;
+
+      const badge = document.getElementById('pred-badge');
+      if (score >= 75) {
+        badge.textContent = 'PALIER 3 · URGENCE';
+        badge.style.background = 'color-mix(in srgb, var(--error) 20%, transparent)';
+        badge.style.color = 'var(--error)';
+      } else if (score >= 50) {
+        badge.textContent = 'PALIER 2 · PRÉVENTION';
+        badge.style.background = 'color-mix(in srgb, var(--warning) 22%, transparent)';
+        badge.style.color = 'var(--warning)';
+      } else {
+        badge.textContent = 'PALIER 1 · VEILLE';
+        badge.style.background = 'color-mix(in srgb, var(--success) 20%, transparent)';
+        badge.style.color = 'var(--success)';
+      }
+
+      // SHAP bars
+      const tot = Math.max(1, cDrought + cWind + cHuman);
+      const items = [
+        { name: 'Sécheresse sols sableux SIM2 / NDMI', pct: Math.round(100 * cDrought / tot), col: 'var(--error)' },
+        { name: 'Vent asséchant NE (propagation)', pct: Math.round(100 * cWind / tot), col: 'var(--warning)' },
+        { name: 'Pression humaine (Visiteurs / Brie)', pct: Math.round(100 * cHuman / tot), col: 'var(--chart-1)' }
+      ].sort((a, b) => b.pct - a.pct);
+
+      document.getElementById('shap-bars').innerHTML = items.map(it => `
+        <div>
+          <div class="flex justify-between"><span>${it.name}</span><span class="font-mono font-semibold">+${it.pct} %</span></div>
+          <div class="w-full h-2 rounded-full bg-[var(--card)] overflow-hidden mt-0.5">
+            <div style="width:${it.pct}%; height:100%; background:${it.col};"></div>
+          </div>
+        </div>`).join('');
+
+      const outSeasonNote = (m <= 5 || m === 10) ? ' ⚠️ Hors fenêtre Météo des forêts : détection assurée par Pyronear + SIM2.' : '';
+      let rec = '';
+      if (score >= 75) {
+        rec = `Recommandation Agent Arbitre : Pré-positionner 2 GIFF (Croix de Toulouse + Trois-Pignons) de 12h à 20h, activer PMV A6 et pré-alerter les 45 agriculteurs (cuves).${outSeasonNote}`;
+      } else if (score >= 50) {
+        rec = `Recommandation Agent Arbitre : Activer Palier 2 ciblé Fontainebleau (1 CCF mobile + patrouille ONF 13h–20h), préserver le SUAP sur le reste du 77.${outSeasonNote}`;
+      } else {
+        rec = `Recommandation Agent Arbitre : Veille standard en caserne + surveillance automatique caméras Pyronear (coût marginal nul).${outSeasonNote}`;
+      }
+      document.getElementById('agent-brief').textContent = rec;
+    }
+
+    // =========================================================
+    // 2. INTERACTIVE TACTICAL MAP & FIRE/UNIT SIMULATOR
+    // =========================================================
+    const canvas = document.getElementById('tactical-map');
+    const ctx = canvas.getContext('2d');
+    let selectedTool = 'fire';
+    let simRunning = false;
+    let simTimer = null;
+    let simMinutes = 0;
+    let firstAttackMin = null;
+    let fires = [];
+    let units = [];
+    let orderValidated = false;
+
+    // Normalized coordinates [0..1, 0..1] representing Seine-et-Marne (77)
+    const zones = {
+      fontainebleau: { name: 'Massif de Fontainebleau (22 500 ha · Sables/Pins)', poly: [[0.18,0.62],[0.36,0.58],[0.46,0.68],[0.42,0.84],[0.24,0.88],[0.15,0.75]], speed: 1.45, color: 'rgba(34,197,94,0.34)', stroke: '#22c55e' },
+      crecy: { name: 'Forêt de Crécy', poly: [[0.34,0.22],[0.47,0.20],[0.50,0.31],[0.36,0.33]], speed: 0.95, color: 'rgba(34,197,94,0.28)', stroke: '#22c55e' },
+      villefermoy: { name: 'Forêt de Villefermoy', poly: [[0.50,0.46],[0.62,0.44],[0.64,0.56],[0.52,0.57]], speed: 1.0, color: 'rgba(34,197,94,0.28)', stroke: '#22c55e' },
+      brie: { name: 'Plaines céréalières de la Brie (Moissons)', poly: [[0.55,0.16],[0.88,0.20],[0.90,0.62],[0.66,0.66],[0.54,0.42]], speed: 1.3, color: 'rgba(234,179,8,0.16)', stroke: '#eab308' }
+    };
+
+    const cisStations = [
+      { name: 'CIS Fontainebleau', x: 0.34, y: 0.72 },
+      { name: 'CIS Nemours', x: 0.28, y: 0.90 },
+      { name: 'CIS Melun', x: 0.26, y: 0.48 },
+      { name: 'CIS Meaux', x: 0.42, y: 0.14 },
+      { name: 'CIS Provins', x: 0.78, y: 0.56 }
+    ];
+
+    const deciPoints = [
+      { x: 0.25, y: 0.70 }, { x: 0.38, y: 0.76 }, { x: 0.31, y: 0.64 },
+      { x: 0.42, y: 0.26 }, { x: 0.57, y: 0.50 }, { x: 0.74, y: 0.42 }
+    ];
+
+    const pyronearCams = [
+      { name: 'Pyronear Trois-Pignons', x: 0.22, y: 0.74, r: 0.16 },
+      { name: 'Pyronear Faisanderie', x: 0.38, y: 0.69, r: 0.16 },
+      { name: 'Pyronear Crécy (Projet S3)', x: 0.42, y: 0.27, r: 0.15 }
+    ];
+
+    const wuiPoints = [
+      { name: 'WUI Barbizon / A6', x: 0.21, y: 0.63 },
+      { name: 'SEVESO Sud-77', x: 0.44, y: 0.79 },
+      { name: 'Axe A4 / Val d\'Europe', x: 0.30, y: 0.25 }
+    ];
+
+    const unitSpecs = {
+      giff: { label: 'GIFF', icon: '🚒', cost: 1850, power: 0.55, speed: 0.012, radius: 0.075, color: '#ef4444' },
+      ccf:  { label: 'CCF',  icon: '🚛', cost: 480,  power: 0.28, speed: 0.016, radius: 0.055, color: '#f97316' },
+      agri: { label: 'Agri', icon: '🚜', cost: 600,  power: 0.32, speed: 0.010, radius: 0.065, color: '#eab308' },
+      heli: { label: 'HBE',  icon: '🚁', cost: 4200, power: 0.85, speed: 0.032, radius: 0.095, color: '#38bdf8' }
+    };
+
+    function resizeCanvas() {
+      const rect = canvas.parentElement.getBoundingClientRect();
+      if (rect.width === 0) return;
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = rect.width * dpr;
+      canvas.height = rect.height * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function selectTool(tool) {
+      selectedTool = tool;
+      ['fire', 'giff', 'ccf', 'agri', 'heli'].forEach(t => {
+        document.getElementById('tool-' + t).classList.toggle('unit-btn-active', t === tool);
+      });
+    }
+
+    function addLog(agent, msg) {
+      const log = document.getElementById('agent-log');
+      const div = document.createElement('div');
+      div.className = 'p-2 rounded-lg bg-[var(--background)] border border-[var(--border)]';
+      div.innerHTML = `<div class="font-semibold">${agent} <span class="font-mono text-[var(--muted-foreground)] font-normal">T+${simMinutes}m</span></div><div class="text-[var(--muted-foreground)]">${msg}</div>`;
+      log.prepend(div);
+    }
+
+    function findNearestCIS(x, y) {
+      let best = cisStations[0], dMin = 999;
+      cisStations.forEach(c => {
+        const d = Math.hypot(c.x - x, c.y - y);
+        if (d < dMin) { dMin = d; best = c; }
+      });
+      return best;
+    }
+
+    function spawnUnit(type, tx, ty) {
+      const spec = unitSpecs[type];
+      const origin = (type === 'heli') ? { x: 0.08, y: 0.12 } : findNearestCIS(tx, ty);
+      units.push({
+        type, label: spec.label, icon: spec.icon,
+        x: origin.x, y: origin.y, tx, ty,
+        cost: spec.cost, power: spec.power, speed: spec.speed, radius: spec.radius,
+        arrived: false
+      });
+      updateSimStats();
+      drawMap();
+    }
+
+    canvas.addEventListener('click', (e) => {
+      const rect = canvas.getBoundingClientRect();
+      const nx = (e.clientX - rect.left) / rect.width;
+      const ny = (e.clientY - rect.top) / rect.height;
+
+      if (selectedTool === 'fire') {
+        fires.push({ x: nx, y: ny, r: 0.012, intensity: 1.0, active: true, areaHa: 0.15, name: 'Foyer manuel' });
+        addLog('Agent Sentinelle', `Départ de feu détecté (${(nx*100).toFixed(0)}, ${(ny*100).toFixed(0)}). Cliquez sur « Déploiement Optimal Agent IA » ou placez vos unités.`);
+      } else {
+        spawnUnit(selectedTool, nx, ny);
+        addLog('Opérateur CODIS', `Déploiement ${unitSpecs[selectedTool].label} (+${unitSpecs[selectedTool].cost} €) vers secteur ciblé.`);
+      }
+      updateSimStats();
+      drawMap();
+    });
+
+    function loadScenario(sc) {
+      resetSim();
+      if (sc === 'juillet2026') {
+        document.getElementById('sim-wind').value = 48;
+        document.getElementById('sim-wind-lbl').textContent = '48 km/h (NE → SO)';
+        fires.push({ x: 0.24, y: 0.74, r: 0.018, intensity: 1.35, active: true, areaHa: 1.2, name: 'Trois-Pignons (12 juil. 2026)' });
+        fires.push({ x: 0.36, y: 0.69, r: 0.014, intensity: 1.25, active: true, areaHa: 0.6, name: 'Faisanderie (13 juil. 2026)' });
+        addLog('Agent Sentinelle', 'Scénario Juillet 2026 chargé (Niveau Orange, sol sableux ultra-sec, 2 foyers actifs à Fontainebleau).');
+      } else if (sc === 'simultane') {
+        document.getElementById('sim-wind').value = 38;
+        document.getElementById('sim-wind-lbl').textContent = '38 km/h (NE → SO)';
+        fires.push({ x: 0.31, y: 0.70, r: 0.014, intensity: 1.15, active: true, areaHa: 0.4, name: 'Fontainebleau Centre' });
+        fires.push({ x: 0.75, y: 0.46, r: 0.016, intensity: 1.20, active: true, areaHa: 0.8, name: 'Feu de moisson — Brie (Cerneux)' });
+        addLog('Agent Simulateur', 'Simultanéité critique détectée (17h00) : feu de forêt Fontainebleau + feu de chaume en Brie. Risque saturation GIFF.');
+      } else if (sc === 'avril') {
+        document.getElementById('sim-wind').value = 30;
+        document.getElementById('sim-wind-lbl').textContent = '30 km/h (NE → SO)';
+        fires.push({ x: 0.27, y: 0.72, r: 0.010, intensity: 0.9, active: true, areaHa: 0.08, name: 'Départ précoce Avril (Pyronear -20 min)' });
+        addLog('Agent Sentinelle', 'Alerte Pyronear en avril (hors Météo des forêts) : fumée repérée 20 min avant le 1er appel 18 !');
+      }
+      updateSimStats();
+      drawMap();
+    }
+
+    function agentAutoDeploy() {
+      if (fires.length === 0) {
+        loadScenario('juillet2026');
+      }
+      fires.forEach((f, idx) => {
+        if (f.x > 0.55) {
+          // Brie agricultural fire -> Farmers + CCF to save GIFF for forest
+          spawnUnit('agri', f.x - 0.02, f.y + 0.02);
+          spawnUnit('ccf', f.x + 0.02, f.y - 0.01);
+        } else {
+          // Fontainebleau -> GIFF + CCF + HBE if high intensity
+          spawnUnit('giff', f.x - 0.02, f.y + 0.02);
+          spawnUnit('ccf', f.x + 0.025, f.y);
+          if (f.intensity >= 1.2) {
+            spawnUnit('heli', f.x, f.y - 0.02);
+          }
+        }
+      });
+      addLog('Agent Arbitre (White-Box)', 'Stratégie proposée : GIFF + HBE concentrés sur pins/sables de Fontainebleau, renfort Agriculteurs (cuves/déchaumeurs) sur la Brie pour préserver le SUAP. En attente de validation CODIS.');
+      const st = document.getElementById('hitl-status');
+      st.textContent = 'Validation requise';
+      st.style.background = 'color-mix(in srgb, var(--warning) 22%, transparent)';
+      st.style.color = 'var(--warning)';
+      if (!simRunning) toggleSim();
+    }
+
+    function validateOrder() {
+      orderValidated = true;
+      const st = document.getElementById('hitl-status');
+      st.textContent = 'Ordre Validé ✓';
+      st.style.background = 'color-mix(in srgb, var(--success) 22%, transparent)';
+      st.style.color = 'var(--success)';
+      addLog('Officier CODIS (HITL)', 'Ordre validé : départ engins confirmé, PMV A6 activés, SMS agriculteurs Brie diffusés.');
+    }
+
+    function toggleSim() {
+      simRunning = !simRunning;
+      const btn = document.getElementById('btn-play');
+      btn.textContent = simRunning ? '⏸ Pause' : '▶ Lancer Simulation';
+      if (simRunning) {
+        simTimer = setInterval(stepSim, 250);
+      } else {
+        clearInterval(simTimer);
+      }
+    }
+
+    function resetSim() {
+      simRunning = false;
+      clearInterval(simTimer);
+      document.getElementById('btn-play').textContent = '▶ Lancer Simulation';
+      simMinutes = 0;
+      firstAttackMin = null;
+      fires = [];
+      units = [];
+      orderValidated = false;
+      document.getElementById('hitl-status').textContent = 'En attente';
+      updateSimStats();
+      drawMap();
+    }
+
+    function stepSim() {
+      simMinutes += 2;
+      const windVal = parseInt(document.getElementById('sim-wind').value, 10);
+      const windFactor = windVal / 40;
+
+      // Move units toward targets
+      units.forEach(u => {
+        const dx = u.tx - u.x, dy = u.ty - u.y;
+        const dist = Math.hypot(dx, dy);
+        if (dist > 0.008) {
+          u.x += (dx / dist) * u.speed;
+          u.y += (dy / dist) * u.speed;
+        } else {
+          u.arrived = true;
+        }
+      });
+
+      // Propagate or suppress fires
+      fires.forEach(f => {
+        if (!f.active) return;
+        let suppress = 0;
+        units.forEach(u => {
+          if (u.arrived && Math.hypot(u.x - f.x, u.y - f.y) <= u.radius + f.r) {
+            suppress += u.power;
+            if (firstAttackMin === null) firstAttackMin = simMinutes;
+          }
+        });
+
+        const growth = (0.0018 * windFactor * f.intensity) - (suppress * 0.0038);
+        if (growth > 0) {
+          f.r = Math.min(0.11, f.r + growth);
+          f.areaHa += growth * 180 * f.intensity;
+          // Slight wind drift NE -> SW
+          f.x -= 0.0005 * windFactor;
+          f.y += 0.0005 * windFactor;
+        } else {
+          f.intensity = Math.max(0, f.intensity - 0.06 * suppress);
+          if (f.intensity <= 0.08) {
+            f.active = false;
+            addLog('Agent Auditeur', `Foyer « ${f.name} » fixé à ${f.areaHa.toFixed(2)} ha (T+${simMinutes} min). Recalibrage Closed-Loop enregistré.`);
+          }
+        }
+      });
+
+      updateSimStats();
+      drawMap();
+
+      if (fires.length > 0 && fires.every(f => !f.active)) {
+        toggleSim();
+      }
+    }
+
+    function updateSimStats() {
+      document.getElementById('sim-time').textContent = `T + ${simMinutes} min`;
+      const totArea = fires.reduce((s, f) => s + f.areaHa, 0);
+      document.getElementById('sim-area').textContent = totArea.toFixed(1).replace('.', ',') + ' ha';
+
+      const tciEl = document.getElementById('sim-tci');
+      if (firstAttackMin === null) {
+        tciEl.textContent = 'En attente';
+      } else {
+        tciEl.textContent = `${firstAttackMin} min ${firstAttackMin <= 10 ? '(✓ <10m)' : '(>10m)'}`;
+        tciEl.style.color = firstAttackMin <= 10 ? 'var(--success)' : 'var(--warning)';
+      }
+
+      const totCost = units.reduce((s, u) => s + u.cost, 0);
+      document.getElementById('sim-cost').textContent = totCost.toLocaleString('fr-FR') + ' €';
+
+      const savedK = units.length > 0 ? Math.round(Math.max(0, (140 - totArea) * 18)) : 0;
+      document.getElementById('sim-saved').textContent = savedK.toLocaleString('fr-FR') + ' k€';
+    }
+
+    function drawPoly(pts, fill, stroke) {
+      const w = canvas.clientWidth, h = canvas.clientHeight;
+      ctx.beginPath();
+      pts.forEach((p, i) => {
+        if (i === 0) ctx.moveTo(p[0] * w, p[1] * h);
+        else ctx.lineTo(p[0] * w, p[1] * h);
+      });
+      ctx.closePath();
+      ctx.fillStyle = fill;
+      ctx.fill();
+      ctx.strokeStyle = stroke;
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+    }
+
+    function drawMap() {
+      const w = canvas.clientWidth, h = canvas.clientHeight;
+      if (w === 0 || h === 0) return;
+      const isLight = document.documentElement.classList.contains('light');
+      const bg = isLight ? '#f1f5f9' : '#0b1220';
+      const grid = isLight ? 'rgba(15,23,42,0.07)' : 'rgba(148,163,184,0.09)';
+      const txt = isLight ? '#0f172a' : '#e2e8f0';
+
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, w, h);
+
+      // Subtle tactical grid
+      ctx.strokeStyle = grid;
+      ctx.lineWidth = 1;
+      for (let i = 1; i < 10; i++) {
+        ctx.beginPath(); ctx.moveTo((w/10)*i, 0); ctx.lineTo((w/10)*i, h); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(0, (h/8)*i); ctx.lineTo(w, (h/8)*i); ctx.stroke();
+      }
+
+      // Dept 77 approximate outline
+      drawPoly([[0.15,0.08],[0.55,0.06],[0.92,0.22],[0.94,0.64],[0.55,0.92],[0.20,0.94],[0.10,0.62],[0.12,0.30]], 'rgba(100,116,139,0.08)', 'rgba(148,163,184,0.35)');
+
+      // Brie plains
+      if (document.getElementById('ly-brie').checked) {
+        drawPoly(zones.brie.poly, zones.brie.color, zones.brie.stroke);
+        ctx.fillStyle = txt; ctx.font = '600 12px sans-serif';
+        ctx.fillText('Plaines de la Brie (Moissons)', 0.60 * w, 0.36 * h);
+      }
+
+      // Forests
+      if (document.getElementById('ly-forest').checked) {
+        ['fontainebleau', 'crecy', 'villefermoy'].forEach(k => {
+          drawPoly(zones[k].poly, zones[k].color, zones[k].stroke);
+        });
+        ctx.fillStyle = txt; ctx.font = '700 12px sans-serif';
+        ctx.fillText('Massif de Fontainebleau', 0.19 * w, 0.80 * h);
+        ctx.font = '600 12px sans-serif';
+        ctx.fillText('Crécy', 0.38 * w, 0.28 * h);
+        ctx.fillText('Villefermoy', 0.52 * w, 0.52 * h);
+      }
+
+      // Highways A4 / A5 / A6 & WUI
+      if (document.getElementById('ly-wui').checked) {
+        ctx.strokeStyle = 'rgba(248,113,113,0.45)';
+        ctx.setLineDash([5, 4]);
+        ctx.lineWidth = 1.8;
+        // A6
+        ctx.beginPath(); ctx.moveTo(0.14*w, 0.35*h); ctx.lineTo(0.22*w, 0.65*h); ctx.lineTo(0.27*w, 0.94*h); ctx.stroke();
+        // A4
+        ctx.beginPath(); ctx.moveTo(0.12*w, 0.24*h); ctx.lineTo(0.85*w, 0.18*h); ctx.stroke();
+        ctx.setLineDash([]);
+        wuiPoints.forEach(p => {
+          ctx.fillStyle = '#f43f5e';
+          ctx.fillRect(p.x*w - 4, p.y*h - 4, 8, 8);
+          ctx.fillStyle = txt; ctx.font = '12px sans-serif';
+          ctx.fillText(p.name, p.x*w + 7, p.y*h + 4);
+        });
+      }
+
+      // Pyronear cameras
+      if (document.getElementById('ly-pyro').checked) {
+        pyronearCams.forEach(c => {
+          ctx.beginPath();
+          ctx.arc(c.x * w, c.y * h, c.r * w, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(168,85,247,0.08)';
+          ctx.fill();
+          ctx.strokeStyle = 'rgba(168,85,247,0.55)';
+          ctx.lineWidth = 1.2;
+          ctx.stroke();
+
+          ctx.beginPath();
+          ctx.arc(c.x * w, c.y * h, 4.5, 0, Math.PI * 2);
+          ctx.fillStyle = '#a855f7';
+          ctx.fill();
+        });
+      }
+
+      // DECI & CIS
+      if (document.getElementById('ly-deci').checked) {
+        deciPoints.forEach(p => {
+          ctx.beginPath();
+          ctx.arc(p.x * w, p.y * h, 4, 0, Math.PI * 2);
+          ctx.fillStyle = '#38bdf8';
+          ctx.fill();
+        });
+        cisStations.forEach(c => {
+          ctx.fillStyle = '#0ea5e9';
+          ctx.beginPath(); ctx.arc(c.x * w, c.y * h, 5.5, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = txt; ctx.font = '600 12px sans-serif';
+          ctx.fillText(c.name, c.x * w + 8, c.y * h + 4);
+        });
+      }
+
+      // Fires
+      fires.forEach(f => {
+        const grad = ctx.createRadialGradient(f.x*w, f.y*h, 2, f.x*w, f.y*h, f.r*w);
+        if (f.active) {
+          grad.addColorStop(0, 'rgba(254,240,138,0.95)');
+          grad.addColorStop(0.5, 'rgba(239,68,68,0.85)');
+          grad.addColorStop(1, 'rgba(239,68,68,0.05)');
+        } else {
+          grad.addColorStop(0, 'rgba(148,163,184,0.75)');
+          grad.addColorStop(1, 'rgba(148,163,184,0.05)');
+        }
+        ctx.beginPath();
+        ctx.arc(f.x * w, f.y * h, Math.max(8, f.r * w), 0, Math.PI * 2);
+        ctx.fillStyle = grad;
+        ctx.fill();
+
+        ctx.fillStyle = txt; ctx.font = '700 12px sans-serif';
+        ctx.fillText(`${f.active ? '🔥' : '✓'} ${f.areaHa.toFixed(1)} ha`, f.x*w + 10, f.y*h - 6);
+      });
+
+      // Units + trajectories
+      units.forEach(u => {
+        if (!u.arrived) {
+          ctx.beginPath();
+          ctx.moveTo(u.x * w, u.y * h);
+          ctx.lineTo(u.tx * w, u.ty * h);
+          ctx.strokeStyle = 'rgba(56,189,248,0.7)';
+          ctx.setLineDash([4, 3]);
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+          ctx.setLineDash([]);
+        } else {
+          ctx.beginPath();
+          ctx.arc(u.x * w, u.y * h, u.radius * w * 0.65, 0, Math.PI * 2);
+          ctx.strokeStyle = 'rgba(56,189,248,0.45)';
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+        }
+        ctx.font = '16px sans-serif';
+        ctx.fillText(u.icon, u.x * w - 8, u.y * h + 6);
+      });
+    }
+
+    // Init
+    window.addEventListener('resize', () => { if (currentTab === 'map') { resizeCanvas(); drawMap(); } });
+    window.addEventListener('themechange', () => { if (currentTab === 'map') drawMap(); });
+
+    renderOverviewCharts();
+    updatePrediction();
+  </script>
+</body>
+</html>

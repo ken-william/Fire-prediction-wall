@@ -1,0 +1,6423 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "source": "BDIFF (Base de Données sur les Incendies de Forêts en France) — Seine-et-Marne (77)",
+    "period": "2019-2025",
+    "total_fires": 221,
+    "total_surface_m2": 529133,
+    "total_surface_ha": 52.9133,
+    "unique_communes": 64,
+    "centroid_source": "IGN / INSEE geo.api.gouv.fr (WGS84)"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.512739,
+          48.372252
+        ]
+      },
+      "properties": {
+        "id": "2019-4016",
+        "year": 2019,
+        "date": "2019-03-27T19:00:00",
+        "month": 3,
+        "hour": 19,
+        "weekday": 2,
+        "insee": "77339",
+        "commune": "Noisy-sur-École",
+        "surface_m2": 27,
+        "surface_ha": 0.0027,
+        "nature": "Malveillance",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5114,
+        "centroid_lat": 48.3733
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.683277,
+          48.42329
+        ]
+      },
+      "properties": {
+        "id": "2019-4027",
+        "year": 2019,
+        "date": "2019-03-31T14:48:00",
+        "month": 3,
+        "hour": 14,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 7100,
+        "surface_ha": 0.71,
+        "nature": "Malveillance",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.679901,
+          48.425077
+        ]
+      },
+      "properties": {
+        "id": "2019-4021",
+        "year": 2019,
+        "date": "2019-04-07T08:50:00",
+        "month": 4,
+        "hour": 8,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 2196,
+        "surface_ha": 0.2196,
+        "nature": "Malveillance",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.600641,
+          48.288169
+        ]
+      },
+      "properties": {
+        "id": "2019-4020",
+        "year": 2019,
+        "date": "2019-04-12T17:20:00",
+        "month": 4,
+        "hour": 17,
+        "weekday": 4,
+        "insee": "77244",
+        "commune": "Larchant",
+        "surface_m2": 50,
+        "surface_ha": 0.005,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6,
+        "centroid_lat": 48.2857
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.513761,
+          48.374649
+        ]
+      },
+      "properties": {
+        "id": "2019-4017",
+        "year": 2019,
+        "date": "2019-04-13T13:30:00",
+        "month": 4,
+        "hour": 13,
+        "weekday": 5,
+        "insee": "77339",
+        "commune": "Noisy-sur-École",
+        "surface_m2": 4000,
+        "surface_ha": 0.4,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5114,
+        "centroid_lat": 48.3733
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682862,
+          48.42336
+        ]
+      },
+      "properties": {
+        "id": "2019-4019",
+        "year": 2019,
+        "date": "2019-04-15T17:30:00",
+        "month": 4,
+        "hour": 17,
+        "weekday": 0,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 2000,
+        "surface_ha": 0.2,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681851,
+          48.424025
+        ]
+      },
+      "properties": {
+        "id": "2019-4022",
+        "year": 2019,
+        "date": "2019-05-24T17:45:00",
+        "month": 5,
+        "hour": 17,
+        "weekday": 4,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 4,
+        "surface_ha": 0.0004,
+        "nature": "Malveillance",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.68219,
+          48.426444
+        ]
+      },
+      "properties": {
+        "id": "2019-4024",
+        "year": 2019,
+        "date": "2019-06-01T10:15:00",
+        "month": 6,
+        "hour": 10,
+        "weekday": 5,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 100,
+        "surface_ha": 0.01,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.509685,
+          48.376148
+        ]
+      },
+      "properties": {
+        "id": "2019-4018",
+        "year": 2019,
+        "date": "2019-07-22T17:00:00",
+        "month": 7,
+        "hour": 17,
+        "weekday": 0,
+        "insee": "77339",
+        "commune": "Noisy-sur-École",
+        "surface_m2": 6500,
+        "surface_ha": 0.65,
+        "nature": "Accidentelle",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5114,
+        "centroid_lat": 48.3733
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681889,
+          48.424662
+        ]
+      },
+      "properties": {
+        "id": "2019-4023",
+        "year": 2019,
+        "date": "2019-07-22T17:00:00",
+        "month": 7,
+        "hour": 17,
+        "weekday": 0,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 7800,
+        "surface_ha": 0.78,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.555781,
+          48.408291
+        ]
+      },
+      "properties": {
+        "id": "2019-4026",
+        "year": 2019,
+        "date": "2019-08-14T16:20:00",
+        "month": 8,
+        "hour": 16,
+        "weekday": 2,
+        "insee": "77006",
+        "commune": "Arbonne-la-Forêt",
+        "surface_m2": 4800,
+        "surface_ha": 0.48,
+        "nature": "Malveillance",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5561,
+        "centroid_lat": 48.4064
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.719024,
+          48.262649
+        ]
+      },
+      "properties": {
+        "id": "2019-4025",
+        "year": 2019,
+        "date": "2019-09-21T10:00:00",
+        "month": 9,
+        "hour": 10,
+        "weekday": 5,
+        "insee": "77333",
+        "commune": "Nemours",
+        "surface_m2": 4200,
+        "surface_ha": 0.42,
+        "nature": "Malveillance",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.7187,
+        "centroid_lat": 48.2633
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682225,
+          48.423455
+        ]
+      },
+      "properties": {
+        "id": "2020-206",
+        "year": 2020,
+        "date": "2020-03-23T13:25:00",
+        "month": 3,
+        "hour": 13,
+        "weekday": 0,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 15000,
+        "surface_ha": 1.5,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.643979,
+          48.342119
+        ]
+      },
+      "properties": {
+        "id": "2020-207",
+        "year": 2020,
+        "date": "2020-03-26T15:52:00",
+        "month": 3,
+        "hour": 15,
+        "weekday": 3,
+        "insee": "77386",
+        "commune": "Recloses",
+        "surface_m2": 34000,
+        "surface_ha": 3.4,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6441,
+        "centroid_lat": 48.3388
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.683136,
+          48.422934
+        ]
+      },
+      "properties": {
+        "id": "2020-211",
+        "year": 2020,
+        "date": "2020-04-09T13:53:00",
+        "month": 4,
+        "hour": 13,
+        "weekday": 3,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 500,
+        "surface_ha": 0.05,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.679084,
+          48.421276
+        ]
+      },
+      "properties": {
+        "id": "2020-208",
+        "year": 2020,
+        "date": "2020-04-21T15:15:00",
+        "month": 4,
+        "hour": 15,
+        "weekday": 1,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 2000,
+        "surface_ha": 0.2,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.603478,
+          48.286061
+        ]
+      },
+      "properties": {
+        "id": "2020-210",
+        "year": 2020,
+        "date": "2020-04-28T07:42:00",
+        "month": 4,
+        "hour": 7,
+        "weekday": 1,
+        "insee": "77244",
+        "commune": "Larchant",
+        "surface_m2": 50,
+        "surface_ha": 0.005,
+        "nature": "Accidentelle",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6,
+        "centroid_lat": 48.2857
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681227,
+          48.423727
+        ]
+      },
+      "properties": {
+        "id": "2020-297",
+        "year": 2020,
+        "date": "2020-05-24T14:37:00",
+        "month": 5,
+        "hour": 14,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 8,
+        "surface_ha": 0.0008,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.956572,
+          48.725325
+        ]
+      },
+      "properties": {
+        "id": "2020-298",
+        "year": 2020,
+        "date": "2020-05-27T17:29:00",
+        "month": 5,
+        "hour": 17,
+        "weekday": 2,
+        "insee": "77264",
+        "commune": "Lumigny-Nesles-Ormeaux",
+        "surface_m2": 10,
+        "surface_ha": 0.001,
+        "nature": "Malveillance",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.9572,
+        "centroid_lat": 48.7244
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.679369,
+          48.425636
+        ]
+      },
+      "properties": {
+        "id": "2020-1340",
+        "year": 2020,
+        "date": "2020-06-01T17:59:00",
+        "month": 6,
+        "hour": 17,
+        "weekday": 0,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.640811,
+          48.31436
+        ]
+      },
+      "properties": {
+        "id": "2020-1341",
+        "year": 2020,
+        "date": "2020-06-02T09:37:00",
+        "month": 6,
+        "hour": 9,
+        "weekday": 1,
+        "insee": "77520",
+        "commune": "Villiers-sous-Grez",
+        "surface_m2": 2000,
+        "surface_ha": 0.2,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6396,
+        "centroid_lat": 48.3144
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.678909,
+          48.42118
+        ]
+      },
+      "properties": {
+        "id": "2020-1343",
+        "year": 2020,
+        "date": "2020-06-02T15:43:00",
+        "month": 6,
+        "hour": 15,
+        "weekday": 1,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681857,
+          48.423154
+        ]
+      },
+      "properties": {
+        "id": "2020-1344",
+        "year": 2020,
+        "date": "2020-06-11T15:13:00",
+        "month": 6,
+        "hour": 15,
+        "weekday": 3,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1300,
+        "surface_ha": 0.13,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681494,
+          48.426271
+        ]
+      },
+      "properties": {
+        "id": "2020-1345",
+        "year": 2020,
+        "date": "2020-06-16T09:42:00",
+        "month": 6,
+        "hour": 9,
+        "weekday": 1,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4603,
+          48.2902
+        ]
+      },
+      "properties": {
+        "id": "2020-1422",
+        "year": 2020,
+        "date": "2020-06-21T15:51:00",
+        "month": 6,
+        "hour": 15,
+        "weekday": 6,
+        "insee": "77060",
+        "commune": "Buthiers",
+        "surface_m2": 33,
+        "surface_ha": 0.0033,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.4603,
+        "centroid_lat": 48.2902
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.677952,
+          48.422834
+        ]
+      },
+      "properties": {
+        "id": "2020-1426",
+        "year": 2020,
+        "date": "2020-06-23T13:01:00",
+        "month": 6,
+        "hour": 13,
+        "weekday": 1,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 650,
+        "surface_ha": 0.065,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.68014,
+          48.424554
+        ]
+      },
+      "properties": {
+        "id": "2020-1428",
+        "year": 2020,
+        "date": "2020-06-25T09:37:00",
+        "month": 6,
+        "hour": 9,
+        "weekday": 3,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.680625,
+          48.426338
+        ]
+      },
+      "properties": {
+        "id": "2020-1471",
+        "year": 2020,
+        "date": "2020-07-04T12:04:00",
+        "month": 7,
+        "hour": 12,
+        "weekday": 5,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682387,
+          48.425252
+        ]
+      },
+      "properties": {
+        "id": "2020-1472",
+        "year": 2020,
+        "date": "2020-07-07T10:46:00",
+        "month": 7,
+        "hour": 10,
+        "weekday": 1,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6753,
+          48.7631
+        ]
+      },
+      "properties": {
+        "id": "2020-1474",
+        "year": 2020,
+        "date": "2020-07-08T16:33:00",
+        "month": 7,
+        "hour": 16,
+        "weekday": 2,
+        "insee": "77350",
+        "commune": "Ozoir-la-Ferrière",
+        "surface_m2": 200,
+        "surface_ha": 0.02,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6753,
+        "centroid_lat": 48.7631
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.555747,
+          48.402915
+        ]
+      },
+      "properties": {
+        "id": "2020-1475",
+        "year": 2020,
+        "date": "2020-07-11T07:36:00",
+        "month": 7,
+        "hour": 7,
+        "weekday": 5,
+        "insee": "77006",
+        "commune": "Arbonne-la-Forêt",
+        "surface_m2": 500,
+        "surface_ha": 0.05,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.5561,
+        "centroid_lat": 48.4064
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.68143,
+          48.424043
+        ]
+      },
+      "properties": {
+        "id": "2020-1476",
+        "year": 2020,
+        "date": "2020-07-12T10:05:00",
+        "month": 7,
+        "hour": 10,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.684904,
+          48.421454
+        ]
+      },
+      "properties": {
+        "id": "2020-1478",
+        "year": 2020,
+        "date": "2020-07-19T08:56:00",
+        "month": 7,
+        "hour": 8,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 200,
+        "surface_ha": 0.02,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.683168,
+          48.423199
+        ]
+      },
+      "properties": {
+        "id": "2020-1479",
+        "year": 2020,
+        "date": "2020-07-27T08:34:00",
+        "month": 7,
+        "hour": 8,
+        "weekday": 0,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1500,
+        "surface_ha": 0.15,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681304,
+          48.424301
+        ]
+      },
+      "properties": {
+        "id": "2020-1503",
+        "year": 2020,
+        "date": "2020-07-27T09:25:00",
+        "month": 7,
+        "hour": 9,
+        "weekday": 0,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682824,
+          48.425899
+        ]
+      },
+      "properties": {
+        "id": "2020-1504",
+        "year": 2020,
+        "date": "2020-07-27T09:49:00",
+        "month": 7,
+        "hour": 9,
+        "weekday": 0,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1500,
+        "surface_ha": 0.15,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682134,
+          48.425623
+        ]
+      },
+      "properties": {
+        "id": "2020-1508",
+        "year": 2020,
+        "date": "2020-07-31T14:49:00",
+        "month": 7,
+        "hour": 14,
+        "weekday": 4,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1800,
+        "surface_ha": 0.18,
+        "nature": "Accidentelle",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.683391,
+          48.421663
+        ]
+      },
+      "properties": {
+        "id": "2020-1507",
+        "year": 2020,
+        "date": "2020-07-31T20:28:00",
+        "month": 7,
+        "hour": 20,
+        "weekday": 4,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.678906,
+          48.42401
+        ]
+      },
+      "properties": {
+        "id": "2020-2505",
+        "year": 2020,
+        "date": "2020-08-01T17:42:00",
+        "month": 8,
+        "hour": 17,
+        "weekday": 5,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 3,
+        "surface_ha": 0.0003,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5237,
+          48.4601
+        ]
+      },
+      "properties": {
+        "id": "2020-2506",
+        "year": 2020,
+        "date": "2020-08-04T21:36:00",
+        "month": 8,
+        "hour": 21,
+        "weekday": 1,
+        "insee": "77065",
+        "commune": "Cély",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.5237,
+        "centroid_lat": 48.4601
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.507945,
+          48.374158
+        ]
+      },
+      "properties": {
+        "id": "2020-2507",
+        "year": 2020,
+        "date": "2020-08-04T21:43:00",
+        "month": 8,
+        "hour": 21,
+        "weekday": 1,
+        "insee": "77339",
+        "commune": "Noisy-sur-École",
+        "surface_m2": 3800,
+        "surface_ha": 0.38,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.5114,
+        "centroid_lat": 48.3733
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6801,
+          48.68
+        ]
+      },
+      "properties": {
+        "id": "2020-2520",
+        "year": 2020,
+        "date": "2020-08-05T13:34:00",
+        "month": 8,
+        "hour": 13,
+        "weekday": 2,
+        "insee": "77217",
+        "commune": "Grisy-Suisnes",
+        "surface_m2": 500,
+        "surface_ha": 0.05,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6801,
+        "centroid_lat": 48.68
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682515,
+          48.423821
+        ]
+      },
+      "properties": {
+        "id": "2020-2508",
+        "year": 2020,
+        "date": "2020-08-05T16:32:00",
+        "month": 8,
+        "hour": 16,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 6000,
+        "surface_ha": 0.6,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682673,
+          48.424314
+        ]
+      },
+      "properties": {
+        "id": "2020-2509",
+        "year": 2020,
+        "date": "2020-08-07T12:53:00",
+        "month": 8,
+        "hour": 12,
+        "weekday": 4,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 50000,
+        "surface_ha": 5.0,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.8472,
+          48.6635
+        ]
+      },
+      "properties": {
+        "id": "2020-2510",
+        "year": 2020,
+        "date": "2020-08-07T19:31:00",
+        "month": 8,
+        "hour": 19,
+        "weekday": 4,
+        "insee": "77107",
+        "commune": "Chaumes-en-Brie",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.8472,
+        "centroid_lat": 48.6635
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.680002,
+          48.426447
+        ]
+      },
+      "properties": {
+        "id": "2020-2512",
+        "year": 2020,
+        "date": "2020-08-08T16:42:00",
+        "month": 8,
+        "hour": 16,
+        "weekday": 5,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 5000,
+        "surface_ha": 0.5,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9483,
+          48.4223
+        ]
+      },
+      "properties": {
+        "id": "2020-2534",
+        "year": 2020,
+        "date": "2020-08-09T15:47:00",
+        "month": 8,
+        "hour": 15,
+        "weekday": 6,
+        "insee": "77194",
+        "commune": "Forges",
+        "surface_m2": 30000,
+        "surface_ha": 3.0,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.9483,
+        "centroid_lat": 48.4223
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681448,
+          48.424125
+        ]
+      },
+      "properties": {
+        "id": "2020-2514",
+        "year": 2020,
+        "date": "2020-08-10T11:31:00",
+        "month": 8,
+        "hour": 11,
+        "weekday": 0,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 20,
+        "surface_ha": 0.002,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.120664,
+          48.482302
+        ]
+      },
+      "properties": {
+        "id": "2020-2515",
+        "year": 2020,
+        "date": "2020-08-11T10:34:00",
+        "month": 8,
+        "hour": 10,
+        "weekday": 1,
+        "insee": "77159",
+        "commune": "Donnemarie-Dontilly",
+        "surface_m2": 100,
+        "surface_ha": 0.01,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 3.1206,
+        "centroid_lat": 48.4816
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3822,
+          48.7752
+        ]
+      },
+      "properties": {
+        "id": "2020-2527",
+        "year": 2020,
+        "date": "2020-08-11T15:04:00",
+        "month": 8,
+        "hour": 15,
+        "weekday": 1,
+        "insee": "77093",
+        "commune": "La Chapelle-Moutils",
+        "surface_m2": 5000,
+        "surface_ha": 0.5,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 3.3822,
+        "centroid_lat": 48.7752
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.600267,
+          48.284069
+        ]
+      },
+      "properties": {
+        "id": "2020-2771",
+        "year": 2020,
+        "date": "2020-08-12T10:57:00",
+        "month": 8,
+        "hour": 10,
+        "weekday": 2,
+        "insee": "77244",
+        "commune": "Larchant",
+        "surface_m2": 5,
+        "surface_ha": 0.0005,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6,
+        "centroid_lat": 48.2857
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.118017,
+          48.479366
+        ]
+      },
+      "properties": {
+        "id": "2020-2540",
+        "year": 2020,
+        "date": "2020-08-15T15:52:00",
+        "month": 8,
+        "hour": 15,
+        "weekday": 5,
+        "insee": "77159",
+        "commune": "Donnemarie-Dontilly",
+        "surface_m2": 25000,
+        "surface_ha": 2.5,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 3.1206,
+        "centroid_lat": 48.4816
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2414,
+          48.5148
+        ]
+      },
+      "properties": {
+        "id": "2020-2541",
+        "year": 2020,
+        "date": "2020-08-16T17:52:00",
+        "month": 8,
+        "hour": 17,
+        "weekday": 6,
+        "insee": "77260",
+        "commune": "Longueville",
+        "surface_m2": 1500,
+        "surface_ha": 0.15,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 3.2414,
+        "centroid_lat": 48.5148
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681756,
+          48.424596
+        ]
+      },
+      "properties": {
+        "id": "2020-2516",
+        "year": 2020,
+        "date": "2020-08-20T09:23:00",
+        "month": 8,
+        "hour": 9,
+        "weekday": 3,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.68049,
+          48.424027
+        ]
+      },
+      "properties": {
+        "id": "2020-2517",
+        "year": 2020,
+        "date": "2020-08-22T13:46:00",
+        "month": 8,
+        "hour": 13,
+        "weekday": 5,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682535,
+          48.422211
+        ]
+      },
+      "properties": {
+        "id": "2020-2518",
+        "year": 2020,
+        "date": "2020-08-25T14:17:00",
+        "month": 8,
+        "hour": 14,
+        "weekday": 1,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 4,
+        "surface_ha": 0.0004,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682,
+          48.423923
+        ]
+      },
+      "properties": {
+        "id": "2020-2769",
+        "year": 2020,
+        "date": "2020-09-02T09:18:00",
+        "month": 9,
+        "hour": 9,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 5,
+        "surface_ha": 0.0005,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9924,
+          48.9445
+        ]
+      },
+      "properties": {
+        "id": "2020-2526",
+        "year": 2020,
+        "date": "2020-09-05T15:16:00",
+        "month": 9,
+        "hour": 15,
+        "weekday": 5,
+        "insee": "77300",
+        "commune": "Montceaux-lès-Meaux",
+        "surface_m2": 7000,
+        "surface_ha": 0.7,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.9924,
+        "centroid_lat": 48.9445
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.641,
+          48.6531
+        ]
+      },
+      "properties": {
+        "id": "2020-2531",
+        "year": 2020,
+        "date": "2020-09-06T14:55:00",
+        "month": 9,
+        "hour": 14,
+        "weekday": 6,
+        "insee": "77175",
+        "commune": "Évry-Grégy-sur-Yerre",
+        "surface_m2": 25000,
+        "surface_ha": 2.5,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.641,
+        "centroid_lat": 48.6531
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7426,
+          48.1864
+        ]
+      },
+      "properties": {
+        "id": "2020-2728",
+        "year": 2020,
+        "date": "2020-09-09T18:15:00",
+        "month": 9,
+        "hour": 18,
+        "weekday": 2,
+        "insee": "77458",
+        "commune": "Souppes-sur-Loing",
+        "surface_m2": 200,
+        "surface_ha": 0.02,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7426,
+        "centroid_lat": 48.1864
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0219,
+          48.6269
+        ]
+      },
+      "properties": {
+        "id": "2020-2537",
+        "year": 2020,
+        "date": "2020-09-11T14:43:00",
+        "month": 9,
+        "hour": 14,
+        "weekday": 4,
+        "insee": "77201",
+        "commune": "Gastins",
+        "surface_m2": 8000,
+        "surface_ha": 0.8,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 3.0219,
+        "centroid_lat": 48.6269
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.552798,
+          48.40752
+        ]
+      },
+      "properties": {
+        "id": "2020-2772",
+        "year": 2020,
+        "date": "2020-09-14T19:04:00",
+        "month": 9,
+        "hour": 19,
+        "weekday": 0,
+        "insee": "77006",
+        "commune": "Arbonne-la-Forêt",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5561,
+        "centroid_lat": 48.4064
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5401,
+          48.4473
+        ]
+      },
+      "properties": {
+        "id": "2020-2529",
+        "year": 2020,
+        "date": "2020-09-15T10:53:00",
+        "month": 9,
+        "hour": 10,
+        "weekday": 1,
+        "insee": "77185",
+        "commune": "Fleury-en-Bière",
+        "surface_m2": 15,
+        "surface_ha": 0.0015,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.5401,
+        "centroid_lat": 48.4473
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.75978,
+          48.33513
+        ]
+      },
+      "properties": {
+        "id": "2020-2777",
+        "year": 2020,
+        "date": "2020-09-15T16:31:00",
+        "month": 9,
+        "hour": 16,
+        "weekday": 1,
+        "insee": "77312",
+        "commune": "Montigny-sur-Loing",
+        "surface_m2": 40,
+        "surface_ha": 0.004,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7572,
+        "centroid_lat": 48.3381
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6646,
+          48.2265
+        ]
+      },
+      "properties": {
+        "id": "2020-2778",
+        "year": 2020,
+        "date": "2020-09-15T17:22:00",
+        "month": 9,
+        "hour": 17,
+        "weekday": 1,
+        "insee": "77178",
+        "commune": "Faÿ-lès-Nemours",
+        "surface_m2": 200,
+        "surface_ha": 0.02,
+        "nature": "Accidentelle",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6646,
+        "centroid_lat": 48.2265
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.757374,
+          48.23763
+        ]
+      },
+      "properties": {
+        "id": "2020-2779",
+        "year": 2020,
+        "date": "2020-09-15T20:41:00",
+        "month": 9,
+        "hour": 20,
+        "weekday": 1,
+        "insee": "77370",
+        "commune": "Poligny",
+        "surface_m2": 300,
+        "surface_ha": 0.03,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.759,
+        "centroid_lat": 48.2373
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3224,
+          48.739
+        ]
+      },
+      "properties": {
+        "id": "2020-2783",
+        "year": 2020,
+        "date": "2020-09-16T17:32:00",
+        "month": 9,
+        "hour": 17,
+        "weekday": 2,
+        "insee": "77421",
+        "commune": "Saint-Mars-Vieux-Maisons",
+        "surface_m2": 1000,
+        "surface_ha": 0.1,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 3.3224,
+        "centroid_lat": 48.739
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.758196,
+          48.339319
+        ]
+      },
+      "properties": {
+        "id": "2020-2780",
+        "year": 2020,
+        "date": "2020-09-16T17:47:00",
+        "month": 9,
+        "hour": 17,
+        "weekday": 2,
+        "insee": "77312",
+        "commune": "Montigny-sur-Loing",
+        "surface_m2": 650,
+        "surface_ha": 0.065,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7572,
+        "centroid_lat": 48.3381
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6637,
+          48.5695
+        ]
+      },
+      "properties": {
+        "id": "2020-2542",
+        "year": 2020,
+        "date": "2020-09-17T15:22:00",
+        "month": 9,
+        "hour": 15,
+        "weekday": 3,
+        "insee": "77528",
+        "commune": "Voisenon",
+        "surface_m2": 5,
+        "surface_ha": 0.0005,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6637,
+        "centroid_lat": 48.5695
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.718198,
+          48.263657
+        ]
+      },
+      "properties": {
+        "id": "2020-2782",
+        "year": 2020,
+        "date": "2020-09-21T15:04:00",
+        "month": 9,
+        "hour": 15,
+        "weekday": 0,
+        "insee": "77333",
+        "commune": "Nemours",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7187,
+        "centroid_lat": 48.2633
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2495,
+          48.3838
+        ]
+      },
+      "properties": {
+        "id": "2020-2768",
+        "year": 2020,
+        "date": "2020-09-23T17:34:00",
+        "month": 9,
+        "hour": 17,
+        "weekday": 2,
+        "insee": "77310",
+        "commune": "Montigny-le-Guesdier",
+        "surface_m2": 500,
+        "surface_ha": 0.05,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 3.2495,
+        "centroid_lat": 48.3838
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.8099,
+          48.2529
+        ]
+      },
+      "properties": {
+        "id": "2020-2519",
+        "year": 2020,
+        "date": "2020-09-28T17:51:00",
+        "month": 9,
+        "hour": 17,
+        "weekday": 0,
+        "insee": "77329",
+        "commune": "Nanteau-sur-Lunain",
+        "surface_m2": 10000,
+        "surface_ha": 1.0,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.8099,
+        "centroid_lat": 48.2529
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682507,
+          48.423613
+        ]
+      },
+      "properties": {
+        "id": "2020-3156",
+        "year": 2020,
+        "date": "2020-10-18T15:16:00",
+        "month": 10,
+        "hour": 15,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.684049,
+          48.423932
+        ]
+      },
+      "properties": {
+        "id": "2020-3157",
+        "year": 2020,
+        "date": "2020-10-24T11:38:00",
+        "month": 10,
+        "hour": 11,
+        "weekday": 5,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 4,
+        "surface_ha": 0.0004,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.680156,
+          48.420736
+        ]
+      },
+      "properties": {
+        "id": "2021-103",
+        "year": 2021,
+        "date": "2021-02-21T00:00:00",
+        "month": 2,
+        "hour": 0,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681233,
+          48.42397
+        ]
+      },
+      "properties": {
+        "id": "2021-21",
+        "year": 2021,
+        "date": "2021-03-01T15:29:00",
+        "month": 3,
+        "hour": 15,
+        "weekday": 0,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 20,
+        "surface_ha": 0.002,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6808,
+          48.422515
+        ]
+      },
+      "properties": {
+        "id": "2021-104",
+        "year": 2021,
+        "date": "2021-03-28T09:10:00",
+        "month": 3,
+        "hour": 9,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 10,
+        "surface_ha": 0.001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.717981,
+          48.261607
+        ]
+      },
+      "properties": {
+        "id": "2021-102",
+        "year": 2021,
+        "date": "2021-03-31T14:45:00",
+        "month": 3,
+        "hour": 14,
+        "weekday": 2,
+        "insee": "77333",
+        "commune": "Nemours",
+        "surface_m2": 1500,
+        "surface_ha": 0.15,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7187,
+        "centroid_lat": 48.2633
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.72085,
+          48.26083
+        ]
+      },
+      "properties": {
+        "id": "2021-401",
+        "year": 2021,
+        "date": "2021-04-04T14:38:00",
+        "month": 4,
+        "hour": 14,
+        "weekday": 6,
+        "insee": "77333",
+        "commune": "Nemours",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7187,
+        "centroid_lat": 48.2633
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.760974,
+          48.237729
+        ]
+      },
+      "properties": {
+        "id": "2021-390",
+        "year": 2021,
+        "date": "2021-04-14T18:52:00",
+        "month": 4,
+        "hour": 18,
+        "weekday": 2,
+        "insee": "77370",
+        "commune": "Poligny",
+        "surface_m2": 300,
+        "surface_ha": 0.03,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.759,
+        "centroid_lat": 48.2373
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.516428,
+          48.3491
+        ]
+      },
+      "properties": {
+        "id": "2021-394",
+        "year": 2021,
+        "date": "2021-04-17T14:27:00",
+        "month": 4,
+        "hour": 14,
+        "weekday": 5,
+        "insee": "77485",
+        "commune": "Le Vaudoué",
+        "surface_m2": 3000,
+        "surface_ha": 0.3,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5194,
+        "centroid_lat": 48.3468
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.722,
+          48.2757
+        ]
+      },
+      "properties": {
+        "id": "2021-395",
+        "year": 2021,
+        "date": "2021-04-18T12:21:00",
+        "month": 4,
+        "hour": 12,
+        "weekday": 6,
+        "insee": "77156",
+        "commune": "Darvault",
+        "surface_m2": 10,
+        "surface_ha": 0.001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.722,
+        "centroid_lat": 48.2757
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.518408,
+          48.349527
+        ]
+      },
+      "properties": {
+        "id": "2021-396",
+        "year": 2021,
+        "date": "2021-04-18T14:21:00",
+        "month": 4,
+        "hour": 14,
+        "weekday": 6,
+        "insee": "77485",
+        "commune": "Le Vaudoué",
+        "surface_m2": 10,
+        "surface_ha": 0.001,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5194,
+        "centroid_lat": 48.3468
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.719539,
+          48.260854
+        ]
+      },
+      "properties": {
+        "id": "2021-388",
+        "year": 2021,
+        "date": "2021-04-20T15:56:00",
+        "month": 4,
+        "hour": 15,
+        "weekday": 1,
+        "insee": "77333",
+        "commune": "Nemours",
+        "surface_m2": 20,
+        "surface_ha": 0.002,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7187,
+        "centroid_lat": 48.2633
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.71729,
+          48.265018
+        ]
+      },
+      "properties": {
+        "id": "2021-389",
+        "year": 2021,
+        "date": "2021-04-21T14:32:00",
+        "month": 4,
+        "hour": 14,
+        "weekday": 2,
+        "insee": "77333",
+        "commune": "Nemours",
+        "surface_m2": 1000,
+        "surface_ha": 0.1,
+        "nature": "Malveillance",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7187,
+        "centroid_lat": 48.2633
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681946,
+          48.422203
+        ]
+      },
+      "properties": {
+        "id": "2021-402",
+        "year": 2021,
+        "date": "2021-04-23T16:10:00",
+        "month": 4,
+        "hour": 16,
+        "weekday": 4,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 8500,
+        "surface_ha": 0.85,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9638,
+          48.7663
+        ]
+      },
+      "properties": {
+        "id": "2021-397",
+        "year": 2021,
+        "date": "2021-04-23T17:55:00",
+        "month": 4,
+        "hour": 17,
+        "weekday": 4,
+        "insee": "77224",
+        "commune": "Hautefeuille",
+        "surface_m2": 2000,
+        "surface_ha": 0.2,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.9638,
+        "centroid_lat": 48.7663
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.511526,
+          48.377215
+        ]
+      },
+      "properties": {
+        "id": "2021-403",
+        "year": 2021,
+        "date": "2021-04-23T19:51:00",
+        "month": 4,
+        "hour": 19,
+        "weekday": 4,
+        "insee": "77339",
+        "commune": "Noisy-sur-École",
+        "surface_m2": 6000,
+        "surface_ha": 0.6,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5114,
+        "centroid_lat": 48.3733
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.8318,
+          48.1481
+        ]
+      },
+      "properties": {
+        "id": "2021-406",
+        "year": 2021,
+        "date": "2021-04-24T17:01:00",
+        "month": 4,
+        "hour": 17,
+        "weekday": 5,
+        "insee": "77050",
+        "commune": "Bransles",
+        "surface_m2": 4200,
+        "surface_ha": 0.42,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.8318,
+        "centroid_lat": 48.1481
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681284,
+          48.425283
+        ]
+      },
+      "properties": {
+        "id": "2021-398",
+        "year": 2021,
+        "date": "2021-04-25T14:12:00",
+        "month": 4,
+        "hour": 14,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 10,
+        "surface_ha": 0.001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681138,
+          48.427301
+        ]
+      },
+      "properties": {
+        "id": "2021-399",
+        "year": 2021,
+        "date": "2021-04-25T17:40:00",
+        "month": 4,
+        "hour": 17,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 2,
+        "surface_ha": 0.0002,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.112632,
+          49.043813
+        ]
+      },
+      "properties": {
+        "id": "2021-400",
+        "year": 2021,
+        "date": "2021-04-26T15:52:00",
+        "month": 4,
+        "hour": 15,
+        "weekday": 0,
+        "insee": "77490",
+        "commune": "Vendrest",
+        "surface_m2": 20000,
+        "surface_ha": 2.0,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 3.1092,
+        "centroid_lat": 49.0432
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.680403,
+          48.423001
+        ]
+      },
+      "properties": {
+        "id": "2021-404",
+        "year": 2021,
+        "date": "2021-04-27T10:24:00",
+        "month": 4,
+        "hour": 10,
+        "weekday": 1,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.68244,
+          48.423628
+        ]
+      },
+      "properties": {
+        "id": "2021-405",
+        "year": 2021,
+        "date": "2021-04-28T12:57:00",
+        "month": 4,
+        "hour": 12,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1000,
+        "surface_ha": 0.1,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681436,
+          48.421129
+        ]
+      },
+      "properties": {
+        "id": "2021-677",
+        "year": 2021,
+        "date": "2021-06-06T12:00:00",
+        "month": 6,
+        "hour": 12,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.511567,
+          48.37594
+        ]
+      },
+      "properties": {
+        "id": "2021-678",
+        "year": 2021,
+        "date": "2021-06-09T08:51:00",
+        "month": 6,
+        "hour": 8,
+        "weekday": 2,
+        "insee": "77339",
+        "commune": "Noisy-sur-École",
+        "surface_m2": 500,
+        "surface_ha": 0.05,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.5114,
+        "centroid_lat": 48.3733
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681992,
+          48.422841
+        ]
+      },
+      "properties": {
+        "id": "2021-676",
+        "year": 2021,
+        "date": "2021-06-13T10:42:00",
+        "month": 6,
+        "hour": 10,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.683127,
+          48.420685
+        ]
+      },
+      "properties": {
+        "id": "2021-1127",
+        "year": 2021,
+        "date": "2021-08-11T21:09:00",
+        "month": 8,
+        "hour": 21,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.683922,
+          48.42448
+        ]
+      },
+      "properties": {
+        "id": "2021-1128",
+        "year": 2021,
+        "date": "2021-08-14T09:47:00",
+        "month": 8,
+        "hour": 9,
+        "weekday": 5,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.507474,
+          48.372731
+        ]
+      },
+      "properties": {
+        "id": "2021-1135",
+        "year": 2021,
+        "date": "2021-08-31T08:19:00",
+        "month": 8,
+        "hour": 8,
+        "weekday": 1,
+        "insee": "77339",
+        "commune": "Noisy-sur-École",
+        "surface_m2": 3000,
+        "surface_ha": 0.3,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.5114,
+        "centroid_lat": 48.3733
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.512314,
+          48.373751
+        ]
+      },
+      "properties": {
+        "id": "2021-1136",
+        "year": 2021,
+        "date": "2021-08-31T17:01:00",
+        "month": 8,
+        "hour": 17,
+        "weekday": 1,
+        "insee": "77339",
+        "commune": "Noisy-sur-École",
+        "surface_m2": 50,
+        "surface_ha": 0.005,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5114,
+        "centroid_lat": 48.3733
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.683683,
+          48.422873
+        ]
+      },
+      "properties": {
+        "id": "2021-1164",
+        "year": 2021,
+        "date": "2021-09-02T16:21:00",
+        "month": 9,
+        "hour": 16,
+        "weekday": 3,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 6000,
+        "surface_ha": 0.6,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.512697,
+          48.370623
+        ]
+      },
+      "properties": {
+        "id": "2021-1856",
+        "year": 2021,
+        "date": "2021-12-23T10:29:00",
+        "month": 12,
+        "hour": 10,
+        "weekday": 3,
+        "insee": "77339",
+        "commune": "Noisy-sur-École",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.5114,
+        "centroid_lat": 48.3733
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.518655,
+          48.347458
+        ]
+      },
+      "properties": {
+        "id": "2022-262",
+        "year": 2022,
+        "date": "2022-03-27T15:56:00",
+        "month": 3,
+        "hour": 15,
+        "weekday": 6,
+        "insee": "77485",
+        "commune": "Le Vaudoué",
+        "surface_m2": 1500,
+        "surface_ha": 0.15,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5194,
+        "centroid_lat": 48.3468
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.602665,
+          48.283978
+        ]
+      },
+      "properties": {
+        "id": "2022-415",
+        "year": 2022,
+        "date": "2022-04-16T11:43:00",
+        "month": 4,
+        "hour": 11,
+        "weekday": 5,
+        "insee": "77244",
+        "commune": "Larchant",
+        "surface_m2": 10,
+        "surface_ha": 0.001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6,
+        "centroid_lat": 48.2857
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681099,
+          48.420345
+        ]
+      },
+      "properties": {
+        "id": "2022-416",
+        "year": 2022,
+        "date": "2022-04-21T15:06:00",
+        "month": 4,
+        "hour": 15,
+        "weekday": 3,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 5000,
+        "surface_ha": 0.5,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.956979,
+          48.722812
+        ]
+      },
+      "properties": {
+        "id": "2022-417",
+        "year": 2022,
+        "date": "2022-04-25T22:00:00",
+        "month": 4,
+        "hour": 22,
+        "weekday": 0,
+        "insee": "77264",
+        "commune": "Lumigny-Nesles-Ormeaux",
+        "surface_m2": 150,
+        "surface_ha": 0.015,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.9572,
+        "centroid_lat": 48.7244
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.684959,
+          48.424917
+        ]
+      },
+      "properties": {
+        "id": "2022-418",
+        "year": 2022,
+        "date": "2022-04-26T12:11:00",
+        "month": 4,
+        "hour": 12,
+        "weekday": 1,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1000,
+        "surface_ha": 0.1,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681753,
+          48.425708
+        ]
+      },
+      "properties": {
+        "id": "2022-2423",
+        "year": 2022,
+        "date": "2022-06-01T14:51:00",
+        "month": 6,
+        "hour": 14,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 6000,
+        "surface_ha": 0.6,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.758031,
+          48.338854
+        ]
+      },
+      "properties": {
+        "id": "2022-2427",
+        "year": 2022,
+        "date": "2022-06-11T08:30:00",
+        "month": 6,
+        "hour": 8,
+        "weekday": 5,
+        "insee": "77312",
+        "commune": "Montigny-sur-Loing",
+        "surface_m2": 200,
+        "surface_ha": 0.02,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.7572,
+        "centroid_lat": 48.3381
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.678516,
+          48.422178
+        ]
+      },
+      "properties": {
+        "id": "2022-2430",
+        "year": 2022,
+        "date": "2022-06-18T15:25:00",
+        "month": 6,
+        "hour": 15,
+        "weekday": 5,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 2500,
+        "surface_ha": 0.25,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.68044,
+          48.424932
+        ]
+      },
+      "properties": {
+        "id": "2022-4221",
+        "year": 2022,
+        "date": "2022-07-05T13:13:00",
+        "month": 7,
+        "hour": 13,
+        "weekday": 1,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 3000,
+        "surface_ha": 0.3,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.68153,
+          48.422098
+        ]
+      },
+      "properties": {
+        "id": "2022-4250",
+        "year": 2022,
+        "date": "2022-07-09T17:18:00",
+        "month": 7,
+        "hour": 17,
+        "weekday": 5,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 3000,
+        "surface_ha": 0.3,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.683107,
+          48.424187
+        ]
+      },
+      "properties": {
+        "id": "2022-4252",
+        "year": 2022,
+        "date": "2022-07-09T17:49:00",
+        "month": 7,
+        "hour": 17,
+        "weekday": 5,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1000,
+        "surface_ha": 0.1,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682647,
+          48.422884
+        ]
+      },
+      "properties": {
+        "id": "2022-4285",
+        "year": 2022,
+        "date": "2022-07-10T14:03:00",
+        "month": 7,
+        "hour": 14,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.678155,
+          48.424366
+        ]
+      },
+      "properties": {
+        "id": "2022-4315",
+        "year": 2022,
+        "date": "2022-07-12T22:15:00",
+        "month": 7,
+        "hour": 22,
+        "weekday": 1,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1000,
+        "surface_ha": 0.1,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682186,
+          48.424655
+        ]
+      },
+      "properties": {
+        "id": "2022-4336",
+        "year": 2022,
+        "date": "2022-07-14T14:42:00",
+        "month": 7,
+        "hour": 14,
+        "weekday": 3,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 200,
+        "surface_ha": 0.02,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.680478,
+          48.424707
+        ]
+      },
+      "properties": {
+        "id": "2022-4380",
+        "year": 2022,
+        "date": "2022-07-15T09:16:00",
+        "month": 7,
+        "hour": 9,
+        "weekday": 4,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.72054,
+          48.266431
+        ]
+      },
+      "properties": {
+        "id": "2022-4384",
+        "year": 2022,
+        "date": "2022-07-15T16:29:00",
+        "month": 7,
+        "hour": 16,
+        "weekday": 4,
+        "insee": "77333",
+        "commune": "Nemours",
+        "surface_m2": 10000,
+        "surface_ha": 1.0,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7187,
+        "centroid_lat": 48.2633
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.716249,
+          48.262819
+        ]
+      },
+      "properties": {
+        "id": "2022-4399",
+        "year": 2022,
+        "date": "2022-07-18T17:02:00",
+        "month": 7,
+        "hour": 17,
+        "weekday": 0,
+        "insee": "77333",
+        "commune": "Nemours",
+        "surface_m2": 3000,
+        "surface_ha": 0.3,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7187,
+        "centroid_lat": 48.2633
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.122387,
+          48.479069
+        ]
+      },
+      "properties": {
+        "id": "2022-4408",
+        "year": 2022,
+        "date": "2022-07-18T17:36:00",
+        "month": 7,
+        "hour": 17,
+        "weekday": 0,
+        "insee": "77159",
+        "commune": "Donnemarie-Dontilly",
+        "surface_m2": 22000,
+        "surface_ha": 2.2,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 3.1206,
+        "centroid_lat": 48.4816
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682021,
+          48.422621
+        ]
+      },
+      "properties": {
+        "id": "2022-4409",
+        "year": 2022,
+        "date": "2022-07-18T21:36:00",
+        "month": 7,
+        "hour": 21,
+        "weekday": 0,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 50,
+        "surface_ha": 0.005,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3433,
+          48.711
+        ]
+      },
+      "properties": {
+        "id": "2022-4413",
+        "year": 2022,
+        "date": "2022-07-19T13:52:00",
+        "month": 7,
+        "hour": 13,
+        "weekday": 1,
+        "insee": "77066",
+        "commune": "Cerneux",
+        "surface_m2": 40200,
+        "surface_ha": 4.02,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 3.3433,
+        "centroid_lat": 48.711
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6572,
+          49.086
+        ]
+      },
+      "properties": {
+        "id": "2022-4425",
+        "year": 2022,
+        "date": "2022-07-30T15:56:00",
+        "month": 7,
+        "hour": 15,
+        "weekday": 5,
+        "insee": "77349",
+        "commune": "Othis",
+        "surface_m2": 4,
+        "surface_ha": 0.0004,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6572,
+        "centroid_lat": 49.086
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9559,
+          48.2143
+        ]
+      },
+      "properties": {
+        "id": "2022-4649",
+        "year": 2022,
+        "date": "2022-08-03T16:16:00",
+        "month": 8,
+        "hour": 16,
+        "weekday": 2,
+        "insee": "77489",
+        "commune": "Vaux-sur-Lunain",
+        "surface_m2": 500,
+        "surface_ha": 0.05,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.9559,
+        "centroid_lat": 48.2143
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.731785,
+          48.411962
+        ]
+      },
+      "properties": {
+        "id": "2022-4650",
+        "year": 2022,
+        "date": "2022-08-03T19:37:00",
+        "month": 8,
+        "hour": 19,
+        "weekday": 2,
+        "insee": "77014",
+        "commune": "Avon",
+        "surface_m2": 100,
+        "surface_ha": 0.01,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7337,
+        "centroid_lat": 48.4124
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5056,
+          48.255
+        ]
+      },
+      "properties": {
+        "id": "2022-4652",
+        "year": 2022,
+        "date": "2022-08-04T18:13:00",
+        "month": 8,
+        "hour": 18,
+        "weekday": 3,
+        "insee": "77198",
+        "commune": "Fromont",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5056,
+        "centroid_lat": 48.255
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681849,
+          48.425534
+        ]
+      },
+      "properties": {
+        "id": "2022-4807",
+        "year": 2022,
+        "date": "2022-08-10T07:52:00",
+        "month": 8,
+        "hour": 7,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 50,
+        "surface_ha": 0.005,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681934,
+          48.421494
+        ]
+      },
+      "properties": {
+        "id": "2022-4808",
+        "year": 2022,
+        "date": "2022-08-10T14:39:00",
+        "month": 8,
+        "hour": 14,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 200,
+        "surface_ha": 0.02,
+        "nature": "Accidentelle",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.8016,
+          48.5014
+        ]
+      },
+      "properties": {
+        "id": "2022-4809",
+        "year": 2022,
+        "date": "2022-08-10T20:00:00",
+        "month": 8,
+        "hour": 20,
+        "weekday": 2,
+        "insee": "77100",
+        "commune": "Le Châtelet-en-Brie",
+        "surface_m2": 20,
+        "surface_ha": 0.002,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.8016,
+        "centroid_lat": 48.5014
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.990234,
+          48.745592
+        ]
+      },
+      "properties": {
+        "id": "2022-4812",
+        "year": 2022,
+        "date": "2022-08-11T14:09:00",
+        "month": 8,
+        "hour": 14,
+        "weekday": 3,
+        "insee": "77360",
+        "commune": "Pézarches",
+        "surface_m2": 150,
+        "surface_ha": 0.015,
+        "nature": "Accidentelle",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.9896,
+        "centroid_lat": 48.7462
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.679233,
+          48.424244
+        ]
+      },
+      "properties": {
+        "id": "2022-4815",
+        "year": 2022,
+        "date": "2022-08-13T09:27:00",
+        "month": 8,
+        "hour": 9,
+        "weekday": 5,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 2,
+        "surface_ha": 0.0002,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.680549,
+          48.422083
+        ]
+      },
+      "properties": {
+        "id": "2022-4819",
+        "year": 2022,
+        "date": "2022-08-14T11:15:00",
+        "month": 8,
+        "hour": 11,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.990955,
+          48.744456
+        ]
+      },
+      "properties": {
+        "id": "2022-4820",
+        "year": 2022,
+        "date": "2022-08-20T16:23:00",
+        "month": 8,
+        "hour": 16,
+        "weekday": 5,
+        "insee": "77360",
+        "commune": "Pézarches",
+        "surface_m2": 1000,
+        "surface_ha": 0.1,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.9896,
+        "centroid_lat": 48.7462
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.685071,
+          48.424098
+        ]
+      },
+      "properties": {
+        "id": "2022-4822",
+        "year": 2022,
+        "date": "2022-08-24T14:43:00",
+        "month": 8,
+        "hour": 14,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 2500,
+        "surface_ha": 0.25,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.60195,
+          48.287429
+        ]
+      },
+      "properties": {
+        "id": "2022-4825",
+        "year": 2022,
+        "date": "2022-08-28T13:40:00",
+        "month": 8,
+        "hour": 13,
+        "weekday": 6,
+        "insee": "77244",
+        "commune": "Larchant",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6,
+        "centroid_lat": 48.2857
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.68072,
+          48.424135
+        ]
+      },
+      "properties": {
+        "id": "2022-5272",
+        "year": 2022,
+        "date": "2022-09-19T14:57:00",
+        "month": 9,
+        "hour": 14,
+        "weekday": 0,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 2500,
+        "surface_ha": 0.25,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681502,
+          48.423989
+        ]
+      },
+      "properties": {
+        "id": "2022-5274",
+        "year": 2022,
+        "date": "2022-09-23T08:44:00",
+        "month": 9,
+        "hour": 8,
+        "weekday": 4,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 3000,
+        "surface_ha": 0.3,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.679887,
+          48.425709
+        ]
+      },
+      "properties": {
+        "id": "2023-10753",
+        "year": 2023,
+        "date": "2023-02-09T17:12:00",
+        "month": 2,
+        "hour": 17,
+        "weekday": 3,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1800,
+        "surface_ha": 0.18,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.678555,
+          48.425515
+        ]
+      },
+      "properties": {
+        "id": "2023-10597",
+        "year": 2023,
+        "date": "2023-03-20T15:21:00",
+        "month": 3,
+        "hour": 15,
+        "weekday": 0,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 15,
+        "surface_ha": 0.0015,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681479,
+          48.42447
+        ]
+      },
+      "properties": {
+        "id": "2023-10756",
+        "year": 2023,
+        "date": "2023-05-31T07:13:00",
+        "month": 5,
+        "hour": 7,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 20,
+        "surface_ha": 0.002,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.680326,
+          48.42328
+        ]
+      },
+      "properties": {
+        "id": "2023-10758",
+        "year": 2023,
+        "date": "2023-05-31T17:21:00",
+        "month": 5,
+        "hour": 17,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 2000,
+        "surface_ha": 0.2,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.732437,
+          48.415809
+        ]
+      },
+      "properties": {
+        "id": "2023-10696",
+        "year": 2023,
+        "date": "2023-05-31T18:53:00",
+        "month": 5,
+        "hour": 18,
+        "weekday": 2,
+        "insee": "77014",
+        "commune": "Avon",
+        "surface_m2": 8,
+        "surface_ha": 0.0008,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7337,
+        "centroid_lat": 48.4124
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.679273,
+          48.421503
+        ]
+      },
+      "properties": {
+        "id": "2023-10588",
+        "year": 2023,
+        "date": "2023-05-31T19:36:00",
+        "month": 5,
+        "hour": 19,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 40,
+        "surface_ha": 0.004,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.518952,
+          48.348352
+        ]
+      },
+      "properties": {
+        "id": "2023-10747",
+        "year": 2023,
+        "date": "2023-06-01T08:08:00",
+        "month": 6,
+        "hour": 8,
+        "weekday": 3,
+        "insee": "77485",
+        "commune": "Le Vaudoué",
+        "surface_m2": 10000,
+        "surface_ha": 1.0,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.5194,
+        "centroid_lat": 48.3468
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681243,
+          48.424074
+        ]
+      },
+      "properties": {
+        "id": "2023-10740",
+        "year": 2023,
+        "date": "2023-06-01T15:06:00",
+        "month": 6,
+        "hour": 15,
+        "weekday": 3,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 6,
+        "surface_ha": 0.0006,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6199,
+          48.5147
+        ]
+      },
+      "properties": {
+        "id": "2023-10736",
+        "year": 2023,
+        "date": "2023-06-07T19:02:00",
+        "month": 6,
+        "hour": 19,
+        "weekday": 2,
+        "insee": "77152",
+        "commune": "Dammarie-les-Lys",
+        "surface_m2": 200,
+        "surface_ha": 0.02,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6199,
+        "centroid_lat": 48.5147
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.956166,
+          48.723243
+        ]
+      },
+      "properties": {
+        "id": "2023-10725",
+        "year": 2023,
+        "date": "2023-06-11T19:50:00",
+        "month": 6,
+        "hour": 19,
+        "weekday": 6,
+        "insee": "77264",
+        "commune": "Lumigny-Nesles-Ormeaux",
+        "surface_m2": 600,
+        "surface_ha": 0.06,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.9572,
+        "centroid_lat": 48.7244
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681348,
+          48.425111
+        ]
+      },
+      "properties": {
+        "id": "2023-22944",
+        "year": 2023,
+        "date": "2023-07-13T13:52:00",
+        "month": 7,
+        "hour": 13,
+        "weekday": 3,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 10000,
+        "surface_ha": 1.0,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7407,
+          48.7106
+        ]
+      },
+      "properties": {
+        "id": "2023-22955",
+        "year": 2023,
+        "date": "2023-07-14T23:01:52",
+        "month": 7,
+        "hour": 23,
+        "weekday": 4,
+        "insee": "77377",
+        "commune": "Presles-en-Brie",
+        "surface_m2": 450,
+        "surface_ha": 0.045,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.7407,
+        "centroid_lat": 48.7106
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4262,
+          48.3184
+        ]
+      },
+      "properties": {
+        "id": "2023-22917",
+        "year": 2023,
+        "date": "2023-07-18T19:11:48",
+        "month": 7,
+        "hour": 19,
+        "weekday": 1,
+        "insee": "77328",
+        "commune": "Nanteau-sur-Essonne",
+        "surface_m2": 150,
+        "surface_ha": 0.015,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.4262,
+        "centroid_lat": 48.3184
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.68098,
+          48.422856
+        ]
+      },
+      "properties": {
+        "id": "2023-22987",
+        "year": 2023,
+        "date": "2023-07-30T22:06:05",
+        "month": 7,
+        "hour": 22,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 10,
+        "surface_ha": 0.001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.714935,
+          48.263526
+        ]
+      },
+      "properties": {
+        "id": "2023-22922",
+        "year": 2023,
+        "date": "2023-08-22T16:31:31",
+        "month": 8,
+        "hour": 16,
+        "weekday": 1,
+        "insee": "77333",
+        "commune": "Nemours",
+        "surface_m2": 2000,
+        "surface_ha": 0.2,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7187,
+        "centroid_lat": 48.2633
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6821,
+          48.423624
+        ]
+      },
+      "properties": {
+        "id": "2023-22993",
+        "year": 2023,
+        "date": "2023-09-04T06:16:00",
+        "month": 9,
+        "hour": 6,
+        "weekday": 0,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 13000,
+        "surface_ha": 1.3,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.679403,
+          48.421963
+        ]
+      },
+      "properties": {
+        "id": "2023-22924",
+        "year": 2023,
+        "date": "2023-09-06T15:29:16",
+        "month": 9,
+        "hour": 15,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 2000,
+        "surface_ha": 0.2,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5653,
+          48.3476
+        ]
+      },
+      "properties": {
+        "id": "2023-22999",
+        "year": 2023,
+        "date": "2023-10-07T14:28:09",
+        "month": 10,
+        "hour": 14,
+        "weekday": 5,
+        "insee": "77001",
+        "commune": "Achères-la-Forêt",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5653,
+        "centroid_lat": 48.3476
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682563,
+          48.42231
+        ]
+      },
+      "properties": {
+        "id": "2024-27351",
+        "year": 2024,
+        "date": "2024-01-01T13:48:00",
+        "month": 1,
+        "hour": 13,
+        "weekday": 0,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 2,
+        "surface_ha": 0.0002,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.555333,
+          48.407425
+        ]
+      },
+      "properties": {
+        "id": "2024-27354",
+        "year": 2024,
+        "date": "2024-01-21T10:01:00",
+        "month": 1,
+        "hour": 10,
+        "weekday": 6,
+        "insee": "77006",
+        "commune": "Arbonne-la-Forêt",
+        "surface_m2": 4,
+        "surface_ha": 0.0004,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.5561,
+        "centroid_lat": 48.4064
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.67843,
+          48.422044
+        ]
+      },
+      "properties": {
+        "id": "2024-27359",
+        "year": 2024,
+        "date": "2024-05-12T13:18:00",
+        "month": 5,
+        "hour": 13,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 5,
+        "surface_ha": 0.0005,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7749,
+          48.4205
+        ]
+      },
+      "properties": {
+        "id": "2024-27379",
+        "year": 2024,
+        "date": "2024-07-10T12:47:00",
+        "month": 7,
+        "hour": 12,
+        "weekday": 2,
+        "insee": "77442",
+        "commune": "Samoreau",
+        "surface_m2": 3,
+        "surface_ha": 0.0003,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7749,
+        "centroid_lat": 48.4205
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.553619,
+          48.409014
+        ]
+      },
+      "properties": {
+        "id": "2024-27380",
+        "year": 2024,
+        "date": "2024-07-12T13:16:00",
+        "month": 7,
+        "hour": 13,
+        "weekday": 4,
+        "insee": "77006",
+        "commune": "Arbonne-la-Forêt",
+        "surface_m2": 2000,
+        "surface_ha": 0.2,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5561,
+        "centroid_lat": 48.4064
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.964764,
+          48.390308
+        ]
+      },
+      "properties": {
+        "id": "2024-27393",
+        "year": 2024,
+        "date": "2024-07-29T18:14:00",
+        "month": 7,
+        "hour": 18,
+        "weekday": 0,
+        "insee": "77305",
+        "commune": "Montereau-Fault-Yonne",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.962,
+        "centroid_lat": 48.3887
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.107641,
+          49.040318
+        ]
+      },
+      "properties": {
+        "id": "2024-27417",
+        "year": 2024,
+        "date": "2024-08-29T21:55:00",
+        "month": 8,
+        "hour": 21,
+        "weekday": 3,
+        "insee": "77490",
+        "commune": "Vendrest",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 3.1092,
+        "centroid_lat": 49.0432
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681451,
+          48.421514
+        ]
+      },
+      "properties": {
+        "id": "2024-27423",
+        "year": 2024,
+        "date": "2024-09-20T16:00:00",
+        "month": 9,
+        "hour": 16,
+        "weekday": 4,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 500,
+        "surface_ha": 0.05,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681637,
+          48.424814
+        ]
+      },
+      "properties": {
+        "id": "2024-27425",
+        "year": 2024,
+        "date": "2024-09-24T15:03:00",
+        "month": 9,
+        "hour": 15,
+        "weekday": 1,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 2,
+        "surface_ha": 0.0002,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.679564,
+          48.422798
+        ]
+      },
+      "properties": {
+        "id": "2024-27427",
+        "year": 2024,
+        "date": "2024-11-03T15:00:00",
+        "month": 11,
+        "hour": 15,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.512631,
+          48.374135
+        ]
+      },
+      "properties": {
+        "id": "2025-21216",
+        "year": 2025,
+        "date": "2025-04-01T13:33:40",
+        "month": 4,
+        "hour": 13,
+        "weekday": 1,
+        "insee": "77339",
+        "commune": "Noisy-sur-École",
+        "surface_m2": 50,
+        "surface_ha": 0.005,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5114,
+        "centroid_lat": 48.3733
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5898,
+          48.5693
+        ]
+      },
+      "properties": {
+        "id": "2025-21220",
+        "year": 2025,
+        "date": "2025-04-04T17:50:30",
+        "month": 4,
+        "hour": 17,
+        "weekday": 4,
+        "insee": "77067",
+        "commune": "Cesson",
+        "surface_m2": 40,
+        "surface_ha": 0.004,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5898,
+        "centroid_lat": 48.5693
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.517704,
+          48.347735
+        ]
+      },
+      "properties": {
+        "id": "2025-21227",
+        "year": 2025,
+        "date": "2025-04-08T04:07:44",
+        "month": 4,
+        "hour": 4,
+        "weekday": 1,
+        "insee": "77485",
+        "commune": "Le Vaudoué",
+        "surface_m2": 200,
+        "surface_ha": 0.02,
+        "nature": "Accidentelle",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.5194,
+        "centroid_lat": 48.3468
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.680745,
+          48.420179
+        ]
+      },
+      "properties": {
+        "id": "2025-21228",
+        "year": 2025,
+        "date": "2025-04-09T09:16:00",
+        "month": 4,
+        "hour": 9,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 380,
+        "surface_ha": 0.038,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682637,
+          48.425775
+        ]
+      },
+      "properties": {
+        "id": "2025-21233",
+        "year": 2025,
+        "date": "2025-04-14T18:04:19",
+        "month": 4,
+        "hour": 18,
+        "weekday": 0,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.678799,
+          48.423904
+        ]
+      },
+      "properties": {
+        "id": "2025-21238",
+        "year": 2025,
+        "date": "2025-04-18T10:56:27",
+        "month": 4,
+        "hour": 10,
+        "weekday": 4,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682048,
+          48.422449
+        ]
+      },
+      "properties": {
+        "id": "2025-21239",
+        "year": 2025,
+        "date": "2025-04-18T14:53:34",
+        "month": 4,
+        "hour": 14,
+        "weekday": 4,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.637649,
+          48.314197
+        ]
+      },
+      "properties": {
+        "id": "2025-21240",
+        "year": 2025,
+        "date": "2025-04-18T18:26:35",
+        "month": 4,
+        "hour": 18,
+        "weekday": 4,
+        "insee": "77520",
+        "commune": "Villiers-sous-Grez",
+        "surface_m2": 2,
+        "surface_ha": 0.0002,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6396,
+        "centroid_lat": 48.3144
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.641129,
+          48.889421
+        ]
+      },
+      "properties": {
+        "id": "2025-21241",
+        "year": 2025,
+        "date": "2025-04-19T17:21:35",
+        "month": 4,
+        "hour": 17,
+        "weekday": 5,
+        "insee": "77055",
+        "commune": "Brou-sur-Chantereine",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6394,
+        "centroid_lat": 48.8891
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.644598,
+          48.342336
+        ]
+      },
+      "properties": {
+        "id": "2025-21243",
+        "year": 2025,
+        "date": "2025-04-20T13:48:07",
+        "month": 4,
+        "hour": 13,
+        "weekday": 6,
+        "insee": "77386",
+        "commune": "Recloses",
+        "surface_m2": 10,
+        "surface_ha": 0.001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6441,
+        "centroid_lat": 48.3388
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.679682,
+          48.420454
+        ]
+      },
+      "properties": {
+        "id": "2025-21245",
+        "year": 2025,
+        "date": "2025-04-30T16:34:38",
+        "month": 4,
+        "hour": 16,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 10,
+        "surface_ha": 0.001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.517992,
+          48.343903
+        ]
+      },
+      "properties": {
+        "id": "2025-21250",
+        "year": 2025,
+        "date": "2025-05-05T15:47:48",
+        "month": 5,
+        "hour": 15,
+        "weekday": 0,
+        "insee": "77485",
+        "commune": "Le Vaudoué",
+        "surface_m2": 5,
+        "surface_ha": 0.0005,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5194,
+        "centroid_lat": 48.3468
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.679044,
+          48.42613
+        ]
+      },
+      "properties": {
+        "id": "2025-21258",
+        "year": 2025,
+        "date": "2025-05-10T10:36:00",
+        "month": 5,
+        "hour": 10,
+        "weekday": 5,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 5,
+        "surface_ha": 0.0005,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.680219,
+          48.421874
+        ]
+      },
+      "properties": {
+        "id": "2025-21267",
+        "year": 2025,
+        "date": "2025-05-16T14:11:00",
+        "month": 5,
+        "hour": 14,
+        "weekday": 4,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 30000,
+        "surface_ha": 3.0,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6173,
+          48.7885
+        ]
+      },
+      "properties": {
+        "id": "2025-21269",
+        "year": 2025,
+        "date": "2025-05-17T16:37:35",
+        "month": 5,
+        "hour": 16,
+        "weekday": 5,
+        "insee": "77373",
+        "commune": "Pontault-Combault",
+        "surface_m2": 60,
+        "surface_ha": 0.006,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6173,
+        "centroid_lat": 48.7885
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6266,
+          48.5654
+        ]
+      },
+      "properties": {
+        "id": "2025-21273",
+        "year": 2025,
+        "date": "2025-05-19T11:24:04",
+        "month": 5,
+        "hour": 11,
+        "weekday": 0,
+        "insee": "77495",
+        "commune": "Vert-Saint-Denis",
+        "surface_m2": 10,
+        "surface_ha": 0.001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6266,
+        "centroid_lat": 48.5654
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.684684,
+          48.422367
+        ]
+      },
+      "properties": {
+        "id": "2025-21279",
+        "year": 2025,
+        "date": "2025-05-25T13:12:20",
+        "month": 5,
+        "hour": 13,
+        "weekday": 6,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.68202,
+          48.426605
+        ]
+      },
+      "properties": {
+        "id": "2025-21284",
+        "year": 2025,
+        "date": "2025-05-30T11:47:00",
+        "month": 5,
+        "hour": 11,
+        "weekday": 4,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.757346,
+          48.338526
+        ]
+      },
+      "properties": {
+        "id": "2025-21287",
+        "year": 2025,
+        "date": "2025-05-30T17:56:20",
+        "month": 5,
+        "hour": 17,
+        "weekday": 4,
+        "insee": "77312",
+        "commune": "Montigny-sur-Loing",
+        "surface_m2": 300,
+        "surface_ha": 0.03,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7572,
+        "centroid_lat": 48.3381
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.68291,
+          48.425484
+        ]
+      },
+      "properties": {
+        "id": "2025-21288",
+        "year": 2025,
+        "date": "2025-05-31T19:42:00",
+        "month": 5,
+        "hour": 19,
+        "weekday": 5,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 15,
+        "surface_ha": 0.0015,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2845,
+          48.5629
+        ]
+      },
+      "properties": {
+        "id": "2025-21293",
+        "year": 2025,
+        "date": "2025-06-01T10:14:51",
+        "month": 6,
+        "hour": 10,
+        "weekday": 6,
+        "insee": "77379",
+        "commune": "Provins",
+        "surface_m2": 4,
+        "surface_ha": 0.0004,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 3.2845,
+        "centroid_lat": 48.5629
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7091,
+          48.8297
+        ]
+      },
+      "properties": {
+        "id": "2025-21298",
+        "year": 2025,
+        "date": "2025-06-03T14:54:09",
+        "month": 6,
+        "hour": 14,
+        "weekday": 1,
+        "insee": "77058",
+        "commune": "Bussy-Saint-Georges",
+        "surface_m2": 2,
+        "surface_ha": 0.0002,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7091,
+        "centroid_lat": 48.8297
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.965567,
+          48.389521
+        ]
+      },
+      "properties": {
+        "id": "2025-21301",
+        "year": 2025,
+        "date": "2025-06-09T15:29:28",
+        "month": 6,
+        "hour": 15,
+        "weekday": 0,
+        "insee": "77305",
+        "commune": "Montereau-Fault-Yonne",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.962,
+        "centroid_lat": 48.3887
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682033,
+          48.423353
+        ]
+      },
+      "properties": {
+        "id": "2025-21302",
+        "year": 2025,
+        "date": "2025-06-10T13:29:20",
+        "month": 6,
+        "hour": 13,
+        "weekday": 1,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682715,
+          48.422942
+        ]
+      },
+      "properties": {
+        "id": "2025-21306",
+        "year": 2025,
+        "date": "2025-06-11T19:54:11",
+        "month": 6,
+        "hour": 19,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 2,
+        "surface_ha": 0.0002,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0346,
+          48.8952
+        ]
+      },
+      "properties": {
+        "id": "2025-21309",
+        "year": 2025,
+        "date": "2025-06-17T00:01:30",
+        "month": 6,
+        "hour": 0,
+        "weekday": 1,
+        "insee": "77361",
+        "commune": "Pierre-Levée",
+        "surface_m2": 10,
+        "surface_ha": 0.001,
+        "nature": "Accidentelle",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 3.0346,
+        "centroid_lat": 48.8952
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.641196,
+          48.314672
+        ]
+      },
+      "properties": {
+        "id": "2025-21327",
+        "year": 2025,
+        "date": "2025-06-21T11:26:17",
+        "month": 6,
+        "hour": 11,
+        "weekday": 5,
+        "insee": "77520",
+        "commune": "Villiers-sous-Grez",
+        "surface_m2": 100,
+        "surface_ha": 0.01,
+        "nature": "Accidentelle",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6396,
+        "centroid_lat": 48.3144
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682554,
+          48.423506
+        ]
+      },
+      "properties": {
+        "id": "2025-21345",
+        "year": 2025,
+        "date": "2025-06-24T15:59:00",
+        "month": 6,
+        "hour": 15,
+        "weekday": 1,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 10,
+        "surface_ha": 0.001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.827979,
+          48.637276
+        ]
+      },
+      "properties": {
+        "id": "2025-21350",
+        "year": 2025,
+        "date": "2025-06-24T20:40:08",
+        "month": 6,
+        "hour": 20,
+        "weekday": 1,
+        "insee": "77493",
+        "commune": "Verneuil-l'Étang",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.8295,
+        "centroid_lat": 48.6367
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.719377,
+          48.263312
+        ]
+      },
+      "properties": {
+        "id": "2025-21352",
+        "year": 2025,
+        "date": "2025-06-25T01:16:08",
+        "month": 6,
+        "hour": 1,
+        "weekday": 2,
+        "insee": "77333",
+        "commune": "Nemours",
+        "surface_m2": 10,
+        "surface_ha": 0.001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.7187,
+        "centroid_lat": 48.2633
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682062,
+          48.425918
+        ]
+      },
+      "properties": {
+        "id": "2025-21353",
+        "year": 2025,
+        "date": "2025-06-25T06:47:30",
+        "month": 6,
+        "hour": 6,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682863,
+          48.423713
+        ]
+      },
+      "properties": {
+        "id": "2025-21354",
+        "year": 2025,
+        "date": "2025-06-25T08:50:17",
+        "month": 6,
+        "hour": 8,
+        "weekday": 2,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682298,
+          48.423433
+        ]
+      },
+      "properties": {
+        "id": "2025-21370",
+        "year": 2025,
+        "date": "2025-06-26T16:42:59",
+        "month": 6,
+        "hour": 16,
+        "weekday": 3,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 200,
+        "surface_ha": 0.02,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.682745,
+          48.420716
+        ]
+      },
+      "properties": {
+        "id": "2025-21387",
+        "year": 2025,
+        "date": "2025-07-03T10:38:44",
+        "month": 7,
+        "hour": 10,
+        "weekday": 3,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 200,
+        "surface_ha": 0.02,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.832094,
+          48.636554
+        ]
+      },
+      "properties": {
+        "id": "2025-21391",
+        "year": 2025,
+        "date": "2025-07-03T17:21:10",
+        "month": 7,
+        "hour": 17,
+        "weekday": 3,
+        "insee": "77493",
+        "commune": "Verneuil-l'Étang",
+        "surface_m2": 5,
+        "surface_ha": 0.0005,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.8295,
+        "centroid_lat": 48.6367
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6566,
+          49.0506
+        ]
+      },
+      "properties": {
+        "id": "2025-21398",
+        "year": 2025,
+        "date": "2025-07-04T20:37:28",
+        "month": 7,
+        "hour": 20,
+        "weekday": 4,
+        "insee": "77259",
+        "commune": "Longperrier",
+        "surface_m2": 100,
+        "surface_ha": 0.01,
+        "nature": "Malveillance",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6566,
+        "centroid_lat": 49.0506
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.680922,
+          48.420327
+        ]
+      },
+      "properties": {
+        "id": "2025-21403",
+        "year": 2025,
+        "date": "2025-07-05T15:25:58",
+        "month": 7,
+        "hour": 15,
+        "weekday": 5,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 100,
+        "surface_ha": 0.01,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7775,
+          48.9513
+        ]
+      },
+      "properties": {
+        "id": "2025-21409",
+        "year": 2025,
+        "date": "2025-07-09T12:06:32",
+        "month": 7,
+        "hour": 12,
+        "weekday": 2,
+        "insee": "77094",
+        "commune": "Charmentray",
+        "surface_m2": 5,
+        "surface_ha": 0.0005,
+        "nature": "Accidentelle",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7775,
+        "centroid_lat": 48.9513
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.717765,
+          48.265147
+        ]
+      },
+      "properties": {
+        "id": "2025-21417",
+        "year": 2025,
+        "date": "2025-07-11T18:30:20",
+        "month": 7,
+        "hour": 18,
+        "weekday": 4,
+        "insee": "77333",
+        "commune": "Nemours",
+        "surface_m2": 100,
+        "surface_ha": 0.01,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7187,
+        "centroid_lat": 48.2633
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6366,
+          48.8325
+        ]
+      },
+      "properties": {
+        "id": "2025-21423",
+        "year": 2025,
+        "date": "2025-07-13T09:42:07",
+        "month": 7,
+        "hour": 9,
+        "weekday": 6,
+        "insee": "77258",
+        "commune": "Lognes",
+        "surface_m2": 10,
+        "surface_ha": 0.001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6366,
+        "centroid_lat": 48.8325
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.639516,
+          48.892029
+        ]
+      },
+      "properties": {
+        "id": "2025-21425",
+        "year": 2025,
+        "date": "2025-07-13T13:43:10",
+        "month": 7,
+        "hour": 13,
+        "weekday": 6,
+        "insee": "77055",
+        "commune": "Brou-sur-Chantereine",
+        "surface_m2": 20,
+        "surface_ha": 0.002,
+        "nature": "Malveillance",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6394,
+        "centroid_lat": 48.8891
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681986,
+          48.421316
+        ]
+      },
+      "properties": {
+        "id": "2025-21448",
+        "year": 2025,
+        "date": "2025-07-18T18:55:36",
+        "month": 7,
+        "hour": 18,
+        "weekday": 4,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Malveillance",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.680262,
+          48.423883
+        ]
+      },
+      "properties": {
+        "id": "2025-21450",
+        "year": 2025,
+        "date": "2025-07-19T04:38:22",
+        "month": 7,
+        "hour": 4,
+        "weekday": 5,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 2500,
+        "surface_ha": 0.25,
+        "nature": "Accidentelle",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.8769,
+          48.9252
+        ]
+      },
+      "properties": {
+        "id": "2025-21461",
+        "year": 2025,
+        "date": "2025-07-27T19:46:57",
+        "month": 7,
+        "hour": 19,
+        "weekday": 6,
+        "insee": "77276",
+        "commune": "Mareuil-lès-Meaux",
+        "surface_m2": 3,
+        "surface_ha": 0.0003,
+        "nature": "Accidentelle",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.8769,
+        "centroid_lat": 48.9252
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.681392,
+          48.426906
+        ]
+      },
+      "properties": {
+        "id": "2025-21468",
+        "year": 2025,
+        "date": "2025-08-01T16:53:45",
+        "month": 8,
+        "hour": 16,
+        "weekday": 4,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.520581,
+          48.350069
+        ]
+      },
+      "properties": {
+        "id": "2025-21472",
+        "year": 2025,
+        "date": "2025-08-06T17:01:24",
+        "month": 8,
+        "hour": 17,
+        "weekday": 2,
+        "insee": "77485",
+        "commune": "Le Vaudoué",
+        "surface_m2": 2000,
+        "surface_ha": 0.2,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.5194,
+        "centroid_lat": 48.3468
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.718735,
+          48.26046
+        ]
+      },
+      "properties": {
+        "id": "2025-21475",
+        "year": 2025,
+        "date": "2025-08-08T14:27:00",
+        "month": 8,
+        "hour": 14,
+        "weekday": 4,
+        "insee": "77333",
+        "commune": "Nemours",
+        "surface_m2": 700,
+        "surface_ha": 0.07,
+        "nature": "Involontaire (travaux)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.7187,
+        "centroid_lat": 48.2633
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0201,
+          48.4342
+        ]
+      },
+      "properties": {
+        "id": "2025-21478",
+        "year": 2025,
+        "date": "2025-08-12T12:11:04",
+        "month": 8,
+        "hour": 12,
+        "weekday": 1,
+        "insee": "77439",
+        "commune": "Salins",
+        "surface_m2": 200,
+        "surface_ha": 0.02,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 3.0201,
+        "centroid_lat": 48.4342
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.683132,
+          48.425727
+        ]
+      },
+      "properties": {
+        "id": "2025-21479",
+        "year": 2025,
+        "date": "2025-08-12T16:31:02",
+        "month": 8,
+        "hour": 16,
+        "weekday": 1,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3068,
+          48.5288
+        ]
+      },
+      "properties": {
+        "id": "2025-21494",
+        "year": 2025,
+        "date": "2025-08-19T16:22:30",
+        "month": 8,
+        "hour": 16,
+        "weekday": 1,
+        "insee": "77073",
+        "commune": "Chalautre-la-Petite",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": true,
+        "centroid_lon": 3.3068,
+        "centroid_lat": 48.5288
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.679036,
+          48.425855
+        ]
+      },
+      "properties": {
+        "id": "2025-21495",
+        "year": 2025,
+        "date": "2025-08-22T08:42:45",
+        "month": 8,
+        "hour": 8,
+        "weekday": 4,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9019,
+          48.9317
+        ]
+      },
+      "properties": {
+        "id": "2025-21499",
+        "year": 2025,
+        "date": "2025-08-23T04:25:25",
+        "month": 8,
+        "hour": 4,
+        "weekday": 5,
+        "insee": "77330",
+        "commune": "Nanteuil-lès-Meaux",
+        "surface_m2": 50,
+        "surface_ha": 0.005,
+        "nature": "Accidentelle",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": true,
+        "in_window_12_20": false,
+        "centroid_lon": 2.9019,
+        "centroid_lat": 48.9317
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.679685,
+          48.421922
+        ]
+      },
+      "properties": {
+        "id": "2025-21536",
+        "year": 2025,
+        "date": "2025-10-10T09:08:58",
+        "month": 10,
+        "hour": 9,
+        "weekday": 4,
+        "insee": "77186",
+        "commune": "Fontainebleau",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Malveillance",
+        "precision_surface": "",
+        "zone": "fontainebleau",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 2.6817,
+        "centroid_lat": 48.4236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6131,
+          48.6904
+        ]
+      },
+      "properties": {
+        "id": "2025-21549",
+        "year": 2025,
+        "date": "2025-10-24T16:50:26",
+        "month": 10,
+        "hour": 16,
+        "weekday": 4,
+        "insee": "77053",
+        "commune": "Brie-Comte-Robert",
+        "surface_m2": 1,
+        "surface_ha": 0.0001,
+        "nature": "Involontaire (particulier)",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": false,
+        "in_window_12_20": true,
+        "centroid_lon": 2.6131,
+        "centroid_lat": 48.6904
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0728,
+          48.7617
+        ]
+      },
+      "properties": {
+        "id": "2025-21555",
+        "year": 2025,
+        "date": "2025-11-05T20:44:34",
+        "month": 11,
+        "hour": 20,
+        "weekday": 2,
+        "insee": "77433",
+        "commune": "Beautheil-Saints",
+        "surface_m2": 2,
+        "surface_ha": 0.0002,
+        "nature": "",
+        "precision_surface": "",
+        "zone": "reste_77",
+        "in_season": false,
+        "in_window_12_20": false,
+        "centroid_lon": 3.0728,
+        "centroid_lat": 48.7617
+      }
+    }
+  ]
+}
