@@ -73,3 +73,20 @@ def test_forest_area_cannot_exceed_total_area():
             'surface_brulee_ha': ['1'],
             'surface_foret_ha': ['2'],
         }), {})
+
+
+def test_prepare_meteo_supports_semicolon_csv(tmp_path):
+    from pipeline.prepare_meteo import convert
+
+    src = tmp_path / "mdf_2026.csv"
+    out = tmp_path / "meteo.csv"
+    src.write_text(
+        "date;num_dep;niveau_j1;niveau_j2;nom_dep\n"
+        "2026-07-10T14:50:07Z;77;3;2;Seine-et-Marne\n"
+        "2026-07-10T14:50:07Z;01;1;1;Ain\n",
+        encoding="utf-8",
+    )
+    res = convert([src], out, departement="77")
+    assert len(res) == 1
+    assert res.iloc[0]["date_validite"] == "2026-07-11"
+    assert res.iloc[0]["niveau_danger"] == 3

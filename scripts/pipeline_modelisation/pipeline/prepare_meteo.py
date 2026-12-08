@@ -13,7 +13,13 @@ import pandas as pd
 def convert(sources: list[Path], output: Path, departement: str = "77") -> pd.DataFrame:
     frames = []
     for source in sources:
-        df = pd.read_csv(source, compression="infer", dtype={"num_dep": "string"})
+        df = pd.read_csv(
+            source,
+            compression="infer",
+            sep=None,
+            engine="python",
+            dtype={"num_dep": "string"},
+        )
         df.columns = df.columns.str.strip()
         missing = {"date", "num_dep", "niveau_j1"} - set(df.columns)
         if missing:
@@ -55,7 +61,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--sources", nargs="+", type=Path,
                         default=[Path("data/raw/meteo/mdf_2024.csv.gz"),
-                                 Path("data/raw/meteo/mdf_2025.csv.gz")])
+                                 Path("data/raw/meteo/mdf_2025.csv.gz"),
+                                 Path("data/raw/meteo/mdf_2026.csv.gz")])
     parser.add_argument("--output", type=Path, default=Path("data/raw/meteo.csv"))
     parser.add_argument("--departement", default="77")
     args = parser.parse_args()
