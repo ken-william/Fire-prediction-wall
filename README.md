@@ -41,11 +41,23 @@ Le dépôt est structuré pour organiser l'ensemble des livrables de l'équipe (
 ├── README.md                           # Présentation du projet, cadrage et gouvernance d'équipe
 ├── .gitignore                          # Règles d'exclusion des données volumineuses et secrets
 ├── docs/                               # Livrables et documentation d'équipe (fusionnés via PR)
-│   ├── analyse/                        # [PR #3] Analyse de la commande, questions de cadrage et livrable Atelier 1
-│   ├── sources/                        # [PR #4] Fiches descriptives des sources et matrice Questions × Sources (77)
+│   ├── analyse/                        # Cadrage SMART, EDA, KPIs RACER & Rapport Directeur (Étapes 1 à 8)
+│   ├── sources/                        # Fiches descriptives des sources et matrice Questions × Sources (77)
 │   ├── modelisation/                   # Diagramme UML StarUML, spécification données cibles et annexes
-│   ├── dataviz/                        # [Nouveau] Maquettes UX, spécifications DAX et rapports Power BI
-│   ├── glossaire/                      # Glossaire partagé des termes métiers et techniques
-│   └── decisions/                      # Journal de bord des choix d'architecture et de gouvernance
+│   ├── dataviz/                        # Maquettes UX, spécifications DAX et rapports Power BI
+│   ├── qualite/                        # Règles qualité, audit et évaluation RACER des KPIs
+│   └── glossaire/                      # Glossaire partagé des termes métiers et techniques
+├── scripts/                            # Scripts d'EDA, enrichissements et pipeline Python reproductible
+│   └── pipeline_modelisation/          # ETL BDIFF (2019–2025) + IGN BD Forêt V2 + Météo (2024–2026)
 └── data/                               # Jeux de données bruts et nettoyés (non versionnés sur git)
 ```
+
+---
+
+## Navigation Rapide (Rapport Directeur & Reproductibilité)
+
+- **Rapport complet Étapes 1 à 8 :** [`docs/analyse/rapport-process-etapes-1-a-8.md`](docs/analyse/rapport-process-etapes-1-a-8.md)
+- **Résultats EDA ciblée (2019–2025 / 2024–2026) :** [`docs/analyse/eda-ciblee-resultats.md`](docs/analyse/eda-ciblee-resultats.md)
+- **Croisements INSEE 2023 & Arrêté 2026 :** [`docs/analyse/croisement-population-insee.md`](docs/analyse/croisement-population-insee.md) · [`docs/analyse/croisement-reglementaire.md`](docs/analyse/croisement-reglementaire.md)
+- **Évaluation RACER des KPIs :** [`docs/qualite/evaluation-racer-kpis.md`](docs/qualite/evaluation-racer-kpis.md)
+- **Pipeline Python reproductible :** [`scripts/pipeline_modelisation/README.md`](scripts/pipeline_modelisation/README.md) (téléchargement via `download_open_data.py`)
