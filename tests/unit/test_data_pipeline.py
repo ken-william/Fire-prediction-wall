@@ -43,6 +43,8 @@ FORBIDDEN_STALE_PATTERNS = [
     "315 ha",
     "315,0",
     "161 feux",
+    "147 feux",
+    "240 jours",
     "35.7%",
     "35,7%",
     "82.1%",
@@ -430,6 +432,20 @@ class TestDataPipelineM1(unittest.TestCase):
                     _sha256(DATA_DIR / filename),
                     f"Online vs --offline mismatch on {filename}",
                 )
+
+    def test_09_analyse_interface_script_compiles_and_is_not_hardcoded_46(self) -> None:
+        script = REPO_ROOT / "scripts" / "analyse_interface_habitat_foret_consolidee.py"
+        self.assertTrue(script.is_file(), f"Missing script: {script}")
+        res = subprocess.run(
+            [sys.executable, "-m", "py_compile", str(script)],
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(res.returncode, 0, f"py_compile failed: {res.stderr}")
+        source = script.read_text(encoding="utf-8")
+        self.assertNotIn("!= 46", source)
+        self.assertNotIn("/46", source)
+        self.assertNotIn("interface-habitat-foret-46-communes.csv", source)
 
 
 if __name__ == "__main__":

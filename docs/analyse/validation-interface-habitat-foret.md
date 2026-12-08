@@ -1,7 +1,7 @@
 ﻿# Validation exploratoire - Interface habitat-foret SDIS 77
 
 ## Perimetre
-- 46 communes avec incendies historiques entre 2021 et 2025
+- Sous-etude quinquennale `2021-2025` portant sur **46 communes avec incendies historiques sur 147 feux BDIFF**, complementaire au bilan departemental consolide `2019-2025` (**64 communes sur 221 feux BDIFF**, `52,9133 ha`).
 - 129470 batiments attribues aux communes
 - 65832 batiments classes residentiels
 - IGN BD TOPO 2026, projection EPSG:2154

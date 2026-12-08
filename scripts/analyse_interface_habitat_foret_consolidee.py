@@ -12,7 +12,7 @@ DISTANCES = [50, 100, 200]
 
 print("=== SDIS 77 : ANALYSE GEOGRAPHIQUE CONSOLIDEE ===")
 
-# 1. Identifier les 46 communes historiques
+# 1. Identifier les communes historiques
 historique = pd.read_csv(
     DOCS / "classement-communes-insee.csv",
     encoding="utf-8-sig",
@@ -21,8 +21,8 @@ historique = pd.read_csv(
 
 codes = set(historique["code_insee"])
 
-if len(codes) != 46:
-    raise ValueError("Nombre inattendu de communes historiques.")
+if not codes:
+    raise ValueError("Aucune commune historique trouvee.")
 
 # 2. Charger les communes precises IGN
 gpkg = next(BDTOPO.glob("*.gpkg"))
@@ -37,9 +37,9 @@ communes = communes[
     communes["code_insee"].isin(codes)
 ].copy()
 
-if len(communes) != 46:
+if len(communes) != len(codes):
     raise ValueError(
-        f"Communes IGN retrouvees : {len(communes)}/46"
+        f"Communes IGN retrouvees : {len(communes)}/{len(codes)}"
     )
 
 if communes.crs.to_epsg() != 2154:
@@ -237,7 +237,7 @@ if resultat["nb_incendies"].isna().any():
     raise ValueError("Jointure historique incomplete.")
 
 # 11. Export
-sortie = DOCS / "interface-habitat-foret-46-communes.csv"
+sortie = DOCS / f"interface-habitat-foret-{len(resultat)}-communes.csv"
 
 resultat.to_csv(
     sortie,

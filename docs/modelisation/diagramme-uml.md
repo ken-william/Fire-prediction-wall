@@ -158,9 +158,9 @@ classDiagram
 ### 7. Entité `KpiConsolideAnnuel` (Couche Gold — Perspective Utilisateur)
 - **Rôle** : Table de restitution analytique pour l'État-Major du SDIS 77 et le CASDIS.
 - **Attributs clés** :
-  - `surface_brulee_p1000ha_boises` : KPI de décision normalisé (0,45 ha / 1 000 ha en moyenne quinquennale).
-  - `taux_couverture_seuil_jaune` : Pourcentage des journées avec feu couvertes en niveau Jaune (~82 %).
-  - `part_feux_inf_1ha` : Efficacité de l'attaque initiale (~88 % des feux contenus).
+  - `surface_brulee_p1000ha_boises` : KPI de décision normalisé (`K03` = `0,030 ha / 1 000 ha` en médiane 2021–2025 sur dénominateur fixe `140 000 ha`, rupture 2026 hors BDIFF = `14,000` soit `1 960 ha`).
+  - `taux_couverture_seuil_jaune` : Pourcentage des journées avec feu couvertes en niveau Jaune sur 2024–2025 (`20,00 %` en saison / `10,71 %` annuel ; `0,00 %` au seuil Orange ; cible Option C `> 80 %` sur mars–octobre).
+  - `part_feux_inf_1ha` : Efficacité de l'attaque initiale (`K09` = `93,21 %`, soit `206 / 221` feux contenus sous 1 ha sur 2019–2025, proxy `TCI_10`).
 
 ---
 
