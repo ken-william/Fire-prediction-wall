@@ -105,5 +105,5 @@ Objectif : garantir qu'un chiffre affiché à la direction du SDIS 77 décrit bi
 
 1. Relancer le pipeline et joindre le `rapport_qualite.json` à ce document.
 2. Ajouter au rapport : doublons météo écartés, jours avec feu **avec** météo, lignes BDIFF avant filtre.
-3. Arrêter la liste des classes IGN comptées comme « boisées ».
-4. Confirmer la convention de date de validité Météo-France.
+3. ✅ **Résolu (Q-08 / PR #32) :** Dénominateur départemental fixe de `K03` arrêté à `140 000 ha` boisés (référentiel IGN BD Forêt v2 / Observatoire des Forêts, `507` communes).
+4. ✅ **Résolu (Q-07 / PR #32) :** Convention de date de validité Météo-France confirmée (`niveau_j1` = `date_publication + 1 jour`) sur `371` jours (`2024–2026`).

@@ -1,7 +1,7 @@
 # Analyse d'Écosystème (SDIS 77 & International) et 10 Propositions de Solutions Optimisées & Classées (Saison 2027–2030)
 
 > [!NOTE]
-> **Actualisation des données (Décembre 2026)** : Les chiffres préliminaires d'Atelier 1 (`161 feux`, `315,0 ha`, `82,1 %`) ont été rectifiés par l'audit officiel (**`221 feux` / `52,91 ha` BDIFF 2019–2025**, rupture **`1 960 ha` juillet 2026**, matrice MdF `0 %` Orange / `20 %` Jaune). Voir [rectificatif-atelier1.md](../analyse/rectificatif-atelier1.md) et [dossier_soutenance_etapes_1_a_8.md](../dossier_soutenance_etapes_1_a_8.md).
+> **Actualisation des données (Décembre 2026)** : Les chiffres préliminaires d'Atelier 1 ont été rectifiés par l'audit officiel (**`221` feux / `52,9133 ha` BDIFF 2019–2025**, rupture **`1 960 ha` juillet 2026**, matrice MdF `0,00 %` Orange / `20,00 %` Jaune en saison). Voir [rectificatif-atelier1.md](../analyse/rectificatif-atelier1.md) et [dossier_soutenance_etapes_1_a_8.md](../dossier_soutenance_etapes_1_a_8.md).
 
 > **Projet :** Prévention, Détection et Aide à la Décision Feux de Forêt — Seine-et-Marne (SDIS 77)  
 > **Base analytique :** Synthèse croisée des travaux du Groupe 8 (Atelier 1 KPI, Catalogue K01–K15, Fiches Sources, Architecture Parquet, Feuille de Route Prospective) + Benchmark terrain France & International vérifié (2025–2026)  
@@ -26,12 +26,12 @@ La Seine-et-Marne (5 915 km²) ne ressemble ni aux massifs méditerranéens (PAC
 
 Les travaux déjà menés par l'équipe posent un diagnostic chiffré solide qu'aucune solution ne peut ignorer :
 
-- **Sinistralité 5 ans (2019–2023, BDIFF × IGN) :** `161 feux`, `315,0 ha` brûlés ; **moyenne** `0,45 ha / 1 000 ha boisés` (`63,0 ha/an`) contre une **médiane** de `0,17 ha / 1 000 ha` (`24,5 ha/an`). L'année extrême **2022** représente **69,2 %** des surfaces brûlées (`218,0 ha`, facteur ×9,2 vs médiane).
-- **Attaque initiale (Proxy K09) :** `87,6 %` des feux contenus `< 1 ha` en moyenne 5 ans, mais chute à **`78,8 %` en 2022** (11 feux > 1 ha à Fontainebleau et en lisières).
-- **Paradoxe du seuil Météo des forêts (K06 / K07 / K08 / K15) :**
-  - **Option A (Seuil Orange uniforme) :** ne couvre que **`35,7 %`** des journées avec départ de feu (`4 à 7 jours/été`), laissant **`64,3 %` de faux négatifs** en Vert/Jaune.
-  - **Option B (Seuil Jaune uniforme) :** couvre **`82,1 %`** des journées feu, mais impose **`23 à 28 jours`** de mobilisation par été dont **`15 à 18 jours à vide`** (coût budgétaire et fatigue SPV insoutenables).
-  - **Option C (Dispositif gradué et territorialisé) :** l'arbitrage optimal, mais qui exige de dépasser la seule maille départementale de la Météo des forêts.
+- **Sinistralité consolidée (2019–2025, BDIFF × IGN, 140 000 ha boisés) :** `221` feux, `52,9133 ha` brûlés sur `64/507` communes ; **médiane `K03` (2021–2025)** = `0,030 ha / 1 000 ha boisés` (`4,2300 ha`), pic BDIFF en **2020** (`24,1118 ha`, `K03 = 0,172`). **Rupture juillet 2026 (hors BDIFF) :** `1 960 ha` brûlés (`K03 = 14,000`).
+- **Attaque initiale (Proxy K09) :** `93,21 %` des feux contenus `< 1 ha` (`206/221` feux `< 1 ha` sur BDIFF 2019–2025).
+- **Paradoxe du seuil Météo des forêts (K06 / K07 / K08 / K15, MdF 2024–2025) :**
+  - **Option A (Seuil Orange `>=3` uniforme) :** `K06 = 0,00 %` (`0 VP / 1 FP / 30 FN` en saison) — aucune couverture des départs en saison.
+  - **Option B (Seuil Jaune+Orange `>=2` uniforme) :** `K06 = 20,00 %` en saison (`6/30` j-feux) / `10,71 %` annuel (`6/56` j-feux) ; en été sec **2026** (`89 j` J+O), le coût explose à **`800 k€–1,07 M€`** (`4 272 GIFF-h`, fatigue SPV et mobilisation à vide insoutenables).
+  - **Option C (Dispositif gradué et territorialisé) :** l'arbitrage optimal (`150–250 k€/saison`, **`-79 % à -83 %` GIFF-h**, cible `K06 > 80 %` sur `mars–octobre` `12h–20h`), mais qui exige de dépasser la seule maille départementale de la Météo des forêts.
 - **Angles morts & contraintes critiques identifiées :**
   1. **Fenêtre temporelle trop courte :** Météo des forêts n'est diffusée que de juin à septembre (archives depuis 2023 seulement) — or un départ de feu réel a été détecté à Fontainebleau dès **avril 2026** !
   2. **Accès First-Party (1P) non encore ouvert :** délais réels d'attaque (`Systel / Artémis / Nexsis 18-112`) et cartographie fine des Points d'Eau Incendie (`DECI`) à sécuriser.
@@ -106,7 +106,7 @@ Pour classer objectivement nos 10 solutions en intégrant **l'ensemble des KPIs,
   - *Palier 1 (Veille active)* : caserne standard + monitoring caméras/météo.
   - *Palier 2 (Prévention ciblée — dès Jaune sur massifs critiques)* : patrouilles mobiles mixtes ONF/SDIS et guet armé sur Fontainebleau, Crécy, Villefermoy, sans mobilisation générale départementale.
   - *Palier 3 (Choc initial — Orange/Rouge)* : gardes postées GIFF/CCF et arrêtés d'accès.
-- **KPIs impactés :** Réduit `K07/K08` (évite les 15–18 jours/été de mobilisation à vide de l'Option B) tout en faisant passer `K06` de 35,7 % vers > 75–80 % ; maximise `REP` (€/ha épargné).
+- **KPIs impactés :** Réduit `K07/K08` (`-79 % à -83 %` GIFF-h vs Option B, soit `150–250 k€/saison` contre `800 k€–1,07 M€` en été sec 2026) tout en faisant passer `K06` de `20,00 %` (en saison, `10,71 %` annuel ; `0,00 %` en Option A) vers une cible `> 80 %` sur `mars–octobre` (`12h–20h`) ; maximise `REP` (€/ha épargné).
 - **Pourquoi #1 :** Zéro coût d'infrastructure lourde, directement adossé aux livrables déjà construits par l'équipe (Power BI + Parquet), protège immédiatement le budget CASDIS et la disponibilité SPV/SUAP.
 
 #### Rang 2 — S3 : Extension & Maillage Interdépartemental Francilien de Détection Optique IA Frugale — Pyronear (`90/100`)
