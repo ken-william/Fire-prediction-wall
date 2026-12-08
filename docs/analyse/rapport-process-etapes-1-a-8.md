@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Convergence finale (PR #32 — `integration/coherence-finale-sdis77`) :** La branche autoritative de consolidation finale est désormais `integration/coherence-finale-sdis77` (PR #32), avec le livrable de référence `docs/dossier_soutenance_etapes_1_a_8.md` (**221 feux BDIFF 2019–2025**, **371 jours MDF 2024–2026**, **Option C : 150–250 k€/saison**, architecture cible **S1–S10**).
+
 # Fiche Directrice & Rapport Final du Processus — SDIS 77 (Étapes 1 à 8)
 
 > **Objet :** Document de synthèse et de pilotage permettant de comprendre l'ensemble des travaux réalisés sur les différentes branches GitHub, de valider les résultats recalculés sur le périmètre étendu (**BDIFF 2019–2025 + Météo des forêts 2024–2026**), et de choisir en toute clarté l'architecture de solution finale avant la soutenance.
