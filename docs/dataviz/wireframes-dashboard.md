@@ -21,23 +21,25 @@ flowchart TD
 
 ```text
 +----------------------------------------------------------------------------------------------------+
-|  SDIS 77 - PRÉVENTION FEUX DE FORÊT 2027                    [Filtre Année: 2023 v] [Massif: Tous v]|
+|  SDIS 77 - PRÉVENTION FEUX DE FORÊT 2027           [Filtre Période: 2019–2025 v] [Massif: Tous v]  |
 +----------------------------------------------------------------------------------------------------+
-| [ KPI 1: DÉPARTS DE FEU ]  [ KPI 2: SURFACE BRÛLÉE ]  [ KPI DÉCISION: RATIO ]  [ PROXY ATTAQUE ]   |
-|         28 feux                    24,5 ha              0,17 ha / 1 000 ha           87,6 % < 1ha  |
+| [ KPI 1: DÉPARTS DE FEU ]  [ KPI 2: SURFACE BRÛLÉE ]  [ KPI DÉCISION: K03 ]    [ PROXY ATTAQUE K09]|
+|        221 feux                   52,9133 ha          0,030 ha / 1 000 ha      93,21 % < 1 ha      |
+|                                                       (Médiane 2021–2025)      (206 / 221 feux)    |
 +---------------------------------------------------+------------------------------------------------+
-|  CARTE CHOROPLÈTHE DE SEINE-ET-MARNE              |  TOP 10 COMMUNES / MASSIFS EXPOSÉS             |
-|  (Rapportée à la surface boisée IGN)              |                                                |
-|                                                   |  Fontainebleau      ███████████████████ 0,42   |
-|         .---.                                     |  Crécy-la-Chapelle  ████████████ 0,28          |
-|        /     \   (Massif de Crécy)                |  Villefermoy        █████████ 0,21             |
-|       |  77   |                                   |  Nemours            ███████ 0,16               |
-|        \     /   (Massif de Fontainebleau)        |  Avon               ██████ 0,14                |
-|         '---'    * Zone critique Sud *            |  Moret-Loing        █████ 0,11                 |
-|                                                   |  La Ferté-sous-Jou. ████ 0,09                  |
-|  [Légende: Vert <0,1 | Jaune 0,1-0,3 | Rouge >0,5] |  Bourron-Marlotte   ███ 0,07                   |
+|  CARTE CHOROPLÈTHE DE SEINE-ET-MARNE              |  TOP 5 COMMUNES EN SURFACE BRÛLÉE (2019–2025)  |
+|  (Rapportée à 140 000 ha boisés IGN)              |                                                |
+|                                                   |  Fontainebleau (FB)  ██████████████████ 21,41 ha|
+|         .---.                                     |  Donnemarie-D. (R77) ████ 4,71 ha              |
+|        /     \   (Massifs Brie : Crécy/Villef.)   |  Cerneux (R77)       ███ 4,02 ha               |
+|       |  77   |                                   |  Recloses (FB)       ███ 3,40 ha               |
+|        \     /   (Massif de Fontainebleau)        |  Forges (R77)        ██ 3,00 ha                |
+|         '---'    * 71,95 % des départs (159/221)* |  -> 6 des 10 plus grands feux hors Fontainebleau|
+|                                                   |                                                |
+|  [Légende: Vert <0,03 | Jaune 0,03-0,1 | Rge >0,1]|  [64 communes touchées / 507 communes du 77]  |
 +---------------------------------------------------+------------------------------------------------+
-|  RÉPARTITION PAR GROUPEMENT DU SDIS 77 :  [ Sud 58% ]  [ Nord 18% ]  [ Centre 14% ]  [ Est 10% ]   |
+|  DUALITÉ TERRITORIALE : [ Massif Fontainebleau : 71,95 % feux / 60,87 % ha ]                       |
+|                         [ Reste du 77          : 28,05 % feux / +64,83 % surface moyenne/feu ]     |
 +----------------------------------------------------------------------------------------------------+
 ```
 
@@ -50,18 +52,20 @@ flowchart TD
 |  SIMULATEUR DE SEUIL DE DÉCLENCHEMENT - SAISON 2027               [Scénario Actif: OPTION C (Ciblé)]|
 +----------------------------------------------------------------------------------------------------+
 |  SÉLECTEUR DE SCÉNARIO :                                                                           |
-|  ( ) Option A : Seuil Orange Uniforme    ( ) Option B : Seuil Jaune Uniforme    (*) Option C Gradué|
+|  ( ) Option A : Seuil Orange 24h         ( ) Option B : Seuil Jaune 24h        (*) Option C (12h-20h)|
 +---------------------------------------------------+------------------------------------------------+
-|  MATRICE DE CONFUSION DU DISPOSITIF (2023)        |  IMPACT BUDGÉTAIRE ET OPÉRATIONNEL             |
-|                                                   |                                                |
-|               Feu Réel        Aucun Feu           |  Taux de Couverture des Feux Réels :           |
-|  Mobilisé :   23 jours (VP)   16 jours (FP)       |  [████████████████████████░░░░] 82,1 %         |
-|  Non Mob. :    5 jours (FN)   68 jours (VN)       |                                                |
-|                                                   |  Journées Mobilisées sans Feu (Coût à vide) :  |
-|  * Coût des Faux Positifs : 16 j x 4,5 k€ = 72 k€ |  16 journées mobilisées sans départ            |
-|  * Sécurité : 82% des feux couverts à l'alerte    |                                                |
-|  * Bilan Option C : Économie de 45 k€ vs Option B |  Enveloppe Astreinte Estimée :                 |
-|    en protégeant Fontainebleau dès le Jaune.      |  72 000 € (Compatible budget CASDIS 2027)      |
+|  MATRICE DE CONFUSION RÉELLE MDF (2024–2025)      |  IMPACT BUDGÉTAIRE ET OPÉRATIONNEL (ÉTÉ SEC 2026)|
+|  [56 j-feux totaux : 30 en campagne, 26 hors]     |                                                |
+|  Option B (Jaune) :                               |  Taux de Couverture des Feux Réels (K06) :     |
+|               Feu Réel        Aucun Feu           |  * Option B (Jaune)  : 20,0 % saison / 10,71 % an|
+|  Mobilisé :    6 jours (VP)   16 jours (FP)       |  * Option A (Orange) :  0,0 % (0 VP / 1 FP)    |
+|  Non Mob. :   24 j saison     194 jours (VN)      |  * Cible Option C    : > 80 % (mars–oct. 12h-20h)|
+|               (50 FN annuel)                      |                                                |
+|                                                   |  Coût Référence 2 GIFF (Arrêté SPV 29/09/2026) :|
+|  * Option A (Orange) : 0 VP / 1 FP (0,0 %)        |  9–12 k€/j 24h (187,5–250 €/GIFF-h)            |
+|  * Bilan Option C (12h-20h + IDOT-77 mars-oct.) : |  * Option B (89 j)   : 800 k€ – 1,07 M€ / saison |
+|    Économie de 550–820 k€ vs Option B ;           |  * Option C (retenue): 150 – 250 k€ / saison     |
+|    ROI ×10 à ×20 vs coût mégafeu (2 à 5+ M€).     |    (~38 j équiv. 24h / 712–900 GIFF-h, -79/-83 %) |
 +---------------------------------------------------+------------------------------------------------+
 ```
 
@@ -71,24 +75,25 @@ flowchart TD
 
 ```text
 +----------------------------------------------------------------------------------------------------+
-|  ÉVALUATION DE LA ROBUSTESSE ET BENCHMARK RÉGIONAL                [Période Quinquennale: 2019-2023]|
+|  ÉVALUATION DE LA ROBUSTESSE ET RUPTURE 2026                [2019–2025 | Médiane 2021–2025]        |
 +----------------------------------------------------------------------------------------------------+
-|  HISTORIQUE QUINQUENNAL ET POIDS DE L'ANNÉE 2022                                                   |
+|  HISTORIQUE K03 (ha / 1 000 ha boisés, dénominateur fixe 140 000 ha IGN) & RUPTURE JUILLET 2026    |
 |                                                                                                    |
-|   2,0 |                       [2022: 1,56 ha / 1000 ha]                                            |
-|   1,5 |                                 ███                                                        |
-|   1,0 |                                 ███           -- Moyenne 5 ans (0,45) - BIAISÉE PAR 2022   |
-|   0,5 |       ███                       ███                                                        |
-|       |  0,30 ███   0,13 ███   0,09 ███ ███   0,17 ███== Médiane 5 ans (0,17) - RETENUE SDIS 77    |
-|   0,0 +-------+----------+----------+---+----------+                                               |
-|         2019       2020       2021     2022   2023                                                 |
+|  14,0 |                                                                           [2026 HORS BDIFF]|
+|       |                                                                           [14,000 = 1960ha]|
+|  0,20 |       [2020: 0,172 pic]                                                   ███              |
+|  0,10 |       ███                     [2022: 0,078]                               ███              |
+|  0,05 | 0,028 ███   0,041 ███   0,030 ███   0,002       0,027                     ███              |
+|  0,00 +--+-----+-----+-----+-----+-----+-----+-------------------------------------+---------------+
+|         2019  2020  2021  2022  2023  2024  2025                                 2026 (12-13 juil.)|
+|         === Médiane 2021–2025 retenue : K03 = 0,030 ha / 1 000 ha (4,2300 ha / 140) ===            |
 +---------------------------------------------------+------------------------------------------------+
-|  BENCHMARK ÎLE-DE-FRANCE (SURFACE BOISÉE BRÛLÉE)  |  TEST DE SENSIBILITÉ DES BASES                 |
+|  ROBUSTESSE & CONCENTRATION (2019–2025)           |  TEST DE SENSIBILITÉ DES BASES                 |
 |                                                   |                                                |
-|  Seine-et-Marne (77)  ██████████████████ 0,45     |  Base Surface Boisée IGN (140 kh) : 0,45 ha    |
-|  Yvelines (78)        ██████████ 0,26             |  Base Surface Totale INSEE (591 kh) : 0,11 ha   |
-|  Essonne (91)         ████████ 0,21               |                                                |
-|  Val-d'Oise (95)      █████ 0,14                  |  -> Conclusion : Le classement des massifs     |
-|                                                   |     critiques reste 100 % stable.              |
+|  Médiane 21–25 (K03)  0,030 ha / 1 000 ha         |  Base Surface Boisée IGN (140 000 ha) : 0,030 ha |
+|  Rupture 2026 (×463)  14,000 (1 960 ha, 48 j)     |  Base Surface Totale INSEE (592 250 ha)        |
+|  Top 5 communes (K11) 69,06 % des surfaces        |  Périmètre Massif FB (12 vs 11 communes) :     |
+|  Pic saisonnier       34,39 % hors juin–sept.     |  -> Conclusion : écart Reste 77 (+64,83 % vs   |
+|                       (dont 38 feux en avril)     |     +61,20 %), hiérarchie 100 % stable.        |
 +----------------------------------------------------------------------------------------------------+
 ```
