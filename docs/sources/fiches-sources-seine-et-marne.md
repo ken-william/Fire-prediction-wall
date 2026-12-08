@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Alignement final (PR #32 — `integration/coherence-finale-sdis77`) :** Cette branche conserve l'inventaire initial des sources. La version harmonisée et à jour des fiches sources (`docs/sources/fiches-sources-seine-et-marne.md`) ainsi que les données vérifiées (**221 feux BDIFF 2019–2025**, **371 jours MDF 2024–2026**, **140 000 ha IGN**) sont consolidées sur `integration/coherence-finale-sdis77` (PR #32).
+
 # Cadrage Analytique & Fiches Descriptives des Sources — Seine-et-Marne (SDIS 77)
 
 Ce document formalise le cadrage analytique des questions de décision et l'inventaire des sources de données pour la préparation de la saison feux 2027 dans le département de Seine-et-Marne (SDIS 77) et en région Île-de-France.
