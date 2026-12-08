@@ -1,4 +1,3 @@
-
 from __future__ import annotations
 
 import argparse
@@ -19,6 +18,7 @@ COLS = {
         "code_insee",
         "date_alerte",
         "surface_brulee_ha",
+        "surface_foret_ha",
     ],
     "foret": [
         "code_insee",
@@ -127,15 +127,20 @@ def incendies(raw: pd.DataFrame, qa: dict) -> pd.DataFrame:
     df["surface_brulee_ha"] = number(
         df["surface_brulee_ha"]
     )
+    df["surface_foret_ha"] = number(
+        df["surface_foret_ha"]
+    )
 
     df["id_incendie"] = (
         df["id_incendie"].astype("string").str.strip()
     )
 
-    df.loc[
-        df["surface_brulee_ha"] < 0,
-        "surface_brulee_ha",
-    ] = float("nan")
+    # Une surface negative ou une surface foret > surface totale est invalide.
+    if (df[["surface_brulee_ha", "surface_foret_ha"]] < 0).any().any():
+        raise ValueError("Incendies : surfaces negatives detectees.")
+
+    if (df["surface_foret_ha"] > df["surface_brulee_ha"]).any():
+        raise ValueError("Incendies : surface foret superieure a la surface totale.")
 
     qa["incendies_ids_vides"] = int(
         df["id_incendie"].isna().sum()
@@ -148,6 +153,9 @@ def incendies(raw: pd.DataFrame, qa: dict) -> pd.DataFrame:
 
     qa["incendies_sans_surface"] = int(
         df["surface_brulee_ha"].isna().sum()
+    )
+    qa["incendies_sans_surface_foret"] = int(
+        df["surface_foret_ha"].isna().sum()
     )
 
     qa["incendies_dates_invalides"] = int(
@@ -322,12 +330,18 @@ def annual_kpis(
     ).agg(
         nb_feux=("id_incendie", "nunique"),
         surface_brulee_ha=("surface_brulee_ha", "sum"),
+        surface_foret_ha=("surface_foret_ha", "sum"),
         nb_surfaces_connues=("surface_brulee_ha", "count"),
+        nb_surfaces_foret_connues=("surface_foret_ha", "count"),
     )
 
     agg.loc[
         agg["nb_surfaces_connues"].eq(0),
         "surface_brulee_ha",
+    ] = float("nan")
+    agg.loc[
+        agg["nb_surfaces_foret_connues"].eq(0),
+        "surface_foret_ha",
     ] = float("nan")
 
     agg = agg.merge(
@@ -339,9 +353,10 @@ def annual_kpis(
         validate="many_to_one",
     )
 
-    # K03 : hectares brules pour 1000 ha boises
+    # K03 : hectares de FORET touches pour 1000 ha boises.
+    # K02 conserve la surface TOTALE parcourue.
     agg["k03_ha_pour_1000ha_boises"] = (
-        agg["surface_brulee_ha"]
+        agg["surface_foret_ha"]
         / agg["surface_boisee_ha"].where(
             agg["surface_boisee_ha"].gt(0)
         )
