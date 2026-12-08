@@ -1,57 +1,79 @@
-# SDIS 77 — Pipeline DataOps (implémentation à valider sur données réelles)
+# SDIS 77 — Pipeline de données (BDIFF, IGN, Météo des forêts)
 
-**Objet.** Compléter la documentation `docs/modelisation/` existante (branche `feature/modelisation-dataviz-mercredi`) par une implémentation **séparée** destinée à la couche analytique publique. Respecter Bronze -> Silver -> Gold, sans modifier la documentation originale de Mike. Ce code représente une contribution technique de relais, à faire relire/valider par lui.
+Cette branche contient une implémentation **à faire relire par le responsable de modélisation**. Elle complète les documents existants sans les remplacer. Elle transforme trois sources préparées en tables analytiques Gold.
 
-## Ce qui fonctionne
-- Lecture CSV des 3 sources préparées (`incendies`, `foret`, `meteo`) ; détection séparateur, encodages courants.
-- Contrôles de clés, dates, doublons, unités, niveaux météo ; refus d'identifier artificiellement des événements.
-- Standardisation dans la mémoire, calculs Gold `k03`, `k06`, `k07` avec filtres du 77, exports Parquet + CSV, rapport qualité JSON.
-- Module géospatial optionnel IGN + communes pour calculer des hectares boisés par intersection en Lambert-93.
-- Tests automatiques sur des **jeux synthétiques uniquement**.
+## Environnement (PowerShell)
 
-## Ce qui reste à faire avant un vrai livrable validé
-- Télécharger les **véritables** exports BDIFF 2021–2025 via le site officiel et contrôler exhaustivité, régime de définition et couverture du département. La BDIFF autorise l'export CSV depuis les résultats filtrés.
-- Télécharger le CSV compressé Météo des forêts et confirmer noms de colonnes, échéance et saisons disponibles (depuis 2023) ; mapper vers `meteo.csv`.
-- Récupérer la BD Forêt IGN et les polygones communaux compatibles (codes INSEE) ; faire tourner `forest_geo.py` puis vérifier les surfaces calculées.
-- Documenter pour chaque ressource : URL, licence, date de téléchargement, période, colonnes exactes et transformations dans un manifeste.
-- Produire `incendies.csv`, `meteo.csv` et `foret_communes.csv` selon `config/colonnes.md` à partir de données officielles. Aucun adaptateur aux schémas bruts n'est fourni tant que les colonnes réelles ne sont pas inspectées.
-- Réconcilier couverture temporelle et spatialité ; si l'export officiel n'est pas journalier pour la période choisie, ne pas conclure.
-- Ajouter la gestion du périmètre de saison pour K06/K07 (comparer uniquement jours valides) et rapporter l'absence de météo via `jours_avec_feu_sans_meteo`.
-- En l'absence d'exports internes SDIS, **ne pas** présenter de coûts ou de déploiements de moyens réels.
-- Faire réviser et intégrer cette branche par le responsable de modélisation.
+Depuis la racine du dépôt `Fire-prediction-wall` :
 
-## Installation (PowerShell depuis la racine du dossier)
 ```powershell
 py -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m pytest -q
+.\.venv\Scripts\python.exe -m pip install -r scripts\pipeline_modelisation\requirements.txt
 ```
 
-## Calcul optionnel de la forêt communale
+Puis entrer dans le dossier du pipeline :
+
 ```powershell
-.\.venv\Scripts\python.exe -m pip install geopandas pyogrio
-.\.venv\Scripts\python.exe -m pipeline.forest_geo --foret-geo data/raw/foret_ign.gpkg --communes-geo data/raw/communes_77.geojson --code-col code_insee --output data/raw/foret_communes.csv
+cd scripts\pipeline_modelisation
 ```
-Vérifier CRS, nomenclature forestière et millésimes avant ce calcul. Le calcul suppose que la couche IGN ne contient que les formations boisées retenues (ne pas inclure arbitrairement toutes les formations semi-naturelles).
 
-## Exécution ETL
+## Données locales attendues (non versionnées)
+
+- `data/raw/bdiff/Incendies.csv` : export BDIFF filtré, département 77, 2021–2025, séparateur `;`, trois lignes de préambule.
+- `data/raw/foret/BDFORET/1_DONNEES_LIVRAISON/BDF_2-0_SHP_LAMB93_D077/FORMATION_VEGETALE.shp` et fichiers associés `.dbf`, `.shx`, `.prj` : BD Forêt V2 IGN, millésime livré dans l'archive.
+- `data/raw/communes/communes-50m.geojson` : contours communaux décompressés de `communes-50m.geojson.gz`.
+- `data/raw/meteo/mdf_2024.csv.gz` et `mdf_2025.csv.gz` : archives Météo des forêts.
+
+Ne pas committer les archives, données brutes, tables Gold ou fichiers de travail contenant de potentielles informations confidentielles. Les dossiers `data/raw/` et `data/processed/` sont ignorés par Git.
+
+## Pipeline complet depuis `scripts/pipeline_modelisation`
+
 ```powershell
-.\.venv\Scripts\python.exe -m pipeline.etl --incendies data/raw/incendies.csv --foret data/raw/foret_communes.csv --meteo data/raw/meteo.csv --output data/processed
+# BDIFF : 3 lignes de préambule, surface parcourue en m2 -> hectares
+& "..\..\.venv\Scripts\python.exe" -m pipeline.prepare_bdiff
+
+# IGN : contours reprojetés en Lambert-93 pour calculer les hectares par commune
+& "..\..\.venv\Scripts\python.exe" -m pipeline.forest_geo `
+  --foret-geo "data/raw/foret/BDFORET/1_DONNEES_LIVRAISON/BDF_2-0_SHP_LAMB93_D077/FORMATION_VEGETALE.shp" `
+  --communes-geo "data/raw/communes/communes-50m.geojson" `
+  --code-col code `
+  --output "data/raw/foret_communes.csv"
+
+# Meteo : departement 77, uniquement echeance J+1, 2024 et 2025
+& "..\..\.venv\Scripts\python.exe" -m pipeline.prepare_meteo
+
+# ETL et tables Gold
+& "..\..\.venv\Scripts\python.exe" -m pipeline.etl `
+  --incendies "data/raw/incendies.csv" `
+  --foret "data/raw/foret_communes.csv" `
+  --meteo "data/raw/meteo.csv" `
+  --output "data/processed"
+
+# Tests de logique sur donnees synthetiques
+& "..\..\.venv\Scripts\python.exe" -m pytest -q
 ```
-Exports attendus dans `data/processed/gold` : `fact_incendies`, `dim_commune_foret`, `fact_meteo_danger`, `kpi_commune_annee`, `jointure_meteo_feu_jour`, `kpi_seuils` en `.csv` et `.parquet` et `rapport_qualite.json`.
 
-## Décisions et limites méthodologiques
-- `k03 = 1000 × surface_brulee_ha / surface_boisee_ha`, avec dénominateur unique par commune ; quand la surface est absente, le KPI reste indisponible.
-- `k06 = 100 × VP / (VP+FN)` ; `k07 = VP+FP` par saison/échantillon observé. Ne jamais évaluer une fenêtre de cinq ans avec météo absente avant 2023.
-- `FP` signifie « alerte sans feu enregistré », pas une erreur météorologique ni une preuve de mobilisation inutile.
-- Le modèle n'établit aucun effet causal du pré-positionnement.
-- Les résultats de `pytest` sont synthétiques et ne représentent **aucun** résultat SDIS 77.
+Les sorties figurent dans `data/processed/gold/` en CSV et Parquet :
+`fact_incendies`, `dim_commune_foret`, `fact_meteo_danger`, `kpi_commune_annee`, `jointure_meteo_feu_jour`, `kpi_seuils` et `rapport_qualite.json`.
 
-## Sources officielles
+## Validation locale du 8 décembre 2026
+
+Résultats rapportés lors de l'exécution locale (données non incluses au dépôt) : **147 incendies**, **507 communes**, **151 045,65 ha de formations forestières intersectées**, **240 jours météo** (2024–2025), **0 code de commune incendiée sans surface boisée**, **0 K03 indisponible**, **92 jours avec incendie sans météo correspondante**. À recontrôler sur les sources originales et avant toute diffusion métier.
+
+- `K03` actuellement : `1000 × surface parcourue des incendies (ha) / surface de formations végétales IGN (ha)` ; **la surface parcourue n'est pas nécessairement la surface de forêt brûlée**. L'intitulé de l'indicateur doit être validé avant publication.
+- `K06` : sensibilité historique du seuil météo sur **les seuls jours documentés**, pas sur l'ensemble 2021–2025. `K07` : nombre de journées atteignant le seuil, **pas** nombre d'interventions effectivement réalisées.
+- Les archives météo contiennent des niveaux `niveau_j1` et `niveau_j2` ; l'adaptateur sélectionne J+1 et suppose `date_validite = date UTC de publication + 1 jour`. Cette convention doit être confirmée à partir de la documentation officielle.
+- La couche `FORMATION_VEGETALE` peut inclure des catégories qui ne correspondent pas toutes à une forêt arborée ; la nomenclature IGN doit être vérifiée pour arrêter la définition de « surface boisée ».
+- Le jeu de contours « 50m » est généralisé, et les millésimes des couches géographiques diffèrent de la période d'étude. Les surfaces sont estimées, non des mesures annuelles exactes.
+- BDIFF contient potentiellement des surfaces non forestières. Les résultats décrivent **l'export filtré** (type F, département 77), pas nécessairement tous les feux du département.
+- Aucun chiffre présenté ne mesure un impact causal, le déploiement des équipes SDIS ni les coûts opérationnels.
+
+## Sources et documentation
+
 - BDIFF : https://bdiff.agriculture.gouv.fr/incendies
-- Archives MdF : https://www.data.gouv.fr/datasets/archives-de-la-meteo-des-forets
-- BD Forêt V2 IGN : https://www.data.gouv.fr/datasets/bd-foret-r
-- INSEE COG : https://www.insee.fr/fr/information/2560452
+- Météo des forêts : https://www.data.gouv.fr/datasets/archives-de-la-meteo-des-forets
+- BD Forêt V2 : https://geoservices.ign.fr/bdforet
+- Contours : https://www.data.gouv.fr/datasets/contours-administratifs
+- Schémas internes : `config/colonnes.md`
 
-## Organisation recommandée Git
-Ajouter cette implémentation sous un nom indépendant, par ex. `scripts/pipeline_relais/`, ou via une branche dédiée à faire relire par Mike ; éviter de fusionner du code non validé sans discussion. Ne pas versionner `data/raw/` contenant d'éventuelles données confidentielles. Les sorties Gold sont régénérables.
+Documenter avant livraison finale les URL précises de chaque ressource, les licences, les millésimes et les dates de téléchargement. Faire valider les définitions de KPI avec l'équipe.
