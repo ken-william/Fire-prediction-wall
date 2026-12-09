@@ -31,7 +31,7 @@ SOURCES = {
     "meteo": GOLD / "fact_meteo_danger.csv",
     "seuils": GOLD / "kpi_seuils.csv",
     "insee": DOCS / "classement-communes-insee.csv",
-    "wui": DOCS / "interface-habitat-foret-46-communes.csv",
+    "wui": DOCS / "interface-habitat-foret-communes.csv",
 }
 
 FONT_MASSIF_12 = {
@@ -215,13 +215,13 @@ def map_geojson(path: str) -> dict:
 def dark_graph(fig: go.Figure, key: str, height: int = 340) -> None:
     fig.update_layout(
         height=height,
-        margin=dict(l=12, r=12, t=44, b=14),
+        margin=dict(l=12, r=12, t=46, b=42),
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="rgba(0,0,0,0)",
         font=dict(family="Inter, Arial, sans-serif", size=12, color=TEXT_PRIMARY),
         title_font=dict(size=15, color=TEXT_PRIMARY),
         hoverlabel=dict(bgcolor="#0F172A", font_color=TEXT_PRIMARY, bordercolor=BORDER_COLOR),
-        legend=dict(orientation="h", yanchor="bottom", y=1.02, x=0, font=dict(color=TEXT_MUTED)),
+        legend=dict(orientation="h", yanchor="top", y=-0.12, x=0, font=dict(color=TEXT_MUTED)),
     )
     fig.update_xaxes(showgrid=False, zeroline=False, color=TEXT_MUTED)
     fig.update_yaxes(gridcolor="#1E293B", zeroline=False, color=TEXT_MUTED)
@@ -464,6 +464,7 @@ if page == "Vue d'ensemble":
                     name="Points stratégiques 2026–2027",
                 )
             )
+            fig_map.update_traces(marker_line_color="#334155", marker_line_width=0.6, selector=dict(type="choroplethmap"))
             fig_map.update_layout(coloraxis_colorbar=dict(title="Feux", len=0.65, thickness=12))
             dark_graph(fig_map, "overview-map", height=470)
         else:
@@ -542,6 +543,7 @@ elif page == "Carte interactive & WUI":
                 color_continuous_scale=HEAT_SCALE, map_style="carto-darkmatter",
                 center={"lat": 48.56, "lon": 2.79}, zoom=8.1, opacity=0.84, title=metric_label,
             )
+            fig_m2.update_traces(marker_line_color="#334155", marker_line_width=0.6, selector=dict(type="choroplethmap"))
             dark_graph(fig_m2, "wui-map", height=520)
     with col_s:
         wui_sub = view_terr.dropna(subset=["pct_residentiel"])
