@@ -72,7 +72,26 @@ Ce plan ne permet pas de mesurer des feux évités, des hectares sauvés, un tem
 
 Il faut également obtenir une validation du protocole par l'équipe et, si possible, par le SDIS ; respecter la confidentialité des données opérationnelles et des participants.
 
-## 7. Décisions et état d'avancement
+## 7. Attribution spécifique à O1 — contrôle homogène des fiches (lien au ROI S4)
+
+**Action évaluée :** finaliser des fiches territoriales homogènes et ajouter une grille de contrôle reproductible avant validation, comparativement à une préparation/relecture manuelle sans ce protocole supplémentaire. **Ne pas confondre avec l'essai du dashboard O4 présenté ci-dessus.**
+
+**Objectif et effet attendu :** O1 — moins de reprises de fiches, à qualité au moins égale. L'indicateur principal **P01** est le taux de fiches effectivement contrôlées et conformes ; l'indicateur économique auxiliaire **H01** mesure le total annuel d'heures de reprise/correction effectivement évitées ; **G01**, le taux de rejet après contrôle indépendant, sert de garde-fou. **P02 = 46/46** ne prouve que la disponibilité de deux métriques sur les communes observées, et non la conformité des fiches.
+
+**Référence, saisonnalité et bruit :** aucune mesure historique des temps de correction, du coût de contrôle ou des rejets n'existe dans les données Gold. **Baseline O1 et bruit : non estimables actuellement.** Avant les essais, choisir et consigner des fiches comparables selon la difficulté (nombre de feux, données manquantes, nombre de sources) et vérifier les effets de période, des mises à jour des sources et de l'apprentissage des testeurs.
+
+**Comparaison proposée :** deux lots de fiches de difficulté comparable ; l'un avec le processus manuel de référence, l'autre avec le protocole de contrôle O1. Figer les versions des données et la grille de conformité. Alterner l'ordre des méthodes si les mêmes personnes participent ; éviter de refaire de mémoire la même fiche. Faire relire les productions par un contrôleur indépendant, sans lui indiquer la méthode si possible.
+
+**Journal de pilote à collecter :** `fiche_id`, `code_insee`, `testeur_id`, `methode_controle` (`reference` ou `O1`), `ordre_passage`, `niveau_complexite`, `version_donnees`, `duree_preparation_min`, `duree_controle_min`, `duree_reprises_min`, `nb_corrections`, `fiche_conforme`, `fiche_rejetee`, `date`.
+
+**Effet calculé avant interprétation :** sur chaque paire comparable, différence `duree_reprises_reference - duree_reprises_O1` (en heures), en comptant les corrections jusqu'à conformité. Publier effectifs, moyenne, médiane, dispersion et différences par paire. L'extrapolation vers **H01 annuel** nécessite un volume annuel de fiches réellement établi et un échantillon représentatif. Suivre séparément le **surcoût du contrôle** : un temps de reprise brut évité n'est pas nécessairement un gain net. Comparer P01 et G01 entre les deux lots.
+
+**Autres explications à vérifier :** apprentissage, expérience des testeurs, complexité territoriale, mise à jour des données, modification des règles de contrôle, différences entre contrôleurs et hasard. Si la comparabilité est insuffisante, ne pas conclure que l'action a causé le changement.
+
+**Lien avec `06_roi_previsionnel.md` :** 46 fiches/an, 35 €/h et 0,25/0,75/1,50 h évitées par fiche sont **des hypothèses pédagogiques non observées**. Le point mort simulé est d'environ **26,1 minutes évitées par fiche** sur trois ans, à coûts et volume supposés constants. Ce point mort n'est ni un objectif SMART validé, ni un seuil de risque incendie. Le plafond de bénéfice réel n'est pas calculable sans mesurer le temps de reprise initial.
+
+**Règle de conclusion avant essai :** faire valider les exigences de conformité P01, une marge acceptable de variation G01 et un gain minimal utile tenant compte des coûts. Poursuivre O1 uniquement si la qualité reste acceptable et si son intérêt économique ou non monétaire est suffisamment démontré ; sinon modifier, prolonger l'essai ou arrêter. Aucune réduction d'incendies n'est attribuable à ce protocole avec les données actuelles.
+## 8. Décisions et état d'avancement
 
 - **Établi :** les résultats historiques techniques et les limitations de couverture publiés dans `kpi/calculs/resultats_s3.json`.
 - **Supposé :** le dashboard pourrait accélérer la préparation sans dégrader la qualité.
