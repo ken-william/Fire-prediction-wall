@@ -172,8 +172,8 @@ def build_sis_gold() -> dict:
         "perimetre": "2025-2026 · Extension SANS interventions SIS (Rupture juil. 2026)",
         "sis_disponible": False,
         "bdiff_feux": np.nan,
-        "bdiff_surface_ha": 1960.0,
-        "bdiff_surface_foret_ha": 1960.0,
+        "bdiff_surface_ha": np.nan,
+        "bdiff_surface_foret_ha": np.nan,
         "bdiff_communes": np.nan,
         "bdiff_contenus_1ha_pct": np.nan,
     })
