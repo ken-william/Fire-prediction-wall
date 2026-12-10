@@ -1,10 +1,13 @@
 # SDIS 77 — Diagnostic et objectifs (S1)
 
+> **Synchronisation du 10/12/2026 — convention analytique prioritaire.** Le perimetre BDIFF principal du projet est **2019–2025** (221 incendies, 64 communes, 52,9133 ha parcourus, 45,7175 ha forestiers). La serie **2021–2025** (147 feux, 46 communes) reste uniquement un **sous-ensemble historique comparatif** quand elle apparait ci-dessous. Les interventions SIS couvrent **2020–2024** (551 641 interventions, 26 084 incendies toutes categories, 2 518 feux de vegetation). La comparaison SIS/BDIFF s'effectue sur **2020–2024** (154 BDIFF). L'appariement incendies/meteo reste limite a **2024–2025** (30/56 jours, 53,57 %, 240 jours meteo). Les chiffres 2026 ne sont pas des observations BDIFF ou SIS. Les decisions, essais terrain, gains de temps et ROI operationnels ne sont pas validates par cette synchronisation.
+
+
 **Cours :** Définition des KPI — HETIC MD5 (2026-2027)
 **Responsabilité :** Data Analytics, KPI & BI
 **Statut :** version de travail pour validation par l'équipe et le responsable métier
-**Périmètre analytique principal proposé :** Seine-et-Marne (77), feux BDIFF de type F, **2021–2025**.
-**Analyse de sensibilité :** 2019–2025, à ne pas mélanger avec les valeurs de référence principales.
+**Périmètre analytique principal :** Seine-et-Marne (77), feux BDIFF de type F, **2019–2025**.
+**Sous-période historique comparative :** 2021–2025 (147 feux, 46 communes), distincte de la période principale.
 **Horizon de la recommandation :** préparation de la saison 2027.
 
 ## 1. Décision à éclairer
@@ -24,14 +27,14 @@ Il ne s'agit **ni** de prédire le prochain incendie **ni** d'ordonner automatiq
 
 ## 3. Constatations factuelles (ne pas mélanger les fenêtres)
 
-### Série principale : 2021–2025
+### Ancienne série de référence : 2021–2025 (comparaison historique)
 
 - **147** incendies BDIFF de type F, dans **46** communes ayant au moins un événement ; total de **24,9238 ha de surface parcourue** et **18,7792 ha de composante forestière** après correction du pipeline.
 - **Fontainebleau : 71** incendies et **5 années sur 5** avec au moins un incendie ; **Nemours : 10** incendies, **4 années sur 5** ; **Le Vaudoué : 7** incendies, **4 années sur 5**. Ces constats décrivent la **récurrence observée**, pas le risque de l'année suivante.
 - Référence météo **2024–2025 : 240 jours observables** dans l'extraction historique initiale ; **92 jours distincts avec feu n'ont pas de météo correspondante** sur l'historique principal.
 - Sur les 30 jours avec feu appariables à la météo initiale, **6** coïncident avec le niveau **jaune ou supérieur** et **0** avec **orange ou supérieur** ; ces seuils ne mesurent pas des mobilisations réellement déclenchées.
 
-### Série élargie : 2019–2025 (sensibilité)
+### Série principale : 2019–2025
 
 - Un rapport plus récent (`docs/analyse/eda-ciblee-resultats.md`) indique **221** incendies, **64** communes, **52,9133 ha de surface totale parcourue** et **45,7175 ha de composante forestière**.
 - Les chiffres et classements ne doivent pas être comparés directement sans préciser la fenêtre d'observation et sans harmoniser les sources.
@@ -58,7 +61,7 @@ Les identifiants **QA** renvoient à `docs/analyse/questions-analytiques.md` ; l
 - **Action (pas un objectif) :** consolider BDIFF, BD Forêt, INSEE et BD TOPO ; produire des fiches de commune.
 - **Objectif non SMART :** disposer de comparaisons territoriales fiables.
 - **Objectif SMART proposé :** **avant le rendu du 11/12/2026**, produire un diagnostic reproductible sur **100 % des communes de la fenêtre principale ayant au moins un feu**, avec K01, K02 et K03 documentés, mention explicite des valeurs non calculables et vérification automatisée des principales règles de qualité.
-- **Situation de référence :** **46/46 communes** apparaissent dans le tableau de l'étude initiale, mais la **complétude des fiches harmonisées** reste **à mesurer** sur la couche utilisée pour le rendu. Le taux de 100 % est une **cible de livrable proposée**, non un résultat déjà prouvé.
+- **Situation de référence :** **64 communes** sont identifiées sur la période principale ; 46/46 apparaissaient dans le tableau de l'étude initiale 2021–2025, mais la **complétude des fiches harmonisées** reste **à mesurer** sur la couche utilisée pour le rendu. Le taux de 100 % est une **cible de livrable proposée**, non un résultat déjà prouvé.
 - **Décision éclairée :** quelles communes sont suffisamment documentées pour faire l'objet d'un examen comparatif, et lesquelles nécessitent un complément de données ?
 - **KPI principal proposé :** taux de fiches territoriales complètes et contrôlées ; garde-fou : nombre et nature des erreurs détectées.
 
@@ -99,7 +102,7 @@ Les identifiants **QA** renvoient à `docs/analyse/questions-analytiques.md` ; l
 
 ## 7. Traçabilité, décisions et suites
 
-- **Décision proposée D01 :** conserver **2021–2025** comme période principale pour la continuité avec les KPI initiaux ; utiliser **2019–2025** comme test de sensibilité. **À faire valider par le groupe.**
+- **Décision proposée D01 :** retenir **2019–2025** comme période principale ; conserver **2021–2025** pour comparaison historique. **À faire valider par le groupe.**
 - **Décision proposée D02 :** choisir O1 comme **candidat** au premier rang pour le rendu ; **classement impact/coût à réaliser en S4**, sans prétendre qu'il est déjà validé.
 - **Décision proposée D03 :** ne pas fixer de seuil d'engagement des secours à partir de K06/K07 historiques ; seuils d'alerte statistiques S3 à construire par indicateur, sans les confondre avec les niveaux de la Météo des forêts.
 - **Documents sources du dépôt :** `README.md`, `docs/analyse/questions-analytiques.md`, `docs/analyse/kpis.md`, `docs/analyse/fiches-kpis.md`, `docs/analyse/robustesse-classements.md`, `docs/analyse/eda-ciblee-resultats.md`, `docs/analyse/validation-interface-habitat-foret.md`.

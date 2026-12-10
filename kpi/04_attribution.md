@@ -1,5 +1,8 @@
 # SDIS 77 — Plan d'attribution de la recommandation (S3)
 
+> **Synchronisation du 10/12/2026 — convention analytique prioritaire.** Le perimetre BDIFF principal du projet est **2019–2025** (221 incendies, 64 communes, 52,9133 ha parcourus, 45,7175 ha forestiers). La serie **2021–2025** (147 feux, 46 communes) reste uniquement un **sous-ensemble historique comparatif** quand elle apparait ci-dessous. Les interventions SIS couvrent **2020–2024** (551 641 interventions, 26 084 incendies toutes categories, 2 518 feux de vegetation). La comparaison SIS/BDIFF s'effectue sur **2020–2024** (154 BDIFF). L'appariement incendies/meteo reste limite a **2024–2025** (30/56 jours, 53,57 %, 240 jours meteo). Les chiffres 2026 ne sont pas des observations BDIFF ou SIS. Les decisions, essais terrain, gains de temps et ROI operationnels ne sont pas validates par cette synchronisation.
+
+
 **Cours :** Définition des KPI — HETIC MD5, Marine Prost (2026–2027)  
 **Responsabilité :** Data Analytics, KPI & BI — Linda MAKAMTA  
 **Version :** 10 décembre 2026 — protocole proposé, non déployé ni validé par le SDIS 77.  
@@ -15,7 +18,7 @@
 
 **Référence :** temps médian observé avec la méthode manuelle, sur des dossiers de difficulté comparable. **Statut : non mesuré**. **Bruit : non estimable** à ce jour, faute de mesures répétées homogènes et de prise en compte des différences entre agents/dossiers.
 
-**Données déjà calculées, qui ne mesurent pas l'effet du dashboard :** 147 feux et 46 communes sur 2021–2025 ; P02 = 46/46 communes comparables sur deux métriques ; P03 = 30/56 jours avec feu appariables à la météo de 2024–2025, soit 53,57 %. Sources : fichier versionné `kpi/calculs/resultats_s3.json`, produit sur les tables Gold locales. Aucune de ces valeurs ne prouve un gain de temps ni une prévention effective d'incendie.
+**Données déjà calculées, qui ne mesurent pas l'effet du dashboard :** 221 feux et 64 communes sur 2019–2025 ; P02 = 64/64 communes comparables sur deux métriques ; P03 = 30/56 jours avec feu appariables à la météo de 2024–2025, soit 53,57 %. Sources : fichier versionné `kpi/calculs/resultats_s3.json`, produit sur les tables Gold locales. Aucune de ces valeurs ne prouve un gain de temps ni une prévention effective d'incendie.
 
 ## 2. Pourquoi un changement de P04 ne prouverait pas automatiquement un effet
 

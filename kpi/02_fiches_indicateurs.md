@@ -1,12 +1,15 @@
 # SDIS 77 — Fiches d'indicateurs et jeu v0 (S2)
 
+> **Synchronisation du 10/12/2026 — convention analytique prioritaire.** Le perimetre BDIFF principal du projet est **2019–2025** (221 incendies, 64 communes, 52,9133 ha parcourus, 45,7175 ha forestiers). La serie **2021–2025** (147 feux, 46 communes) reste uniquement un **sous-ensemble historique comparatif** quand elle apparait ci-dessous. Les interventions SIS couvrent **2020–2024** (551 641 interventions, 26 084 incendies toutes categories, 2 518 feux de vegetation). La comparaison SIS/BDIFF s'effectue sur **2020–2024** (154 BDIFF). L'appariement incendies/meteo reste limite a **2024–2025** (30/56 jours, 53,57 %, 240 jours meteo). Les chiffres 2026 ne sont pas des observations BDIFF ou SIS. Les decisions, essais terrain, gains de temps et ROI operationnels ne sont pas validates par cette synchronisation.
+
+
 **Cours :** Définition des KPI — HETIC MD5, Marine Prost (2026–2027)
 **Responsabilité :** Data Analytics, KPI & BI (Linda MAKAMTA)
 **Version :** 10 décembre 2026 — **proposition à valider**, non un jeu de KPI approuvé par le SDIS 77.
 
 ## 0. Périmètre et conventions communes
 
-- **Périmètre principal proposé :** feux BDIFF de type `F`, Seine-et-Marne (`77`), **2021–2025**. L'historique **2019–2025** est une *analyse de sensibilité séparée*. Ne jamais combiner des compteurs ou des surfaces provenant de périodes différentes.
+- **Périmètre principal :** feux BDIFF de type `F`, Seine-et-Marne (`77`), **2019–2025**. La fenêtre **2021–2025** est une *ancienne sous-période comparative*. Ne jamais combiner des compteurs ou des surfaces provenant de périodes différentes.
 - **Unités :** 1 hectare = 10 000 m² ; « surface totale parcourue » et « surface forestière parcourue » sont deux variables différentes. La composante forestière est issue de `Surface forêt (m2)` ; vérifier le dictionnaire BDIFF et le traitement ETL avant validation métier.
 - **Localisation :** une commune n'est pas le périmètre exact d'un feu. Les distances habitat-forêt à 50, 100 ou 200 m ne sont pas des distances réglementaires.
 - **Météo :** l'indice Météo des forêts est **départemental** ; il ne constitue pas un risque local ni une règle de mobilisation. Le panel initial comporte **240 jours météo 2024–2025** ; une extraction élargie mentionne 371 jours, y compris 2026 : **ne pas les mélanger pour calculer des matrices feu/météo**.
@@ -188,7 +191,7 @@ Ces probabilités et gravités sont des **jugements qualitatifs à faire valider
 
 Conformément à la consigne de S3, **ne pas inventer de seuil d'alerte** : la référence saisonnière, le bruit usuel, l'éventuelle tendance et le seuil lié à une action seront ajoutés aux **fiches de ce fichier**, à partir de calculs versionnés dans `kpi/calculs/`. Un fichier de calcul peut détailler les méthodes ; il ne doit pas contenir une seconde fiche redondante.
 
-- **K01 :** série annuelle connue `29, 35, 18, 10, 55` (2021–2025). La forte variation et le faible nombre d'années imposent une analyse du bruit avant toute alerte.
+- **K01 :** série annuelle principale `12, 62, 29, 35, 18, 10, 55` (2019–2025). La forte variation et le faible nombre d'années imposent une analyse du bruit avant toute alerte.
 - **P01 / P02 :** pas de série historique homogène de *fiches contrôlées* ; **bruit non estimable** à ce stade. Référence = premier inventaire contrôlé, à calculer sur la couche de données du dossier.
 - **P03 / K06 / K07 :** comparaison uniquement sur des saisons identiques et des dates réellement couvertes ; 2026 ne constitue pas une année de feu comparable sans données d'incendies correspondantes.
 - **P04 :** aucune mesure avant/après ; **baseline et bruit non estimables**. Prévoir un protocole de pilote et une règle de décision ex ante.
@@ -205,7 +208,7 @@ Conformément à la consigne de S3, **ne pas inventer de seuil d'alerte** : la r
 
 ### Complément S3 — référence, bruit et seuils (résultats reproductibles)
 
-**Méthode et traçabilité.** Les mesures ci-dessous sont produites par `kpi/calculs/calculs_kpi.py` depuis les tables Gold locales `fact_incendies.csv`, `dim_commune_foret.csv` et `fact_meteo_danger.csv`. Le résultat daté de l'exécution est `kpi/calculs/resultats_s3.json`. La fenêtre principale reste **2021–2025** ; pour la météo, la fenêtre commune est **2024–2025**. Les données de 2026 ne sont pas incluses dans les matrices météo/feu. Le script a été exécuté sur les tables Gold locales le 10/12/2026 ; les résultats calculés sont consignés dans kpi/calculs/resultats_s3.json. Leur reproductibilité sur une autre machine nécessite les mêmes extractions sources et versions du pipeline ; ils ne constituent pas une validation métier par le SDIS 77.
+**Méthode et traçabilité.** Les mesures ci-dessous sont produites par `kpi/calculs/calculs_kpi.py` depuis les tables Gold locales `fact_incendies.csv`, `dim_commune_foret.csv` et `fact_meteo_danger.csv`. Le résultat daté de l'exécution est `kpi/calculs/resultats_s3.json`. La fenêtre principale est désormais **2019–2025** ; pour la météo, la fenêtre commune est **2024–2025**. Les données de 2026 ne sont pas incluses dans les matrices météo/feu. Le script a été exécuté sur les tables Gold locales le 10/12/2026 ; les résultats calculés sont consignés dans kpi/calculs/resultats_s3.json. Leur reproductibilité sur une autre machine nécessite les mêmes extractions sources et versions du pipeline ; ils ne constituent pas une validation métier par le SDIS 77.
 
 | Indicateur | Référence choisie et statut | Bruit / tendance | Seuil d'alerte et décision |
 |---|---|---|---|
@@ -213,7 +216,7 @@ Conformément à la consigne de S3, **ne pas inventer de seuil d'alerte** : la r
 | **P02 : communes comparées avec deux métriques** | Premier inventaire 2021–2025 calculé depuis Gold (K01 et surface forestière renseignées) ; résultat dans JSON. Il mesure la disponibilité de deux métriques et non leur interprétabilité métier. | **Non estimable** : pas de série homogène d'audits. | Pas de seuil statistique. Une ligne sans surface forestière connue nécessite vérification de source. |
 | **P03 : jours avec feu appariables à la météo** | Nombre de jours avec feu sur **2024–2025** ayant une date météo valide, divisé par le nombre total de jours avec feu de **2024–2025**. Résultat dans JSON. | **Non estimable** sur seulement deux saisons météo partielles. | Pas de seuil opérationnel ; si des jours sont non appariés, signaler la couverture insuffisante avant toute interprétation de K06. |
 | **P04 : temps médian de diagnostic** | **Non mesuré** : établir une référence lors d'un test standardisé avec/sans outil. | **Non estimable** avant plusieurs essais comparables. | Aucun pourcentage de gain ne peut être retenu avant la baseline et le plan d'attribution. |
-| **K01 : feux déclarés** | Série annuelle 2021–2025, même type de feu et même territoire ; voir JSON. | Variations d'une année à l'autre calculées, mais **bruit habituel et tendance non estimés de manière robuste** avec cinq points annuels ; pas de comparabilité saisonnière suffisante. | **Non fixé** : ne pas confondre maximum observé des variations et seuil statistique valide. Une hausse importante invite à une revue descriptive, pas à une mobilisation automatique. |
+| **K01 : feux déclarés** | Série annuelle 2019–2025, même type de feu et même territoire ; voir JSON. | Variations d'une année à l'autre calculées, mais **bruit habituel et tendance non estimés de manière robuste** avec sept points annuels ; pas de comparabilité saisonnière suffisante. | **Non fixé** : ne pas confondre maximum observé des variations et seuil statistique valide. Une hausse importante invite à une revue descriptive, pas à une mobilisation automatique. |
 | **K02/K03 : surfaces** | Surface parcourue totale et surface forestière distinctes ; ratio K03 vérifié sur la même fenêtre. | **Non estimable de manière robuste** sans plus d'années, contrôle de la nomenclature forestière et des extrêmes. | Ne pas fixer de seuil sur un ratio instable ; examiner K01, surface absolue et dénominateur avec K03. |
 | **K06/K07 : météo** | Matrices jaune/orange sur dates départementales 2024–2025 réellement observables ; les quatre effectifs figurent dans JSON. | **Non estimable de manière robuste** sur deux saisons partielles, pouvant varier avec les dates observables. | Les niveaux jaune/orange sont des paramètres météo externes, **pas** des seuils d'alerte S3 calibrés par le projet. Aucun déclenchement de patrouille n'est recommandé automatiquement. |
 
@@ -221,3 +224,21 @@ Conformément à la consigne de S3, **ne pas inventer de seuil d'alerte** : la r
 
 **Limite de portée.** Les données ouvertes mesurent des occurrences et caractéristiques déclarées, pas des journées réelles de patrouille, des temps d'intervention, des économies réalisées ni des effets causaux de la recommandation.
 
+
+
+## Mise a jour des fiches : indicateurs SIS 2020–2024
+
+Les valeurs numeriques ci-dessous sont issues de `scripts/pipeline_modelisation/data/processed/gold/kpi_interventions_sis_77_2020_2024.csv` ; le code source est `scripts/pipeline_modelisation/pipeline/calcul_kpi_interventions_sis.py`. Chaque ligne du fichier correspond a une annee du SDIS 77. Ces indicateurs sont descriptifs, et non des seuils de mobilisation.
+
+| Code | Definition et formule | Perimetre / limite |
+|---|---|---|
+| **K-SIS-01** | Volume annuel : `total_interventions` | 2020–2024 ; toutes categories SIS |
+| **K-SIS-02** | Evolution annuelle : `100 × (N_t/N_{t-1} − 1)` | 2021–2024 ; 2020 sans annee de comparaison SIS |
+| **K-SIS-03** | Part incendies : `100 × incendies_total/total_interventions` | Toutes categories d'incendies SIS |
+| **K-SIS-04** | Part vegetation : `100 × feux_vegetations/incendies_total` | Part parmi les incendies SIS, pas parmi BDIFF |
+| **K-SIS-05** | Part SUAP : `100 × secours_a_personne/total_interventions` | Volume de secours a personne, non charge horaire |
+| **K-SIS-06** | Part carences : `100 × carences_ambulancieres/total_interventions` | Part de l'ensemble des interventions, non des seuls SUAP |
+| **K-SIS-07** | Interventions/jour : `total_interventions/(365 ou 366)` | Annee bissextile prise en compte |
+| **K-SIS-08** | Ratio descriptif : `feux_vegetations/bdiff_feux` | 2020–2024 ; sources non equivalentes, ni taux de couverture ni feux omis |
+
+**Controle de validite :** les valeurs manquantes ne doivent pas etre remplacees par zero sans justification ; les totaux SIS 2020–2024 sont 551 641 interventions, 26 084 incendies et 2 518 feux de vegetation. Le taux de couverture meteo P03 reste 30/56 = 53,57 % pour 2024–2025 uniquement. Le KPI P01 reste non mesure faute de registre de fiches validees.
