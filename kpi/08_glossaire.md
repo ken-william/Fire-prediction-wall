@@ -1,8 +1,5 @@
 # SDIS 77 — Glossaire du dossier KPI
 
-> **Synchronisation du 10/12/2026 — convention analytique prioritaire.** Le perimetre BDIFF principal du projet est **2019–2025** (221 incendies, 64 communes, 52,9133 ha parcourus, 45,7175 ha forestiers). La serie **2021–2025** (147 feux, 46 communes) reste uniquement un **sous-ensemble historique comparatif** quand elle apparait ci-dessous. Les interventions SIS couvrent **2020–2024** (551 641 interventions, 26 084 incendies toutes categories, 2 518 feux de vegetation). La comparaison SIS/BDIFF s'effectue sur **2020–2024** (154 BDIFF). L'appariement incendies/meteo reste limite a **2024–2025** (30/56 jours, 53,57 %, 240 jours meteo). Les chiffres 2026 ne sont pas des observations BDIFF ou SIS. Les decisions, essais terrain, gains de temps et ROI operationnels ne sont pas validates par cette synchronisation.
-
-
 **Cours :** Définition des KPI — HETIC MD5, Marine Prost (2026–2027)
 **Responsabilité :** Data Analytics, KPI & BI — Linda MAKAMTA
 **Version :** 10 décembre 2026 — définitions de travail, validation métier à obtenir lorsque précisé.
@@ -186,7 +183,6 @@
 | 2019–2025 | 221 | 64 | EDA élargie |
 
 **Références :** `01_diagnostic_objectifs.md`, `02_fiches_indicateurs.md`, `04_attribution.md`, `05_classement_objectifs.md`, `06_roi_previsionnel.md`, `calculs/resultats_s3.json`, documents sources et dictionnaires du pipeline. Les définitions métier sont à faire valider par l'équipe et le SDIS lorsqu'une utilisation réelle est envisagée.
-
 
 ## Glossaire SIS et nouveaux KPI
 

@@ -1,8 +1,5 @@
 # SDIS 77 — Fiches d'indicateurs et jeu v0 (S2)
 
-> **Synchronisation du 10/12/2026 — convention analytique prioritaire.** Le perimetre BDIFF principal du projet est **2019–2025** (221 incendies, 64 communes, 52,9133 ha parcourus, 45,7175 ha forestiers). La serie **2021–2025** (147 feux, 46 communes) reste uniquement un **sous-ensemble historique comparatif** quand elle apparait ci-dessous. Les interventions SIS couvrent **2020–2024** (551 641 interventions, 26 084 incendies toutes categories, 2 518 feux de vegetation). La comparaison SIS/BDIFF s'effectue sur **2020–2024** (154 BDIFF). L'appariement incendies/meteo reste limite a **2024–2025** (30/56 jours, 53,57 %, 240 jours meteo). Les chiffres 2026 ne sont pas des observations BDIFF ou SIS. Les decisions, essais terrain, gains de temps et ROI operationnels ne sont pas validates par cette synchronisation.
-
-
 **Cours :** Définition des KPI — HETIC MD5, Marine Prost (2026–2027)
 **Responsabilité :** Data Analytics, KPI & BI (Linda MAKAMTA)
 **Version :** 10 décembre 2026 — **proposition à valider**, non un jeu de KPI approuvé par le SDIS 77.
@@ -223,8 +220,6 @@ Conformément à la consigne de S3, **ne pas inventer de seuil d'alerte** : la r
 **Contrôle à reporter après exécution.** Vérifier les effectifs `k01_total`, `nombre_communes_avec_feu`, `jours_meteo_observables_2024_2025`, les jours météo manquants et les matrices de seuils. En cas d'écart avec les anciens rapports, **conserver la différence, rechercher sa cause et tracer la décision** au lieu de recopier une ancienne valeur.
 
 **Limite de portée.** Les données ouvertes mesurent des occurrences et caractéristiques déclarées, pas des journées réelles de patrouille, des temps d'intervention, des économies réalisées ni des effets causaux de la recommandation.
-
-
 
 ## Mise a jour des fiches : indicateurs SIS 2020–2024
 
