@@ -3,6 +3,7 @@
 **Cours :** Définition des KPI — HETIC MD5, Marine Prost (2026–2027)
 **Responsabilité :** Data Analytics, KPI & BI — Linda MAKAMTA
 **Version :** 10 décembre 2026 — définitions de travail, validation métier à obtenir lorsque précisé.
+**Compléments (sources, qualité, RGPD, interventions SIS) :** Harald MAFORIKAN — 10 décembre 2026.
 
 ## Méthode KPI (sens utilisé dans ce dossier)
 
@@ -79,12 +80,106 @@
 | **Gold** | Couche de données harmonisées du pipeline contenant les tables `fact_incendies`, `dim_commune_foret`, `fact_meteo_danger` et résultats dérivés. |
 | **Lignes utilisables** | Part des observations dont tous les champs nécessaires au calcul d'un indicateur sont renseignés et valides selon ses règles d'exclusion. |
 
+## Compléments — Organisations et sigles
+
+| Sigle | Signification et rôle dans le projet |
+|---|---|
+| **DGSCGC** | Direction générale de la sécurité civile et de la gestion des crises (ministère de l'Intérieur). Publie les statistiques d'interventions des SIS utilisées ici. |
+| **SIS** | Service d'incendie et de secours (le SDIS 77 est le SIS de Seine-et-Marne). Dans les fichiers DGSCGC, « SIS » désigne le service d'un département. |
+| **BSPP** | Brigade de sapeurs-pompiers de Paris (apparaît comme ligne à part dans les classements). |
+| **CASDIS** | Conseil d'administration du SDIS : instance qui vote le budget et arbitre le dispositif. |
+| **CODIS** | Centre opérationnel départemental d'incendie et de secours : reçoit les alertes et engage les moyens. |
+| **CIS** | Centre d'incendie et de secours (une caserne). |
+| **SPP / SPV** | Sapeur-pompier professionnel / volontaire. |
+| **NexSIS 18-112** | Système d'information et de commandement unifié des SIS (gestion des appels et des interventions). |
+| **SAMU** | Service d'aide médicale urgente (centre 15) ; partenaire du « Hub Santé » avec NexSIS. |
+| **ONF** | Office national des forêts ; partenaire de Météo-France pour la Météo des forêts. |
+| **DDT** | Direction départementale des territoires. |
+| **INSEE / IGN / Météo-France** | Producteurs du code officiel des communes, de la BD Forêt et de la BDIFF (opérée par l'IGN pour le ministère de l'Agriculture), et de la Météo des forêts. |
+
+## Compléments — Moyens et organisation des secours
+
+| Terme | Définition |
+|---|---|
+| **CCF** | Camion-citerne feux de forêt. |
+| **CCFMUHP / CCFU-HP** | Camion-citerne feux de forêt multi-usage à haute pression, utilisable aussi en feu urbain (solution I6 du catalogue). |
+| **GIFF** | Groupe d'intervention feux de forêt. |
+| **FDF** | Feux de forêt (qualification des pompiers formés). |
+| **DFCI** | Défense des forêts contre l'incendie : pistes, points d'eau, débroussaillement. |
+| **OLD** | Obligations légales de débroussaillement. |
+| **PEI / DECI** | Point d'eau incendie / défense extérieure contre l'incendie (ensemble des points d'eau). |
+| **SDACR** | Schéma départemental d'analyse et de couverture des risques. |
+| **Astreinte / mobilisation à vide** | Personnel et engins tenus disponibles même sans feu ce jour-là : c'est le coût d'une fausse alerte. |
+| **Dispositif renforcé** | Mobilisation supplémentaire de moyens déclenchée à partir d'un seuil de la Météo des forêts. Contenu exact **[à vérifier avec le SDIS]**. |
+| **Options de dispositif (A, B, C)** | Scénarios de garde comparés. Dans les derniers documents, l'option B est une garde de 24 h uniforme et l'option C une garde de 12 h à 20 h. L'option A n'est pas définie dans les documents lus **[à confirmer dans `kpi/07_decisions.md`]**. |
+
+## Compléments — Données d'interventions (DGSCGC / SIS 2020–2024)
+
+| Terme | Définition et précautions |
+|---|---|
+| **Interventions SIS (DGSCGC)** | Statistiques **annuelles par département** du nombre d'interventions par catégorie, publiées par le ministère de l'Intérieur (2020 à 2024). Ce ne sont **pas** des interventions détaillées : pas d'horodatage, ni de délai d'arrivée, ni d'engins engagés. |
+| **SUAP** | Secours et soins d'urgence aux personnes : secours à personne. Part de 84,01 % de l'activité du SDIS 77 sur 2020-2024. |
+| **Carence ambulancière** | Intervention des pompiers en l'absence d'ambulance privée disponible (77 645 sur 2020-2024, soit 14,08 %). |
+| **Feux de végétations (SIS)** | Interventions des pompiers sur des feux de végétation, toutes surfaces confondues : 2 518 sur 2020-2024. |
+| **Feux de locaux agricoles** | Catégorie distincte de feux, comptée à part (98 sur 2020-2024). |
+| **Fausses alertes / piquets de sécurité** | Catégories du fichier DGSCGC. Le SDIS 77 déclare 0 sur 5 ans (codification locale différente des autres SDIS) : **ne pas comparer telles quelles**. |
+| **Effet iceberg / ratio SIS ÷ BDIFF** | Rapport entre feux de végétations des SIS et feux de forêt de la BDIFF : ×16,35 sur 2020-2024, soit 154 feux BDIFF face à 2 518. La BDIFF ne couvre donc qu'environ 6 % des feux de végétation traités. |
+| **SIS-01 / SIS-02** | Indicateurs d'interventions du projet : SIS-01 = iceberg (ci-dessus), SIS-02 = part du SUAP et carences. |
+| **Périmètre A / Périmètre B** | **A** : 2020-2024, avec interventions SIS. **B** : 2025-2026, sans interventions (publication en retard de 12 à 19 mois). Les deux ne sont jamais mélangés dans un même ratio. |
+| **Corruption d'encodage** | Fichiers DGSCGC 2022 et 2024 aux accents et séparateurs de milliers abîmés ; corrigés dans `prepare_interventions_sis.py`. |
+
+## Compléments — Feu, cause et mesure
+
+| Terme | Définition et précautions |
+|---|---|
+| **Feu de forêt** | Feu qui se développe sans contrôle dans un milieu végétalisé. La BDIFF ne fixe pas de surface minimale dans son interface ; elle classe les surfaces par type de terrain (forêt, autres terres boisées, non boisées). Critère retenu par le projet : **feu de type F**. |
+| **Forêt (définition BDIFF)** | Couvert arboré supérieur à 10 %, d'un seul tenant de plus de 0,5 ha, largeur supérieure à 20 m. |
+| **Nature / cause** | Involontaire (particulier), involontaire (travaux), malveillance, ou **vide** (fréquent). Toute analyse de cause affiche la part de causes connues. |
+| **Précision de la donnée** | Colonne BDIFF au sens exact **[à vérifier]** ; valeurs vides, « partielle » ou « non valide ». Les lignes sont gardées et signalées. |
+| **Éclosion** | Moment et lieu où un feu démarre ; la BDIFF fournit la date et l'heure de la première alerte. |
+| **Taux de boisement** | Part du territoire couverte par la forêt. |
+| **Unité des surfaces** | Interface BDIFF en **hectares** ; export CSV en **m²** (colonnes « Surface parcourue (m2) » et « Surface forêt (m2) »), converti en ha par le pipeline. |
+
+## Compléments — Météo des forêts et seuils
+
+| Terme | Définition |
+|---|---|
+| **Niveaux de la Météo des forêts** | 1 vert (faible), 2 jaune (modéré), 3 orange (élevé), 4 rouge (très élevé), par département. |
+| **J+1 / J+2** | Carte publiée à 17 h pour le lendemain et le surlendemain. Le projet utilise J+1. |
+| **Saison des feux** | Période de production de la Météo des forêts : début juin à fin septembre (octobre dans certains fichiers). |
+| **Archives de la Météo des forêts** | Disponibles sur data.gouv depuis le 3 juin 2024 (service lancé en juin 2023). |
+
+## Compléments — Données, qualité et RGPD
+
+| Terme | Définition |
+|---|---|
+| **Doublon exact / proche** | Exact : même code INSEE, même date et même heure de première alerte (on garde une ligne). Proche : même commune, même jour, heures différentes (on garde et on signale). |
+| **Commune nouvelle / table de passage** | Commune issue d'une fusion, avec un nouveau code ; la table de passage de l'INSEE relie ancien et nouveau code. |
+| **Normalisation** | Rapporter un nombre à une taille (feux pour 1 000 ha boisés). |
+| **Parquet** | Format de fichier en colonnes, compressé, utilisé pour les couches de données du pipeline. |
+| **Bronze / Silver / Gold** | Étapes du pipeline : données brutes, nettoyées, prêtes pour l'analyse (Gold déjà défini). |
+| **Rapport qualité (JSON)** | Fichiers `rapport_qualite.json` et `rapport_qualite_sis.json` : comptes et anomalies produits par le pipeline à chaque exécution. |
+| **RGPD** | Règlement général sur la protection des données. |
+| **Donnée personnelle** | Information qui permet d'identifier une personne (nom, adresse précise, victime). |
+| **Minimisation / pseudonymisation / anonymisation** | Ne collecter que le nécessaire ; remplacer les éléments identifiants ; les retirer définitivement. |
+| **Agrégation et seuil de 5 cas** | Regrouper par commune ou par jour ; aucun groupe de moins de 5 cas n'est affiché. |
+| **Dépôt Git public** | Le dépôt du projet est **public** : on n'y met ni donnée personnelle ni donnée interne du SDIS, uniquement des données ouvertes ou agrégées. |
+
 ## Divergences de définitions à signaler
 
 1. **Surface « brûlée » :** le nom interne `surface_brulee_ha` correspond à la **surface totale parcourue** du champ source BDIFF ; ne pas l'utiliser comme synonyme de forêt touchée. K03 se base sur le champ `surface_foret_ha` distinct.
 2. **Superficie forestière :** la formation végétale IGN retenue comme « boisée » dépend de codes de classes et de son millésime ; le référentiel n'est pas nécessairement la forêt présente au jour du feu.
 3. **Vigilance météo :** les niveaux jaune/orange constituent des catégories officielles de danger, tandis que le « seuil d'alerte » S3 est un seuil statistique d'évolution d'un indicateur lié à une décision.
-4. **Fenêtres de données :** le rapport élargi 2019–2025 et les archives météo incluant 2026 ne remplacent pas automatiquement le périmètre principal 2021–2025 ni la fenêtre météo appariable 2024–2025.
+4. **Fenêtres de données :** plusieurs périmètres coexistent et ne se remplacent pas : socle 2020–2024 avec interventions SIS (périmètre A), série académique 2021–2025, série BDIFF continue 2020–2025 et EDA élargie 2019–2025. La météo 2024–2026 ne s'apparie avec la BDIFF que jusqu'en 2025, la BDIFF 2026 n'étant pas publiée (voir le tableau ci-dessous).
 5. **Niveau de décision :** la priorisation analytique des communes propose des territoires à **examiner** ; elle ne vaut pas ordre opérationnel de mobilisation.
+
+### Périmètres de données (chiffres des documents de l'équipe, 10 décembre 2026)
+
+| Période | Feux BDIFF (type F) | Communes | Usage |
+|---|---:|---:|---|
+| 2020–2024 | 154 | 47 | Socle avec interventions SIS (périmètre A) |
+| 2021–2025 | 147 | 46 | Série académique S3 (K06, P02, P03) |
+| 2020–2025 | 209 | 64 | Série BDIFF continue depuis 2020 |
+| 2019–2025 | 221 | 64 | EDA élargie |
 
 **Références :** `01_diagnostic_objectifs.md`, `02_fiches_indicateurs.md`, `04_attribution.md`, `05_classement_objectifs.md`, `06_roi_previsionnel.md`, `calculs/resultats_s3.json`, documents sources et dictionnaires du pipeline. Les définitions métier sont à faire valider par l'équipe et le SDIS lorsqu'une utilisation réelle est envisagée.
