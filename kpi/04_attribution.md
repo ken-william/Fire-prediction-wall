@@ -1,0 +1,81 @@
+# SDIS 77 — Plan d'attribution de la recommandation (S3)
+
+**Cours :** Définition des KPI — HETIC MD5, Marine Prost (2026–2027)  
+**Responsabilité :** Data Analytics, KPI & BI — Linda MAKAMTA  
+**Version :** 10 décembre 2026 — protocole proposé, non déployé ni validé par le SDIS 77.  
+**Documents liés :** `kpi/01_diagnostic_objectifs.md`, `kpi/02_fiches_indicateurs.md`, `kpi/calculs/resultats_s3.json`.
+
+## 1. Action, effet recherché, indicateur, référence et bruit
+
+**Action évaluée :** utiliser les fiches territoriales et le dashboard Streamlit pour préparer un diagnostic communal du SDIS 77, au lieu de la méthode de compilation manuelle actuelle (à décrire lors du pilote).
+
+**Objectif associé :** O4 — tester la valeur d'usage du dashboard avant toute généralisation. **Indicateur principal :** P04, temps médian de préparation d'une fiche conforme, en minutes. **Garde-fou :** G01, part des fiches rejetées ou nécessitant correction lors d'un contrôle indépendant ; compléter par le nombre de corrections et la présence des informations obligatoires (P01).
+
+**Variation attendue :** réduction du temps de préparation à qualité au moins équivalente. **Amplitude attendue : hypothèse non chiffrée** ; elle devra être fixée avant le pilote à partir d'une référence mesurée et d'un coût d'utilisation estimé. Ne pas annoncer un pourcentage de gain aujourd'hui.
+
+**Référence :** temps médian observé avec la méthode manuelle, sur des dossiers de difficulté comparable. **Statut : non mesuré**. **Bruit : non estimable** à ce jour, faute de mesures répétées homogènes et de prise en compte des différences entre agents/dossiers.
+
+**Données déjà calculées, qui ne mesurent pas l'effet du dashboard :** 147 feux et 46 communes sur 2021–2025 ; P02 = 46/46 communes comparables sur deux métriques ; P03 = 30/56 jours avec feu appariables à la météo de 2024–2025, soit 53,57 %. Sources : fichier versionné `kpi/calculs/resultats_s3.json`, produit sur les tables Gold locales. Aucune de ces valeurs ne prouve un gain de temps ni une prévention effective d'incendie.
+
+## 2. Pourquoi un changement de P04 ne prouverait pas automatiquement un effet
+
+| Explication possible | Ce qu'on observerait si elle était vraie | Comment vérifier |
+|---|---|---|
+| Le dashboard accélère la production de fiches | Pour des dossiers comparables, le même testeur termine plus vite avec le dashboard, sans augmentation des rejets | Comparaison croisée et chronométrée des deux méthodes ; contrôle de qualité indépendant |
+| Les testeurs apprennent pendant les essais | Les dernières fiches sont plus rapides quelle que soit la méthode | Alterner l'ordre des méthodes, prévoir une prise en main standard, conserver l'ordre d'exécution |
+| Les communes ne demandent pas le même travail | Les dossiers simples sont plus rapides, indépendamment de l'outil | Apparier les dossiers selon volume de feux, qualité des données, nombre de sources et complexité géographique |
+| Les données ou la définition des fiches ont changé | Un écart apparaît en même temps qu'un changement de version, de période ou de champs | Figer le jeu de données, la version du code et la grille de conformité durant le test ; journaliser les écarts |
+| Une différence relève du hasard ou du bruit | L'écart varie selon les testeurs ou disparaît sur des répétitions | Répéter les essais, publier dispersion/intervalle d'incertitude et effectifs ; ne pas conclure sur un cas isolé |
+| Le temps baisse au prix d'une qualité moindre | P04 baisse mais G01 ou le nombre de corrections augmente | Relire les livrables sans connaître la méthode utilisée |
+
+## 3. Point de comparaison et test de comparabilité
+
+**Unité d'observation :** une fiche de diagnostic pour une commune, produite par une personne selon une méthode et sur une version de données figée.
+
+**Comparaison proposée :** méthode manuelle (groupe témoin) versus dashboard (groupe testé). Prévoir, si possible, les mêmes personnes avec les deux méthodes, sur des dossiers appariés, et alterner l'ordre d'utilisation : groupe A manuel puis dashboard ; groupe B dashboard puis manuel. Une même fiche ne doit pas être simplement refaite de mémoire après le premier essai.
+
+**Test préalable de comparabilité :** décrire et comparer nombre d'événements historiques, surface boisée, présence de valeurs manquantes, volume des éléments à vérifier, et expérience des testeurs. Documenter les écarts restants. Si les dossiers ne sont pas suffisamment comparables, ne pas interpréter la différence comme un effet causal établi.
+
+**Limite actuelle :** aucune mesure de la méthode manuelle et aucune répartition test/témoin ne sont présentes dans les tables Gold ; le plan reste prospectif. Il n'est pas affirmé que des agents du SDIS ont réalisé l'essai.
+
+## 4. Données à recueillir et calcul
+
+Créer un journal d'essai avec au minimum :
+
+| Champ | Définition / contrôle |
+|---|---|
+| `essai_id`, `fiche_id`, `code_insee` | Identifiants uniques de la tâche et de la commune |
+| `testeur_id`, `experience` | Tester l'effet de l'expérience, avec identifiants pseudonymisés |
+| `methode` | `manuel` ou `dashboard` |
+| `ordre_passage`, `version_donnees`, `version_outil` | Détecter apprentissage et changements de périmètre |
+| `debut`, `fin`, `duree_min` | Horodatages et durée positive, pauses traitées selon règle préalablement fixée |
+| `fiche_conforme`, `nb_corrections`, `motif_rejet` | Vérification indépendante de la qualité |
+| `niveau_complexite`, `commentaires` | Critères documentés avant la mesure |
+
+**Calcul P04 :** médiane des `duree_min` parmi les fiches évaluées selon une règle identique de conformité et de gestion des rejets. Publier aussi les médianes de **toutes** les tentatives et les durées des reprises, afin de ne pas cacher le coût des erreurs.
+
+**Différence descriptive :** `médiane_minutes_dashboard - médiane_minutes_manuel` ; une différence négative signifie un temps moindre sous dashboard. Pour des tâches appariées, calculer en complément les différences par paire et leur médiane. Ne pas sommer des médianes comme des heures réellement économisées.
+
+**Contrôle de qualité G01 :** `100 × fiches rejetées / fiches soumises`, pour chaque méthode, avec mêmes critères de validation.
+
+## 5. Règle de lecture fixée avant l'observation
+
+- **Condition nécessaire de bénéfice opérationnel :** temps de préparation plus faible avec dashboard **et** taux de rejet non dégradé selon une marge de non-infériorité à fixer avec le responsable métier **avant** les essais.
+- **Condition de conclusion :** nombre suffisant d'essais comparables, données et méthode figées, effet cohérent dans les deux ordres de passage ; l'incertitude et la variabilité devront être documentées. Le gain minimal jugé utile sera défini avant le test au regard du coût de maintenance et de contrôle.
+- **Si la qualité se dégrade, si la comparabilité est insuffisante ou si l'incertitude est trop grande :** conclure « effet non démontré » et envisager une amélioration ou un nouveau test.
+- **Aucun seuil numérique d'efficacité ni seuil statistique n'est inventé** en l'absence de référence, de coûts et d'effectif expérimental arrêté.
+- **Décision à la fin du pilote :** poursuivre, modifier ou abandonner l'outil, sur la base de P04, G01, de l'acceptabilité et des coûts ; le ROI prévisionnel devra reprendre cette hypothèse de gain et sa vérification.
+
+## 6. Limites de l'attribution
+
+Ce plan ne permet pas de mesurer des feux évités, des hectares sauvés, un temps réel d'intervention ni des coûts de mobilisation réels. Les données BDIFF et la météo décrivent l'historique, pas l'effet du dashboard. L'essai décrit une amélioration éventuelle du **processus de préparation** ; il ne valide pas automatiquement une meilleure décision opérationnelle ni un effet sur la sécurité.
+
+Il faut également obtenir une validation du protocole par l'équipe et, si possible, par le SDIS ; respecter la confidentialité des données opérationnelles et des participants.
+
+## 7. Décisions et état d'avancement
+
+- **Établi :** les résultats historiques techniques et les limitations de couverture publiés dans `kpi/calculs/resultats_s3.json`.
+- **Supposé :** le dashboard pourrait accélérer la préparation sans dégrader la qualité.
+- **Non mesuré :** référence P04, bruit P04, gain, rejets G01, coûts et acceptabilité utilisateur.
+- **À valider avant test :** critère de conformité d'une fiche, modalités de comparaison, effectif, marge qualité acceptable, gain minimal utile et règle de conclusion.
+- **Lien S4 :** chiffrer le ROI du temps potentiellement économisé comme hypothèse, avec scénarios prudent/central/optimiste, et ne pas comptabiliser un bénéfice qui n'a pas encore été démontré.
