@@ -30,10 +30,10 @@
 | D11 | Ne pas convertir les seuils météo jaune/orange en ordre de patrouille ou en coût réel : les jours de vigilance théoriques ne sont pas des jours de mobilisation observés. | **Proposé** | `02_fiches_indicateurs.md`, `05_classement_objectifs.md`. |
 | D12 | Comparer les fiches produites avec/sans dashboard à qualité égale avant de déclarer un gain de temps P04. | **Protocole proposé, essai non réalisé** | `04_attribution.md`. |
 | D-S4-01 | Classement provisoire : **O1 rang 1, O2 rang 2, O3 rang 3 ; O4 reporté** en raison de l'absence de baseline P04 et de coût réel. | **Proposé** | `05_classement_objectifs.md` ; validation équipe attendue. |
-| D-S4-02 | Chiffrer le ROI du **contrôle homogène des fiches (O1)**, et non une promesse de diminution des incendies. | **Proposé** | `05_classement_objectifs.md`, `06_roi_previsionnel.md`. |
-| D-S4-03 | Horizon du ROI : **3 ans** ; volume annuel, coût horaire, effort initial/récurrent et gains **purement hypothétiques**. | **Hypothèse pédagogique** | Hypothèses complètes et scénarios dans `06_roi_previsionnel.md`. |
-| D-S4-04 | Mesurer **H01**, heures de reprise évitées, P01 et G01 avant toute affirmation de bénéfice ; compléter l'attribution spécifiquement pour **O1**, distincte de O4/P04. | **À mettre en œuvre / non mesuré** | `06_roi_previsionnel.md`, `04_attribution.md`. |
-| D-S4-05 | Ne pas monétiser des feux évités, hectares sauvés ni moyens opérationnels non mobilisés faute de données et de méthode d'attribution. | **Proposé** | `06_roi_previsionnel.md`. |
+| D-S4-05 | Chiffrer le ROI du **contrôle homogène des fiches (O1)**, et non une promesse de diminution des incendies. | **Proposé** | `05_classement_objectifs.md`, `06_roi_previsionnel.md`. |
+| D-S4-06 | Horizon du ROI : **3 ans** ; volume annuel, coût horaire, effort initial/récurrent et gains **purement hypothétiques**. | **Hypothèse pédagogique** | Hypothèses complètes et scénarios dans `06_roi_previsionnel.md`. |
+| D-S4-07 | Mesurer **H01**, heures de reprise évitées, P01 et G01 avant toute affirmation de bénéfice ; compléter l'attribution spécifiquement pour **O1**, distincte de O4/P04. | **À mettre en œuvre / non mesuré** | `06_roi_previsionnel.md`, `04_attribution.md`. |
+| D-S4-08 | Ne pas monétiser des feux évités, hectares sauvés ni moyens opérationnels non mobilisés faute de données et de méthode d'attribution. | **Proposé** | `06_roi_previsionnel.md`. |
 
 ## Changements, hypothèses abandonnées ou reportées
 

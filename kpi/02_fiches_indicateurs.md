@@ -205,7 +205,7 @@ Conformément à la consigne de S3, **ne pas inventer de seuil d'alerte** : la r
 
 ### Complément S3 — référence, bruit et seuils (résultats reproductibles)
 
-**Méthode et traçabilité.** Les mesures ci-dessous sont produites par `kpi/calculs/calculs_kpi.py` depuis les tables Gold locales `fact_incendies.csv`, `dim_commune_foret.csv` et `fact_meteo_danger.csv`. Le résultat daté de l'exécution est `kpi/calculs/resultats_s3.json`. La fenêtre principale reste **2021–2025** ; pour la météo, la fenêtre commune est **2024–2025**. Les données de 2026 ne sont pas incluses dans les matrices météo/feu. Les résultats du JSON ne sont pas considérés comme mesurés tant que le script n'a pas été exécuté sur les tables Gold effectives du groupe.
+**Méthode et traçabilité.** Les mesures ci-dessous sont produites par `kpi/calculs/calculs_kpi.py` depuis les tables Gold locales `fact_incendies.csv`, `dim_commune_foret.csv` et `fact_meteo_danger.csv`. Le résultat daté de l'exécution est `kpi/calculs/resultats_s3.json`. La fenêtre principale reste **2021–2025** ; pour la météo, la fenêtre commune est **2024–2025**. Les données de 2026 ne sont pas incluses dans les matrices météo/feu. Le script a été exécuté sur les tables Gold locales le 10/12/2026 ; les résultats calculés sont consignés dans kpi/calculs/resultats_s3.json. Leur reproductibilité sur une autre machine nécessite les mêmes extractions sources et versions du pipeline ; ils ne constituent pas une validation métier par le SDIS 77.
 
 | Indicateur | Référence choisie et statut | Bruit / tendance | Seuil d'alerte et décision |
 |---|---|---|---|
