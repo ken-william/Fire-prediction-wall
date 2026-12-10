@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-12-09T10:40:43.374892+00:00",
+  "input_files": {
+    "incendies": "data/raw/incendies.csv",
+    "foret": "data/raw/foret_communes.csv",
+    "meteo": "data/raw/meteo.csv"
+  },
+  "incendies_brut": 221,
+  "incendies_heures_alerte_manquantes": 0,
+  "incendies_ids_vides": 0,
+  "incendies_ids_dupliques": 0,
+  "incendies_sans_surface": 0,
+  "incendies_sans_surface_foret": 0,
+  "incendies_dates_invalides": 0,
+  "incendies_codes_invalides": 0,
+  "incendies_77": 221,
+  "foret_brut": 507,
+  "foret_communes_77": 507,
+  "meteo_brut": 371,
+  "meteo_jours_77": 371,
+  "meteo_dates_invalides": 0,
+  "meteo_niveaux_invalides": 0,
+  "communes_incendies_sans_foret": [],
+  "k03_indisponibles": 0,
+  "jours_avec_feu_sans_meteo": 153
+}
