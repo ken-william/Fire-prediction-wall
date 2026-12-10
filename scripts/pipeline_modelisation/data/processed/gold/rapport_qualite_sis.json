@@ -1,0 +1,28 @@
+{
+  "timestamp_utc": "2026-12-10T15:42:59.160875+00:00",
+  "source": "DGSCGC / Ministere de l'Interieur — Interventions SIS 2020-2024",
+  "perimetre_avec_interventions": "2020-2024",
+  "perimetre_extension_sans_interventions": "2025-2026",
+  "exclu_perimetre_principal": "2019 (12 feux BDIFF, hors fenetre SIS 2020-2024)",
+  "sdis77_2020_2024": {
+    "total_interventions": 551641,
+    "secours_a_personne": 463425,
+    "part_suap_pct": 84.01,
+    "carences_ambulancieres": 77645,
+    "part_carences_pct": 14.08,
+    "incendies_total": 26084,
+    "feux_vegetations": 2518,
+    "feux_locaux_agricoles": 98,
+    "bdiff_feux_2020_2024": 154,
+    "bdiff_surface_ha_2020_2024": 45.2918,
+    "ratio_sis_veg_sur_bdiff": 16.35,
+    "part_bdiff_dans_veg_pct": 6.12,
+    "pearson_r_veg_vs_bdiff_feux": 0.9231,
+    "pearson_r_veg_vs_bdiff_ha": 0.9524
+  },
+  "anomalies_qualite": [
+    "interventions-SIS-2022.parquet: colonnes corrompues (mojibake cp1250/utf8) + '?' dans separateurs de milliers",
+    "interventions-SIS-2024.parquet: colonnes corrompues (mojibake cp1250/utf8) + '?' dans separateurs de milliers",
+    "SDIS 77 declare 0 fausses alertes et 0 piquets de securite sur 2020-2024 (codification locale differente du 78/91)."
+  ]
+}
