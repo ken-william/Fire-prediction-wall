@@ -1,0 +1,6 @@
+﻿annee,total_interventions,incendies_total,feux_vegetations,secours_a_personne,carences_ambulancieres,k_sis_01_interventions,k_sis_02_evolution_pct,k_sis_03_part_incendies_pct,k_sis_04_part_vegetation_pct,k_sis_05_part_suap_pct,k_sis_06_part_carences_pct,k_sis_07_interventions_jour,bdiff_feux,k_sis_08_ratio_sis_bdiff
+2020,106571,5806,852,89490,18372,106571,,5.45,14.67,83.97,17.24,291.18,62,13.74
+2021,116228,4807,348,98994,22363,116228,9.06,4.14,7.24,85.17,19.24,318.43,29,12.0
+2022,117994,5462,662,100411,17971,117994,1.52,4.63,12.12,85.1,15.23,323.27,35,18.91
+2023,104183,5274,431,86822,9907,104183,-11.7,5.06,8.17,83.34,9.51,285.43,18,23.94
+2024,106665,4735,225,87708,9032,106665,2.38,4.44,4.75,82.23,8.47,291.43,10,22.5
