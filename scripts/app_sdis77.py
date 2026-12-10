@@ -39,6 +39,7 @@ SOURCES = {
     "seuils": GOLD / "kpi_seuils.csv",
     "sis_fr": GOLD / "fact_interventions_sis_france_2020_2024.csv",
     "sis_77": GOLD / "fact_interventions_sis_77_2020_2024.csv",
+    "kpi_sis": GOLD / "kpi_interventions_sis_77_2020_2024.csv",
     "cross_77": GOLD / "fact_croisement_bdiff_sis_77_2020_2024.csv",
     "synthese": GOLD / "fact_synthese_perimetres_77_2020_2026.csv",
     "insee": DOCS / "classement-communes-insee.csv",
@@ -125,6 +126,7 @@ forests = load_csv(SOURCES["foret"]).copy()
 meteo = load_csv(SOURCES["meteo"]).copy() if SOURCES["meteo"].exists() else None
 sis_fr = load_csv(SOURCES["sis_fr"]).copy() if SOURCES["sis_fr"].exists() else pd.DataFrame()
 sis_77 = load_csv(SOURCES["sis_77"]).copy() if SOURCES["sis_77"].exists() else pd.DataFrame()
+kpi_sis_df = load_csv(SOURCES["kpi_sis"]).copy() if SOURCES["kpi_sis"].exists() else pd.DataFrame()
 cross_77 = load_csv(SOURCES["cross_77"]).copy() if SOURCES["cross_77"].exists() else pd.DataFrame()
 synthese_df = load_csv(SOURCES["synthese"]).copy() if SOURCES["synthese"].exists() else pd.DataFrame()
 insee_df = load_csv(SOURCES["insee"]).copy() if SOURCES["insee"].exists() else pd.DataFrame()
@@ -631,6 +633,10 @@ elif page.startswith("2 ·"):
             fig_idf.update_layout(coloraxis_showscale=False)
             chart(fig_idf, "sis-idf-bar", height=390)
 
+        if not kpi_sis_df.empty:
+            st.markdown("#### Tableau officiel des 8 KPIs Interventions SIS 77 (`kpi_interventions_sis_77_2020_2024.csv`)")
+            st.dataframe(kpi_sis_df[kpi_sis_df["annee"].isin(yr_sis)], hide_index=True, width="stretch")
+
 # ---------------------------------------------------------------------------
 # 3. EVOLUTION TEMPORELLE, SAISONS & HEATMAPS (Diagrammes Linda V3 + enrichis)
 # ---------------------------------------------------------------------------
@@ -864,6 +870,9 @@ elif page.startswith("6 ·"):
     if not synthese_df.empty:
         st.markdown("#### Tableau chronologique 2020–2026 (separation stricte SIS disponible / indisponible)")
         st.dataframe(synthese_df[["annee", "perimetre", "sis_disponible", "total_interventions", "part_suap_pct", "feux_vegetations", "bdiff_feux", "bdiff_surface_ha", "ratio_sis_veg_sur_bdiff"]], hide_index=True, width="stretch")
+    if not kpi_sis_df.empty:
+        st.markdown("#### Detail des 8 KPIs SIS 77 (`k_sis_01` a `k_sis_08`, calcul reproductible pipeline)")
+        st.dataframe(kpi_sis_df[["annee", "k_sis_01_interventions", "k_sis_02_evolution_pct", "k_sis_03_part_incendies_pct", "k_sis_04_part_vegetation_pct", "k_sis_05_part_suap_pct", "k_sis_06_part_carences_pct", "k_sis_07_interventions_jour", "k_sis_08_ratio_sis_bdiff"]], hide_index=True, width="stretch")
 
 # ---------------------------------------------------------------------------
 # 7. SIMULATEUR BUDGET, SUAP & 6 SOLUTIONS INNOVANTES
@@ -951,7 +960,7 @@ elif page.startswith("8 ·"):
     st.markdown("#### Telechargement direct des CSV Gold travailles (egalement presents apres `git pull`)")
     dl_cols = st.columns(4)
     dl_items = [
-        ("fact_interventions_sis_77_2020_2024.csv", "SIS 77 (2020–2024)"),
+        ("kpi_interventions_sis_77_2020_2024.csv", "8 KPIs SIS 77 (2020–2024)"),
         ("fact_croisement_bdiff_sis_77_2020_2024.csv", "Croisement BDIFF x SIS"),
         ("fact_interventions_sis_france_2020_2024.csv", "SIS France (107 depts)"),
         ("fact_incendies.csv", "BDIFF Incendies Gold"),
