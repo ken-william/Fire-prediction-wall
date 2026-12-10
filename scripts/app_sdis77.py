@@ -285,9 +285,17 @@ else:
 st.markdown(f"""
 <style>
   .stApp {{ background: {BG}; color: {TXT}; font-family: 'Inter', system-ui, -apple-system, sans-serif; }}
+  header[data-testid="stHeader"] {{ background: {BG} !important; border-bottom: 1px solid {BORDER}; }}
   section[data-testid="stSidebar"] {{ background: {SIDEBAR_BG}; border-right: 1px solid {BORDER}; }}
   section[data-testid="stSidebar"] * {{ color: {TXT}; }}
-  .block-container {{ padding-top: 1.1rem; padding-bottom: 2rem; max-width: 1520px; }}
+  [data-baseweb="select"] div[class*="control"],
+  [data-baseweb="select"] > div,
+  div[data-testid="stSelectbox"] > div > div,
+  div[data-testid="stMultiSelect"] > div > div {{
+    background-color: {CARD} !important; color: {TXT} !important; border-color: {BORDER} !important;
+  }}
+  [data-baseweb="select"] span, [data-baseweb="select"] input {{ color: {TXT} !important; }}
+  .block-container {{ padding-top: 3.4rem; padding-bottom: 2rem; max-width: 1520px; }}
   h1, h2, h3, h4, p, li, label {{ color: {TXT} !important; }}
   .inst-header {{
     background: {CARD}; border: 1px solid {BORDER}; border-top: 3px solid {CYAN};
@@ -326,17 +334,17 @@ st.markdown(f"""
 def chart(fig: go.Figure, key: str, height: int = 340) -> None:
     fig.update_layout(
         height=height,
-        margin=dict(l=12, r=12, t=44, b=46),
+        margin=dict(l=64, r=52, t=48, b=52),
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="rgba(0,0,0,0)",
         font=dict(family="Inter, system-ui, sans-serif", size=12, color=TXT),
         title_font=dict(size=14, color=TXT),
         hoverlabel=dict(bgcolor=CARD, font_color=TXT, bordercolor=BORDER),
-        legend=dict(orientation="h", yanchor="top", y=-0.16, x=0, font=dict(color=MUTED, size=11)),
+        legend=dict(orientation="h", yanchor="top", y=-0.18, x=0, font=dict(color=MUTED, size=11)),
     )
-    fig.update_xaxes(showgrid=False, zeroline=False, color=MUTED)
-    fig.update_yaxes(gridcolor=GRID, zeroline=False, color=MUTED)
-    st.plotly_chart(fig, use_container_width=True, key=key, config={"displaylogo": False})
+    fig.update_xaxes(showgrid=False, zeroline=False, automargin=True, color=MUTED, tickfont=dict(color=MUTED), title_font=dict(color=MUTED))
+    fig.update_yaxes(gridcolor=GRID, zeroline=False, automargin=True, color=MUTED, tickfont=dict(color=MUTED), title_font=dict(color=MUTED))
+    st.plotly_chart(fig, use_container_width=True, key=key, theme=None, config={"displaylogo": False})
 
 
 def kpi_box(label: str, val: str, sub: str, accent: str = MUTED) -> str:
@@ -513,16 +521,17 @@ elif page.startswith("2 ·"):
             fig_ice = make_subplots(specs=[[{"secondary_y": True}]])
             fig_ice.add_trace(go.Bar(
                 x=cr_f["annee"], y=cr_f["feux_vegetations"], name="Feux vegetations SIS (tous)",
-                marker_color=CYAN, text=cr_f["feux_vegetations"], textposition="outside",
+                marker_color=CYAN, text=cr_f["feux_vegetations"], textposition="inside",
+                insidetextanchor="middle", textfont=dict(color="#070B14", size=12),
             ), secondary_y=False)
             fig_ice.add_trace(go.Scatter(
                 x=cr_f["annee"], y=cr_f["bdiff_feux"], name="Feux foret BDIFF (type F)",
                 mode="lines+markers+text", line=dict(color=RED, width=3), marker=dict(size=9),
-                text=cr_f["bdiff_feux"], textposition="top center",
+                text=cr_f["bdiff_feux"], textposition="top center", textfont=dict(color=RED, size=12),
             ), secondary_y=True)
             fig_ice.update_layout(title="Effet Iceberg (2020–2024) : Feux de vegetations SIS vs BDIFF foret")
-            fig_ice.update_yaxes(title_text="Interventions SIS (vegetations)", secondary_y=False)
-            fig_ice.update_yaxes(title_text="Feux BDIFF (foret type F)", secondary_y=True)
+            fig_ice.update_yaxes(title_text="Interventions SIS (vegetations)", range=[0, 1000], dtick=200, secondary_y=False)
+            fig_ice.update_yaxes(title_text="Feux BDIFF (foret type F)", range=[0, 75], dtick=15, showgrid=False, secondary_y=True)
             chart(fig_ice, "sis-iceberg", height=370)
         with b:
             # Hierarchical Treemap of SDIS 77 Activity
@@ -572,8 +581,8 @@ elif page.startswith("2 ·"):
             fig_car.add_trace(go.Bar(x=s77_f["annee"], y=s77_f["carences_ambulancieres"], name="Carences ambulancieres", marker_color=CORAL), secondary_y=False)
             fig_car.add_trace(go.Scatter(x=s77_f["annee"], y=s77_f["part_suap_pct"], name="Part SUAP (%)", mode="lines+markers", line=dict(color=BLUE, width=3)), secondary_y=True)
             fig_car.update_layout(title="Dynamique SUAP & Carences ambulancieres (2020–2024)")
-            fig_car.update_yaxes(title_text="Carences (volume)", secondary_y=False)
-            fig_car.update_yaxes(title_text="Part SUAP (%)", secondary_y=True)
+            fig_car.update_yaxes(title_text="Carences (volume)", range=[0, 26000], secondary_y=False)
+            fig_car.update_yaxes(title_text="Part SUAP (%)", range=[78, 88], dtick=2, showgrid=False, secondary_y=True)
             chart(fig_car, "sis-suap-car", height=340)
 
         st.divider()
