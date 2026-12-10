@@ -1,0 +1,78 @@
+{
+  "genere_utc": "2026-12-10T13:46:10.422460+00:00",
+  "sources": {
+    "incendies": "C:\\Users\\sorel\\Desktop\\Projet1\\Fire-prediction-wall\\scripts\\pipeline_modelisation\\data\\processed\\gold\\fact_incendies.csv",
+    "foret": "C:\\Users\\sorel\\Desktop\\Projet1\\Fire-prediction-wall\\scripts\\pipeline_modelisation\\data\\processed\\gold\\dim_commune_foret.csv",
+    "meteo": "C:\\Users\\sorel\\Desktop\\Projet1\\Fire-prediction-wall\\scripts\\pipeline_modelisation\\data\\processed\\gold\\fact_meteo_danger.csv"
+  },
+  "periode_feux": "2021-2025",
+  "periode_meteo": "2024-2025",
+  "k01_total": 147,
+  "k02_surface_totale_ha": 24.9238,
+  "surface_foret_ha": 18.7792,
+  "nombre_communes_avec_feu": 46,
+  "k01_par_annee": [
+    {
+      "annee": 2021,
+      "k01_feux": 29
+    },
+    {
+      "annee": 2022,
+      "k01_feux": 35
+    },
+    {
+      "annee": 2023,
+      "k01_feux": 18
+    },
+    {
+      "annee": 2024,
+      "k01_feux": 10
+    },
+    {
+      "annee": 2025,
+      "k01_feux": 55
+    }
+  ],
+  "variations_absolues_annee_a_annee": [
+    6,
+    -17,
+    -8,
+    45
+  ],
+  "variation_maximale_absolue_observee": 45,
+  "tendance_et_bruit": "non estimables de facon robuste : 5 points annuels et saisonnalite non evaluee",
+  "seuil_alerte_k01": null,
+  "justification_seuil": "non fixe : seuil exigeant reference comparable, saisonnalite et decision metier",
+  "p01_fiches_controlees_pct": null,
+  "p01_raison": "aucun registre de validation des fiches dans les tables Gold",
+  "p02_communes_deux_metriques_pct": 100.0,
+  "p02_nombre_eligibles": 46,
+  "p02_denominateur": 46,
+  "p03_couverture_jours_feu_pct": 53.57,
+  "p03_jours_feu_2024_2025": 56,
+  "p03_jours_apparies": 30,
+  "p03_jours_non_apparies": 26,
+  "jours_meteo_observables_2024_2025": 240,
+  "meteo_matrices": {
+    "jaune": {
+      "vp": 6,
+      "fn": 24,
+      "fp": 16,
+      "vn": 194,
+      "k06_pct": 20.0,
+      "k07_jours_vigilance_theorique": 22
+    },
+    "orange": {
+      "vp": 0,
+      "fn": 30,
+      "fp": 1,
+      "vn": 209,
+      "k06_pct": 0.0,
+      "k07_jours_vigilance_theorique": 1
+    }
+  },
+  "p04_temps_median_min": null,
+  "p04_raison": "pas de journal d'essai avant/apres disponible",
+  "k03_communes_sans_ratio": 0,
+  "k03_valeurs_inferables": 46
+}
