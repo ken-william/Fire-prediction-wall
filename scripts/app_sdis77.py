@@ -165,7 +165,12 @@ if not wui_df.empty:
     terr = terr.merge(wui_df[[c for c in keep if c in wui_df.columns]].drop_duplicates("code_insee"), on="code_insee", how="left")
 
 terr["nom_officiel"] = terr.get("nom_officiel", terr["code_insee"]).fillna(terr.get("commune", terr["code_insee"])).fillna(terr["code_insee"]).astype(str)
-terr["massif_classe_2026"] = terr.get("massif_classe_2026", False).astype(str).str.lower().eq("true")
+if "massif_classe_2026" in terr.columns:
+    terr["massif_classe_2026"] = (
+        terr["massif_classe_2026"].astype(str).str.lower().eq("true")
+    )
+else:
+    terr["massif_classe_2026"] = False
 for c in ["population_municipale_2023", "nb_residentiels", "nb_batiments"] + [f"nb_residentiels_proches_{d}m" for d in [50, 100, 200]] + [f"part_residentiels_{d}m_pct" for d in [50, 100, 200]]:
     if c in terr.columns:
         terr[c] = pd.to_numeric(terr[c], errors="coerce")
@@ -175,7 +180,7 @@ for c in ["population_municipale_2023", "nb_residentiels", "nb_batiments"] + [f"
 # ---------------------------------------------------------------------------
 with st.sidebar:
     st.markdown("### SDIS 77 · Pilotage 2027")
-    theme_mode = st.radio("Apparence", ["Mode Nuit", "Mode Jour"], index=0, horizontal=True)
+    theme_mode = st.radio("Apparence", ["Mode Nuit", "Mode Jour"], index=1, horizontal=True)
     st.divider()
     page = st.radio(
         "Vue analytique",
@@ -238,17 +243,17 @@ with st.sidebar:
 # ---------------------------------------------------------------------------
 IS_LIGHT = theme_mode == "Mode Jour"
 if IS_LIGHT:
-    BG = "#F8FAFC"
-    SIDEBAR_BG = "#FFFFFF"
+    BG = "#F4F7FA"
+    SIDEBAR_BG = "#E3EBF3"
     CARD = "#FFFFFF"
     SUB_BG = "#F1F5F9"
     BORDER = "#E2E8F0"
     GRID = "#E2E8F0"
-    TXT = "#0F172A"
+    TXT = "#1F2937"
     MUTED = "#475569"
     TAG_BG = "#F1F5F9"
     TAG_BORDER = "#CBD5E1"
-    BLUE = "#2563EB"
+    BLUE = "#2378C8"
     CYAN = "#0891B2"
     EMERALD = "#059669"
     AMBER = "#D97706"
@@ -344,7 +349,7 @@ def chart(fig: go.Figure, key: str, height: int = 340) -> None:
     )
     fig.update_xaxes(showgrid=False, zeroline=False, automargin=True, color=MUTED, tickfont=dict(color=MUTED), title_font=dict(color=MUTED))
     fig.update_yaxes(gridcolor=GRID, zeroline=False, automargin=True, color=MUTED, tickfont=dict(color=MUTED), title_font=dict(color=MUTED))
-    st.plotly_chart(fig, use_container_width=True, key=key, theme=None, config={"displaylogo": False})
+    st.plotly_chart(fig, width="stretch", key=key, theme=None, config={"displaylogo": False})
 
 
 def kpi_box(label: str, val: str, sub: str, accent: str = MUTED) -> str:
@@ -768,10 +773,18 @@ elif page.startswith("4 ·"):
         fig_wb.update_layout(coloraxis_showscale=False)
         chart(fig_wb, "wui-top15", height=390)
 
-    tbl = view_terr[view_terr["nb_feux"] > 0][
-        ["nom_officiel", "code_insee", "nb_feux", "surface_foret_ha", "k03_filtre", "annees_actives", "massif_classe_2026", "population_municipale_2023", "pct_residentiel"]
-    ].sort_values("nb_feux", ascending=False)
-    st.dataframe(tbl, hide_index=True, use_container_width=True)
+    colonnes_tableau = [
+        "nom_officiel", "code_insee", "nb_feux",
+        "surface_foret_ha", "k03_filtre", "annees_actives",
+        "massif_classe_2026", "population_municipale_2023",
+        "pct_residentiel",
+    ]
+    tbl = (
+        view_terr.loc[view_terr["nb_feux"] > 0]
+        .reindex(columns=colonnes_tableau)
+        .sort_values("nb_feux", ascending=False)
+    )
+    st.dataframe(tbl, hide_index=True, width="stretch")
 
 # ---------------------------------------------------------------------------
 # 5. METEO DES FORETS & EXTENSION 2025-2026 (SANS SIS)
@@ -821,7 +834,7 @@ elif page.startswith("5 ·"):
             vp, fp, fn, vn = int((sig & f_col).sum()), int((sig & ~f_col).sum()), int((~sig & f_col).sum()), int((~sig & ~f_col).sum())
             rows.append({"Seuil": lbl_t, "Jours": len(obs), "VP": vp, "FP": fp, "FN": fn, "VN": vn,
                          "K06 Sensibilite saison (%)": round(100 * vp / (vp + fn), 1) if (vp + fn) else 0.0, "K07 Jours signal": vp + fp})
-        st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True)
+        st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
 
 # ---------------------------------------------------------------------------
 # 6. KPIs RACER & RESULTATS S3
@@ -846,11 +859,11 @@ elif page.startswith("6 ·"):
         {"Code": "K09", "Indicateur": "Contenus < 1 ha (proxy TCI_10)", "2020-2024 (AVEC SIS)": "90,91 %", "2021-2025 (S3)": "92,82 % (2020–25)", "Cible / Garde-fou": ">= 95 % (contre-audit satellite FIRMS/EFFIS)"},
         {"Code": "P01-P04", "Indicateur": "Qualite fiches & temps (Linda S3/S4)", "2020-2024 (AVEC SIS)": "P02=100 % · P03=53,6 %", "2021-2025 (S3)": "P01/P04 = null", "Cible / Garde-fou": "Mesurer H01/G01/P04 avant deploiment O4"},
     ])
-    st.dataframe(kpi_table, hide_index=True, use_container_width=True)
+    st.dataframe(kpi_table, hide_index=True, width="stretch")
 
     if not synthese_df.empty:
         st.markdown("#### Tableau chronologique 2020–2026 (separation stricte SIS disponible / indisponible)")
-        st.dataframe(synthese_df[["annee", "perimetre", "sis_disponible", "total_interventions", "part_suap_pct", "feux_vegetations", "bdiff_feux", "bdiff_surface_ha", "ratio_sis_veg_sur_bdiff"]], hide_index=True, use_container_width=True)
+        st.dataframe(synthese_df[["annee", "perimetre", "sis_disponible", "total_interventions", "part_suap_pct", "feux_vegetations", "bdiff_feux", "bdiff_surface_ha", "ratio_sis_veg_sur_bdiff"]], hide_index=True, width="stretch")
 
 # ---------------------------------------------------------------------------
 # 7. SIMULATEUR BUDGET, SUAP & 6 SOLUTIONS INNOVANTES
@@ -912,7 +925,7 @@ elif page.startswith("7 ·"):
     fig_inn.update_xaxes(range=[70, 100])
     fig_inn.update_yaxes(range=[75, 100])
     chart(fig_inn, "innov-matrix", height=360)
-    st.dataframe(innov[["Code", "Solution", "Cible", "Zone 77", "Horizon", "Preuve"]], hide_index=True, use_container_width=True)
+    st.dataframe(innov[["Code", "Solution", "Cible", "Zone 77", "Horizon", "Preuve"]], hide_index=True, width="stretch")
 
 # ---------------------------------------------------------------------------
 # 8. QUALITE, SOURCES & TELECHARGEMENT CSV DIRECT
@@ -951,5 +964,5 @@ elif page.startswith("8 ·"):
                 data=fpath.read_bytes(),
                 file_name=fname,
                 mime="text/csv",
-                use_container_width=True,
+                width="stretch",
             )
