@@ -1,5 +1,8 @@
 # SDIS 77 — Dossier de ROI prévisionnel de l'objectif O1 (S4)
 
+> **Synchronisation du 10/12/2026 — convention analytique prioritaire.** Le perimetre BDIFF principal du projet est **2019–2025** (221 incendies, 64 communes, 52,9133 ha parcourus, 45,7175 ha forestiers). La serie **2021–2025** (147 feux, 46 communes) reste uniquement un **sous-ensemble historique comparatif** quand elle apparait ci-dessous. Les interventions SIS couvrent **2020–2024** (551 641 interventions, 26 084 incendies toutes categories, 2 518 feux de vegetation). La comparaison SIS/BDIFF s'effectue sur **2020–2024** (154 BDIFF). L'appariement incendies/meteo reste limite a **2024–2025** (30/56 jours, 53,57 %, 240 jours meteo). Les chiffres 2026 ne sont pas des observations BDIFF ou SIS. Les decisions, essais terrain, gains de temps et ROI operationnels ne sont pas validates par cette synchronisation.
+
+
 **Cours :** Définition des KPI — HETIC MD5, Marine Prost (2026–2027)  
 **Responsabilité :** Data Analytics, KPI & BI — Linda MAKAMTA  
 **Version :** 10 décembre 2026  
@@ -11,7 +14,7 @@
 
 **Indicateur principal de résultat O1 : P01**, taux de fiches complètes et contrôlées ; **statut : non mesuré**. Pour chiffrer un avantage économique éventuel, utiliser un *indicateur auxiliaire à instrumenter*, **H01 = nombre annuel total d'heures de reprise/correction effectivement évitées**, sur des fiches de qualité équivalente. **H01 n'est pas calculé dans les données disponibles ; son bénéfice est hypothétique.** Garde-fou : G01, fiches rejetées après contrôle indépendant. Ne pas substituer P04 (temps de préparation du dashboard, lié à O4) à H01 : le test du dashboard du plan `04_attribution.md` concerne **une action distincte**.
 
-**Référence mesurée :** 46 communes avec au moins un incendie sur 2021–2025 ; P02 = 46/46 communes disposant de deux métriques ; P01 = inconnu. Source interne calculée : `calculs/resultats_s3.json`. **Baseline du nombre d'heures de correction = inconnue.** Les 46 fiches/an utilisées ci-après sont une **hypothèse de volume de travail**, et non un programme de production décidé par le SDIS.
+**Référence mesurée :** 64 communes avec au moins un incendie sur 2019–2025 ; P02 = 64/64 communes disposant de deux métriques ; P01 = inconnu. Source interne calculée : `calculs/resultats_s3.json`. **Baseline du nombre d'heures de correction = inconnue.** Les 46 fiches/an utilisées ci-après sont une **hypothèse de volume de travail**, et non un programme de production décidé par le SDIS.
 
 **Horizon de simulation :** 3 années complètes d'exploitation après lancement. Les montants ne sont **ni des dépenses réelles, ni un budget demandé, ni une économie déjà réalisée**. Euros constants, hors actualisation et fiscalité, en l'absence de taux arrêté.
 
@@ -19,7 +22,7 @@
 
 | Paramètre | Valeur de simulation | Statut | Source et vérification nécessaire |
 |---|---:|---|---|
-| Communes avec feu 2021–2025 | 46 | **Établi sur la couche analysée** | `calculs/resultats_s3.json` ; ne prouve pas une production annuelle de 46 fiches |
+| Communes avec feu 2019–2025 | 64 | **Établi sur la couche analysée** | `calculs/resultats_s3.json` ; ne prouve pas une production annuelle de 46 fiches |
 | Fiches traitées par an | 46 | **Hypothèse** | Volume égal au nombre historique de communes, à valider avec le métier |
 | Coût complet d'une heure de travail | 35 € / h | **Hypothèse illustrative** | À remplacer par coût marginal documenté, pas simplement le salaire brut |
 | Travail initial supplémentaire | 30 h | **Hypothèse** | Temps de mise en conformité et automatisation *restant à faire* ; exclut les travaux déjà réalisés |
@@ -103,3 +106,8 @@ Le calcul financier doit être confronté à **une comparaison avant/après sur 
 - **D-S4-06 (hypothèse pédagogique) :** horizon 3 ans ; 46 fiches/an ; 35 €/h ; 30 h initiales ; 10 h/an récurrentes ; gains 0,25/0,75/1,50 h par fiche ; **aucun montant sourcé auprès du SDIS**.
 - **D-S4-07 :** instrumenter H01, P01 et G01 avant toute affirmation de bénéfice ; compléter le plan d'attribution O1.
 - **D-S4-08 :** ne pas comptabiliser les feux évités, les moyens non mobilisés ou les hectares préservés comme bénéfices financiers avec la donnée actuelle.
+
+
+## Note de coherence des hypotheses du ROI — 10/12/2026
+
+**64 communes** est le nombre observe sur la periode BDIFF 2019–2025. **46 fiches/an**, utilisees dans le scenario de ROI ci-dessus, reste une **hypothese pedagogique independante de volume annuel** ; elle ne doit pas etre transformee automatiquement en 64 fiches/an. Les couts, le point mort et les scenarios restent des simulations sans mesure de productivite terrain.

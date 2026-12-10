@@ -17,7 +17,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 GOLD = ROOT / "scripts/pipeline_modelisation/data/processed/gold"
 OUT = ROOT / "kpi/calculs/resultats_s3.json"
-ANNEES = (2021, 2025)
+ANNEES = (2019, 2025)
 
 
 def lire(nom: str, colonnes: list[str]) -> pd.DataFrame:
@@ -44,7 +44,7 @@ def calculer() -> dict:
         raise ValueError("ID d'incendie manquants ou dupliques")
     feux = feux.loc[feux["date_alerte"].dt.year.between(*ANNEES) & feux["code_insee"].str.startswith("77", na=False)].copy()
     if feux.empty:
-        raise ValueError("Aucun incendie dans la periode 2021-2025")
+        raise ValueError("Aucun incendie dans la periode 2019-2025")
     for col in ("surface_brulee_ha", "surface_foret_ha"):
         feux[col] = pd.to_numeric(feux[col], errors="coerce")
     foret["surface_boisee_ha"] = pd.to_numeric(foret["surface_boisee_ha"], errors="coerce")
@@ -54,7 +54,7 @@ def calculer() -> dict:
     feux["annee"] = feux["date_alerte"].dt.year
     comptages = feux.groupby("annee")["id_incendie"].nunique().reindex(range(ANNEES[0], ANNEES[1] + 1), fill_value=0)
     ecarts = comptages.diff().dropna()
-    # Descriptif uniquement : 5 annees ne suffisent pas a estimer le bruit saisonnier.
+    # Descriptif uniquement : 7 annees ne suffisent pas a estimer le bruit saisonnier.
     annuels = [{"annee": int(y), "k01_feux": int(n)} for y, n in comptages.items()]
 
     communes = feux.groupby("code_insee", as_index=False).agg(
@@ -98,10 +98,10 @@ def calculer() -> dict:
 
     return {
         "genere_utc": datetime.now(timezone.utc).isoformat(),
-        "sources": {"incendies": str(GOLD / "fact_incendies.csv"),
-                    "foret": str(GOLD / "dim_commune_foret.csv"),
-                    "meteo": str(GOLD / "fact_meteo_danger.csv")},
-        "periode_feux": "2021-2025", "periode_meteo": "2024-2025",
+        "sources": {"incendies": "scripts/pipeline_modelisation/data/processed/gold/fact_incendies.csv",
+                    "foret": "scripts/pipeline_modelisation/data/processed/gold/dim_commune_foret.csv",
+                    "meteo": "scripts/pipeline_modelisation/data/processed/gold/fact_meteo_danger.csv"},
+        "periode_feux": "2019-2025", "periode_meteo": "2024-2025",
         "k01_total": int(feux["id_incendie"].nunique()),
         "k02_surface_totale_ha": round(float(feux["surface_brulee_ha"].sum(min_count=1)), 4),
         "surface_foret_ha": round(float(feux["surface_foret_ha"].sum(min_count=1)), 4),
@@ -109,7 +109,7 @@ def calculer() -> dict:
         "k01_par_annee": annuels,
         "variations_absolues_annee_a_annee": [int(x) for x in ecarts],
         "variation_maximale_absolue_observee": int(ecarts.abs().max()) if not ecarts.empty else None,
-        "tendance_et_bruit": "non estimables de facon robuste : 5 points annuels et saisonnalite non evaluee",
+        "tendance_et_bruit": "non estimables de facon robuste : 7 points annuels et saisonnalite non evaluee",
         "seuil_alerte_k01": None,
         "justification_seuil": "non fixe : seuil exigeant reference comparable, saisonnalite et decision metier",
         "p01_fiches_controlees_pct": None,

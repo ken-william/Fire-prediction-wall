@@ -1,5 +1,8 @@
 # SDIS 77 — Glossaire du dossier KPI
 
+> **Synchronisation du 10/12/2026 — convention analytique prioritaire.** Le perimetre BDIFF principal du projet est **2019–2025** (221 incendies, 64 communes, 52,9133 ha parcourus, 45,7175 ha forestiers). La serie **2021–2025** (147 feux, 46 communes) reste uniquement un **sous-ensemble historique comparatif** quand elle apparait ci-dessous. Les interventions SIS couvrent **2020–2024** (551 641 interventions, 26 084 incendies toutes categories, 2 518 feux de vegetation). La comparaison SIS/BDIFF s'effectue sur **2020–2024** (154 BDIFF). L'appariement incendies/meteo reste limite a **2024–2025** (30/56 jours, 53,57 %, 240 jours meteo). Les chiffres 2026 ne sont pas des observations BDIFF ou SIS. Les decisions, essais terrain, gains de temps et ROI operationnels ne sont pas validates par cette synchronisation.
+
+
 **Cours :** Définition des KPI — HETIC MD5, Marine Prost (2026–2027)
 **Responsabilité :** Data Analytics, KPI & BI — Linda MAKAMTA
 **Version :** 10 décembre 2026 — définitions de travail, validation métier à obtenir lorsque précisé.
@@ -55,7 +58,7 @@
 | **Feu de type F** | Valeur de filtre de l'export BDIFF retenue pour le projet ; ne représente pas nécessairement tous les feux de végétation. |
 | **Incendie déclaré (K01)** | Événement distinct dans l'export BDIFF filtré, identifié par `id_incendie`. Comptage par commune et période fixées. |
 | **Date de première alerte** | Date renseignée dans BDIFF pour la première alerte ; **pas** heure réelle de départ du feu, d'engagement ni d'arrivée des secours. |
-| **Commune avec feu** | Commune du département 77 ayant au moins un événement BDIFF de type F dans la période retenue. 46 sur 2021–2025 dans la couche calculée ; 64 sur 2019–2025 dans l'EDA élargie. |
+| **Commune avec feu** | Commune du département 77 ayant au moins un événement BDIFF de type F dans la période retenue. 64 sur 2019–2025 dans la couche principale ; 46 sur l'ancienne sous-periode 2021–2025. |
 | **Code INSEE** | Identifiant administratif de commune utilisé pour joindre les fichiers ; conservé comme texte de cinq caractères. |
 | **Surface totale parcourue (K02)** | Somme de `Surface parcourue (m2)` BDIFF, convertie en hectares, toutes natures couvertes par ce champ confondues ; interne `surface_brulee_ha`. |
 | **Surface forestière parcourue** | Somme du champ distinct `Surface forêt (m2)` BDIFF, convertie en hectares ; interne `surface_foret_ha`. À interpréter selon le dictionnaire BDIFF. |
@@ -169,7 +172,7 @@
 
 1. **Surface « brûlée » :** le nom interne `surface_brulee_ha` correspond à la **surface totale parcourue** du champ source BDIFF ; ne pas l'utiliser comme synonyme de forêt touchée. K03 se base sur le champ `surface_foret_ha` distinct.
 2. **Superficie forestière :** la formation végétale IGN retenue comme « boisée » dépend de codes de classes et de son millésime ; le référentiel n'est pas nécessairement la forêt présente au jour du feu.
-3. **Vigilance météo :** les niveaux jaune/orange constituent des catégories officielles de danger, tandis que le « seuil d'alerte » S3 est un seuil statistique d'évolution d'un indicateur lié à une décision.
+3. **Vigilance météo :** les niveaux jaune/orange constituent des catégories officielles de danger, tandis que le « seuil d'alerte » S3 est un seuil statistique d'évolution d'un indicateur lié à une décision
 4. **Fenêtres de données :** plusieurs périmètres coexistent et ne se remplacent pas : socle 2020–2024 avec interventions SIS (périmètre A), série académique 2021–2025, série BDIFF continue 2020–2025 et EDA élargie 2019–2025. La météo 2024–2026 ne s'apparie avec la BDIFF que jusqu'en 2025, la BDIFF 2026 n'étant pas publiée (voir le tableau ci-dessous).
 5. **Niveau de décision :** la priorisation analytique des communes propose des territoires à **examiner** ; elle ne vaut pas ordre opérationnel de mobilisation.
 
@@ -183,3 +186,10 @@
 | 2019–2025 | 221 | 64 | EDA élargie |
 
 **Références :** `01_diagnostic_objectifs.md`, `02_fiches_indicateurs.md`, `04_attribution.md`, `05_classement_objectifs.md`, `06_roi_previsionnel.md`, `calculs/resultats_s3.json`, documents sources et dictionnaires du pipeline. Les définitions métier sont à faire valider par l'équipe et le SDIS lorsqu'une utilisation réelle est envisagée.
+
+
+## Glossaire SIS et nouveaux KPI
+
+- **SIS** : services d'incendie et de secours ; ici, statistiques annuelles d'interventions DGSCGC agregees au departement 77, et non journal par caserne.
+- **K-SIS-01 a K-SIS-08** : indicateurs annuels calcules depuis la table Gold SIS, documentes dans `02_fiches_indicateurs.md`.
+- **Ratio SIS/BDIFF** : comparaison descriptive de deux series de definitions et couverture differentes ; ne mesure ni sous-declaration ni exhaustivite.
