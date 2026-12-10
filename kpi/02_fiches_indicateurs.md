@@ -1,7 +1,7 @@
 # SDIS 77 — Fiches d'indicateurs et jeu v0 (S2)
 
-**Cours :** Définition des KPI — HETIC MD5, Marine Prost (2026–2027)  
-**Responsabilité :** Data Analytics, KPI & BI (Linda MAKAMTA)  
+**Cours :** Définition des KPI — HETIC MD5, Marine Prost (2026–2027)
+**Responsabilité :** Data Analytics, KPI & BI (Linda MAKAMTA)
 **Version :** 10 décembre 2026 — **proposition à valider**, non un jeu de KPI approuvé par le SDIS 77.
 
 ## 0. Périmètre et conventions communes

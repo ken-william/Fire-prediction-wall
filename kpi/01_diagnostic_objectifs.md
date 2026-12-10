@@ -1,10 +1,10 @@
 # SDIS 77 — Diagnostic et objectifs (S1)
 
-**Cours :** Définition des KPI — HETIC MD5 (2026-2027)  
-**Responsabilité :** Data Analytics, KPI & BI  
-**Statut :** version de travail pour validation par l'équipe et le responsable métier  
-**Périmètre analytique principal proposé :** Seine-et-Marne (77), feux BDIFF de type F, **2021–2025**.  
-**Analyse de sensibilité :** 2019–2025, à ne pas mélanger avec les valeurs de référence principales.  
+**Cours :** Définition des KPI — HETIC MD5 (2026-2027)
+**Responsabilité :** Data Analytics, KPI & BI
+**Statut :** version de travail pour validation par l'équipe et le responsable métier
+**Périmètre analytique principal proposé :** Seine-et-Marne (77), feux BDIFF de type F, **2021–2025**.
+**Analyse de sensibilité :** 2019–2025, à ne pas mélanger avec les valeurs de référence principales.
 **Horizon de la recommandation :** préparation de la saison 2027.
 
 ## 1. Décision à éclairer
