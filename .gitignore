@@ -109,6 +109,16 @@ ipython_config.py
 # poetry.lock
 # poetry.toml
 
+# Donnees du projet SDIS 77 : jamais versionnees (depot public, RGPD)
+/data/
+*.parquet
+*.shp
+*.shx
+*.dbf
+*.prj
+*.geojson
+*.gpkg
+
 # pdm
 #   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
 #   pdm recommends including project-wide configuration in pdm.toml, but excluding .pdm-python.
