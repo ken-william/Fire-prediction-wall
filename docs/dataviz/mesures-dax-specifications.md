@@ -68,50 +68,86 @@ DIVIDE(
 
 ## 3. Mesures d'Arbitrage des Seuils de Vigilance (Météo des Forêts)
 
-### 3.1 Taux de Couverture au Seuil Jaune (Niveau >= 2)
+> **Note relationnelle :** `fact_incendie` et `fact_meteo` sont liées à `dim_date` en cardinalité `N:1` sur la date de validité (`J+1` pour `fact_meteo`, `date_alerte` pour `fact_incendie`). Les mesures ci-dessous alignent explicitement numérateur et dénominateur via `INTERSECT`, `EXCEPT` et `COUNTROWS` afin d'éviter toute erreur de contexte ou appel `RELATED()` invalide sur une relation `1:N`.
+
+### 3.1 Taux de Couverture au Seuil Jaune (K06 — Niveau >= 2)
 ```dax
 Taux_Couverture_Seuil_Jaune = 
-VAR Jours_Feu_Couverts = 
-    CALCULATE(
-        DISTINCTCOUNT( fact_incendie[date_alerte] ),
+VAR Dates_Feu = 
+    VALUES( fact_incendie[date_alerte] )
+VAR Dates_Meteo_Disponibles = 
+    VALUES( fact_meteo[date] )
+VAR Dates_Seuil_Jaune = 
+    CALCULATETABLE(
+        VALUES( fact_meteo[date] ),
         fact_meteo[niveau_danger_num] >= 2
     )
-VAR Total_Jours_Feu = 
-    DISTINCTCOUNT( fact_incendie[date_alerte] )
+VAR Jours_Feu_Couverts = 
+    COUNTROWS( INTERSECT( Dates_Feu, Dates_Seuil_Jaune ) )
+VAR Total_Jours_Feu_En_Campagne = 
+    COUNTROWS( INTERSECT( Dates_Feu, Dates_Meteo_Disponibles ) )
 RETURN
-DIVIDE( Jours_Feu_Couverts, Total_Jours_Feu, 0 )
+DIVIDE( Jours_Feu_Couverts, Total_Jours_Feu_En_Campagne, 0 )
 ```
+*Lecture de référence (2024–2025) : `6 / 30 = 20,00 %` en campagne MDF (`6 / 56 = 10,71 %` sur l'année complète en remplaçant le dénominateur par `COUNTROWS( Dates_Feu )`).*
 
-### 3.2 Taux de Couverture au Seuil Orange (Niveau >= 3)
+### 3.2 Taux de Couverture au Seuil Orange (K06 — Niveau >= 3)
 ```dax
 Taux_Couverture_Seuil_Orange = 
-VAR Jours_Feu_Couverts = 
-    CALCULATE(
-        DISTINCTCOUNT( fact_incendie[date_alerte] ),
+VAR Dates_Feu = 
+    VALUES( fact_incendie[date_alerte] )
+VAR Dates_Meteo_Disponibles = 
+    VALUES( fact_meteo[date] )
+VAR Dates_Seuil_Orange = 
+    CALCULATETABLE(
+        VALUES( fact_meteo[date] ),
         fact_meteo[niveau_danger_num] >= 3
     )
-VAR Total_Jours_Feu = 
-    DISTINCTCOUNT( fact_incendie[date_alerte] )
+VAR Jours_Feu_Couverts = 
+    COUNTROWS( INTERSECT( Dates_Feu, Dates_Seuil_Orange ) )
+VAR Total_Jours_Feu_En_Campagne = 
+    COUNTROWS( INTERSECT( Dates_Feu, Dates_Meteo_Disponibles ) )
 RETURN
-DIVIDE( Jours_Feu_Couverts, Total_Jours_Feu, 0 )
+DIVIDE( Jours_Feu_Couverts, Total_Jours_Feu_En_Campagne, 0 )
+```
+*Lecture de référence (2024–2025) : `0 / 30 = 0,00 %` en campagne (`0 / 56 = 0,00 %` annuel).*
+
+### 3.3 Journées de Mobilisation Totales et Sans Feu (VP + FP et Faux Positifs)
+```dax
+Jours_Mobilises_Total = 
+VAR Seuil_Selectionne = SELECTEDVALUE( Param_Seuil[Valeur], 2 ) -- 2 = Jaune par défaut
+VAR Dates_Mobilisees = 
+    CALCULATETABLE(
+        VALUES( fact_meteo[date] ),
+        fact_meteo[niveau_danger_num] >= Seuil_Selectionne
+    )
+RETURN
+COUNTROWS( Dates_Mobilisees )
 ```
 
-### 3.3 Nombre de Journées de Mobilisation sans Feu (Faux Positifs / Coût à Vide)
 ```dax
 Jours_Mobilises_Sans_Feu = 
 VAR Seuil_Selectionne = SELECTEDVALUE( Param_Seuil[Valeur], 2 ) -- 2 = Jaune par défaut
+VAR Dates_Mobilisees = 
+    CALCULATETABLE(
+        VALUES( fact_meteo[date] ),
+        fact_meteo[niveau_danger_num] >= Seuil_Selectionne
+    )
+VAR Dates_Avec_Feu = 
+    VALUES( fact_incendie[date_alerte] )
 RETURN
-CALCULATE(
-    DISTINCTCOUNT( fact_meteo[date] ),
-    fact_meteo[niveau_danger_num] >= Seuil_Selectionne,
-    ISBLANK( RELATED( fact_incendie[id_incendie] ) )
-)
+COUNTROWS( EXCEPT( Dates_Mobilisees, Dates_Avec_Feu ) )
 ```
 
 ### 3.4 Simulation du Coût Budgétaire d'Astreinte (en k€)
 ```dax
 Cout_Simulation_Astreinte_kEUR = 
-VAR Cout_Moyen_Journee_GIFF = 4.5 -- 4 500 € par journée de garde postée GIFF + patrouille
+-- Facture TOUTES les journées mobilisées (VP + FP via [Jours_Mobilises_Total])
+-- Barème Arrêté SPV du 29/09/2026 + soutien CCF/CODIS : 187,5 à 250 €/GIFF-h (médian 0.21875 k€/GIFF-h),
+-- soit 9 à 12 k€/j 24h pour 2 GIFF (4,5–6 k€/GIFF/24h).
+VAR Nb_GIFF = SELECTEDVALUE( Param_Dispositif[Nb_GIFF], 2 )
+VAR Duree_Heures = SELECTEDVALUE( Param_Dispositif[Duree_Heures], 24 ) -- 24h (Option A/B) ou 8h (Option C 12h-20h)
+VAR Cout_Horaire_GIFF_kEUR = 0.21875
 RETURN
-[Jours_Mobilises_Sans_Feu] * Cout_Moyen_Journee_GIFF
+[Jours_Mobilises_Total] * Nb_GIFF * Duree_Heures * Cout_Horaire_GIFF_kEUR
 ```

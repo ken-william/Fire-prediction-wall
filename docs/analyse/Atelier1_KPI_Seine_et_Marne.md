@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Alignement final (PR #32 — `integration/coherence-finale-sdis77`) :** Ce document conserve le cadrage initial de l'Atelier 1. Les chiffres vérifiés sur le périmètre final **2019–2025** (`221 feux`, `52,9133 ha` brûlés, `K03 = 0,030`, `K09 = 93,21 %`, `K06 = 20,00 %` saison / `10,71 %` annuel, et arbitrage **Option C** à `150–250 k€/saison`) font foi dans `docs/dossier_soutenance_etapes_1_a_8.md` sur la branche `integration/coherence-finale-sdis77` (PR #32).
+
 # Atelier n° 1 — Définition de KPIs : de la décision au premier chiffre
 
 **Projet :** Prévenir et détecter les feux de forêt — MD5 HETIC 2026/27

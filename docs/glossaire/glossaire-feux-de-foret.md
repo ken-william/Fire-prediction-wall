@@ -94,12 +94,12 @@ Ce document fixe le sens des mots employés dans le projet. Quand un terme est u
 
 Ces règles évitent que deux membres de l'équipe obtiennent des chiffres différents :
 
-1. **Période des feux** : 2021–2025, années civiles complètes, sauf mention contraire.
-2. **Période des seuils** : uniquement les jours où la Météo des forêts existe (2024–2025 dans le pipeline actuel). Toujours afficher le nombre de jours observés à côté d'un pourcentage.
-3. **Surfaces** : en hectares, deux décimales. La BDIFF est en m² : diviser par 10 000.
+1. **Période des feux** : `2019–2025` (`221` feux BDIFF, `52,9133 ha` sur `64` communes), années civiles complètes. La rupture `2026` hors BDIFF (`1 960 ha` les 12–13 juillet 2026 à Trois-Pignons / Faisanderie) est traitée séparément via le bilan opérationnel ouvert.
+2. **Période des seuils** : `2024–2026` (`371` jours publiés Météo des Forêts Dep 77, validité `J+1` confirmée : `120` j en 2024, `120` j en 2025, `131` j en 2026). La matrice de couverture `K06` porte sur le recouvrement `2024–2025` (`56` jours-feux dont `30` en campagne ; `153` jours-feux sans météo sur `2019–2025`). Toujours afficher le nombre de jours observés à côté d'un pourcentage.
+3. **Surfaces** : en hectares, quatre décimales pour la précision exacte (`52,9133 ha`) ou deux décimales en synthèse (`52,91 ha`). La BDIFF est en m² : diviser par `10 000`.
 4. **Dates** : format `AAAA-MM-JJ`. Un feu est rattaché à la date de sa première alerte.
-5. **Codes commune** : texte de 5 caractères, ramenés au COG en vigueur (règle Q-04).
-6. **Surface boisée** : une seule valeur par commune, issue du même calcul pour toutes les communes. Ne jamais l'additionner une fois par feu.
+5. **Codes commune** : texte de 5 caractères, ramenés au COG en vigueur (`507` communes en 77, appariement `100 %` sur les `64` communes touchées).
+6. **Surface boisée** : dénominateur fixe arbitré à `140 000 ha` boisés (IGN BD Forêt v2 / Observatoire des Forêts) pour `K03`. Ne jamais l'additionner une fois par feu.
 
 ---
 

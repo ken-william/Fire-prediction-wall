@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Alignement final (PR #32 — `integration/coherence-finale-sdis77`) :** Cette branche conserve l'inventaire initial des sources. La version harmonisée et à jour des fiches sources (`docs/sources/fiches-sources-seine-et-marne.md`) ainsi que les données vérifiées (**221 feux BDIFF 2019–2025**, **371 jours MDF 2024–2026**, **140 000 ha IGN**) sont consolidées sur `integration/coherence-finale-sdis77` (PR #32).
+
 # Cadrage Analytique & Fiches Descriptives des Sources — Seine-et-Marne (SDIS 77)
 
 Ce document formalise le cadrage analytique des questions de décision et l'inventaire des sources de données pour la préparation de la saison feux 2027 dans le département de Seine-et-Marne (SDIS 77) et en région Île-de-France.
@@ -191,17 +194,17 @@ Ces sources ne répondent pas directement à une question Q1 à Q6, mais elles c
 
 ---
 
-## 7. État d'utilisation des sources au 8 décembre 2026
+## 7. État d'utilisation des sources (PR #32 — `integration/coherence-finale-sdis77`)
 
-Ce tableau aligne les fiches sur ce que le pipeline (`scripts/pipeline_modelisation/`, branche `feature/pipeline-modelisation`) utilise réellement. Il doit être mis à jour à chaque évolution du pipeline.
+Ce tableau aligne les fiches sur le pipeline déterministe (`scripts/build_data.py`) et le dossier de soutenance (`docs/dossier_soutenance_etapes_1_a_8.md`).
 
 | Fiche | Source | Statut | Période réellement exploitée | Remarque |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | BDIFF | **Utilisée** | 2021–2025 (export filtré : type F, département 77) | Surface fournie en m², convertie en ha par le pipeline. 147 incendies rapportés à la validation locale du 8 décembre. |
-| 2 | Météo des forêts | **Utilisée** | 2024–2025 (échéance J+1) | 240 jours. Les archives 2023 sont à ajouter si elles existent pour le 77. Convention de date de validité à confirmer. |
-| 3 | IGN BD Forêt V2 | **Utilisée** | Millésime livré dans l'archive (à documenter) | Couche `FORMATION_VEGETALE` : 151 045,65 ha intersectés, à comparer aux 140 000 ha cités dans les autres documents. |
-| 7 | Contours communaux / INSEE | **Utilisée** (contours) | Millésime à documenter | Le pipeline utilise les contours `communes-50m` (data.gouv.fr), pas encore la table de passage INSEE. |
-| 4 | CGDD | Contexte | — | Aucun calcul : sert au cadrage des causes. |
-| 5 | SDIS 77 (interne) | **Non disponible** | — | Bloque Q5 et Q6 et tout chiffrage de coût. |
-| 6, 10 | Climatologie, EFFIS | Non utilisées | — | Utiles seulement pour tester les seuils avant 2023. |
-| 8, 9, 11, 12 | RGE ALTI, FIRMS, DFCI, SDACR | Non utilisées | — | Pistes ; à présenter comme telles à la soutenance. |
+| 1 | BDIFF | **Utilisée** | `2019–2025` (export filtré : type `F`, département `77`) | `221` feux, `52,9133 ha` (`529 133 m²`) sur `64` communes ; `2026` hors BDIFF (`1 960 ha` juillet 2026) traité séparément. |
+| 2 | Météo des forêts | **Utilisée** | `2024–2026` (échéance `J+1` confirmée) | `371` jours Dep 77 (`120` j en 2024, `120` j en 2025, `131` j en 2026). Matrice `2024–2025` : `56` j-feux (`30` en campagne) ; `153` j-feux sans météo sur `2019–2025`. |
+| 3 | IGN BD Forêt V2 | **Utilisée** | Référentiel forestier national | Dénominateur fixe arbitré à `140 000 ha` boisés pour `K03` (`24 %` du département). |
+| 7 | Contours communaux / INSEE | **Utilisée** | COG `507` communes (`communes_77.json` + `geo.api.gouv.fr`) | Appariement `100 %` (`64 / 64` communes BDIFF). |
+| 4 | CGDD | Contexte | — | Cadrage des causes et interface WUI. |
+| 5 | SDIS 77 (interne) | **Non disponible** *(Vague 2)* | — | Proxy `K09` (`93,21 %` `< 1 ha`) utilisé pour `TCI_10` ; barèmes SPV (Arrêté 29/09/2026) et agriculteurs (`50 € HT/h`) sourcés pour l'Option C (`150–250 k€/saison`, ROI `×10–×20`). |
+| 6, 10 | Climatologie, EFFIS | Contexte / Contre-audit | — | Contre-audit anti-Goodhart (`S8` avec NASA FIRMS). |
+| 8, 9, 11, 12 | RGE ALTI, FIRMS, DFCI, SDACR | Pistes / Vague 2–3 | — | Intégrées à la feuille de route `S1–S10`. |

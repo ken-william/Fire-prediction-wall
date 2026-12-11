@@ -4,5 +4,10 @@ __pycache__/
 *.pyc
 data/raw/*
 !data/raw/.gitkeep
+!data/raw/*.csv
+!data/raw/interventions_sis/
+!data/raw/interventions_sis/*.parquet
 data/processed/*
 !data/processed/.gitkeep
+!data/processed/gold/
+!data/processed/gold/*

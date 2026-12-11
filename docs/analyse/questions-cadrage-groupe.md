@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Alignement final (PR #32 — `integration/coherence-finale-sdis77`) :** Ce référentiel conserve le cadrage initial du groupe. Les réponses chiffrées vérifiées sur le périmètre final **2019–2025** (`221 feux`, `52,9133 ha` brûlés, `K03 = 0,030`, `K09 = 93,21 %`, `K06 = 20,00 %` saison / `10,71 %` annuel, et arbitrage **Option C** à `150–250 k€/saison`) sont consolidées dans `docs/dossier_soutenance_etapes_1_a_8.md` sur `integration/coherence-finale-sdis77` (PR #32).
+
 # Référentiel Complet de Questions Maturées (Cadrage Professeur, Commanditaire SDIS 77 & Brainstorming Équipe)
 
 ## Sommaire des Axes d'Analyse
